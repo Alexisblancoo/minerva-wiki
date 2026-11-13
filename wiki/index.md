@@ -4,12 +4,14 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 
 ## Núcleo
 - [[vision]] — Síntesis de por qué existe Minerva, propuesta de valor, fases y estado actual (Fase 0).
-- [[supuestos]] — Registro de los 9 supuestos iniciales (S-01 a S-09) pendientes de validación en calle.
+- [[supuestos]] — Registro de 11 supuestos (S-01 a S-11) pendientes de validación; S-10 y S-11 vienen de la competencia.
 - [[roadmap]] — Fases 0–2, criterios de salida, límite de 3 semanas y bloqueos pendientes.
 - [[log]] — Bitácora cronológica de todas las operaciones realizadas sobre la wiki.
 
 ## Producto (`wiki/producto/`)
 - [[plan-construccion]] — Plan de 4 hitos para `minerva-app` con entregables, verificación y dependencias `S-xx`.
+- [[agentes]] — Registro de agentes ejecutores: tareas asignadas, aprobadas, devueltas y para qué sirve cada uno.
+- [[T01-scaffold]] — Orden entregada al ejecutor de la T01 (scaffold de `minerva-app`).
 
 ## Validación (`wiki/validacion/`)
 - [[guion-visita]] — Guion de entrevista en frío para Fase 0 (incluye puerta, adelantos y paquetes por clases).
@@ -38,6 +40,10 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[ADR-010-demo-desechable-fase-0]] — *(Reemplazado por ADR-011)* Demo desechable de 3 pantallas en Fase 0.
 - [[ADR-011-construccion-mvp-antes-visitas]] — Construcción del MVP en `minerva-app` hasta Hito 3 (límite 3 semanas) antes de visitas.
 
+## Negocio (`wiki/negocio/`)
+- [[competidor-agencia-sistemas-a-medida]] — Agencia boliviana de sistemas personalizados vista en 4 videos; datos limitados.
+
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).
+- [[2026-11-13-videos-agencia]] — Resumen de 4 guiones de video de una agencia de sistemas a medida (`raw/competencia/`).
 

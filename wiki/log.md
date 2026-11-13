@@ -36,3 +36,13 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Ajustada la regla de Fase 0 en `CLAUDE.md` y actualizados [[vision]], [[guion-visita]] (sistema real en lugar de demo) e [[index]].
 - Creados [[roadmap]] y [[plan-construccion]] con los 4 hitos, criterios de verificación y dependencias `S-xx`.
 
+
+## [2026-11-13] producto | Orquestación del Hito 1 en 11 tareas
+- Repo `minerva-app` irá en `C:\Users\juice\minerva` (fuera de OneDrive). Supabase en proyecto cloud de desarrollo (sin Docker por ahora); migraciones en `supabase/migrations`.
+- Creado [[agentes]] con el registro de agentes. Hito 1 dividido en T01-T11, en serie; T04-T09 son zona crítica.
+
+## [2026-11-13] ingesta | Videos de agencia de sistemas a medida
+- Fuente guardada por el director técnico en `raw/competencia/2026-11-13-videos-agencia-sistemas-a-medida.md` a pedido explícito del fundador (excepción a "raw/ solo lo escribe el fundador").
+- Creados [[2026-11-13-videos-agencia]] y [[competidor-agencia-sistemas-a-medida]]. Agregados `S-10` y `S-11` a [[supuestos]], ambos ABIERTO; `S-01` a `S-09` sin cambios.
+- Corrección: lo señalado antes como contradicción con [[ADR-008-cobro-qr-conciliacion-manual]] es una brecha: ese ADR trata el cobro de Minerva a gimnasios, no la verificación de pagos de socios.
+- Guardada la orden [[T01-scaffold]] en `wiki/producto/ordenes/`. Actualizado [[index]].
