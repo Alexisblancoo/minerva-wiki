@@ -39,3 +39,4 @@ En visitas en frío, describir un software solo con palabras dificulta que el du
 ## Consecuencias
 - **Positivas:** Facilita la conversación de cierre/preventa en [[guion-visita]] con un costo acotado a 3 días.
 - **Negativas / Riesgos:** Riesgo de sesgar la entrevista si se muestra antes de tiempo (mitigado en [[guion-visita]]) o de encariñarse con el código desechable (mitigado por la regla de no reutilizarlo).
+

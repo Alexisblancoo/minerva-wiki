@@ -26,3 +26,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Creado [[ADR-010-demo-desechable-fase-0]] (3 pantallas, máximo 3 días, sin login/DB/WhatsApp real, sin reutilizar código).
 - Ajustada la regla de Fase 0 en `CLAUDE.md` y actualizados [[vision]], [[guion-visita]] (mostrar solo después de las preguntas) e [[index]].
 
+## [2026-11-13] validacion | Ajuste de guion de visita y regla de cierre en tablero
+- Actualizado [[guion-visita]] con nueva apertura de usted, dolor principal primero, cuantificación de vencidos/plata perdida, sistemas previos, precio fijo `[PRECIO] Bs/mes`, cierre con seña QR reembolsable o WhatsApp escrito, y notas prácticas de horario/recepción.
+- Actualizado [[tablero-seguir-parar]] aclarando que solo cuenta como piloto cerrado una seña pagada o confirmación escrita (no un "sí" verbal).
+

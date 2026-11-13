@@ -22,7 +22,7 @@ confianza: alta
 | Métrica | Actual | Meta / Umbral | Estado |
 | --- | --- | --- | --- |
 | Negocios visitados | 0 | 10 | EN CURSO |
-| Aceptan piloto pagado o preventa | 0 | >= 3 | PENDIENTE |
+| Aceptan piloto pagado o preventa (con seña QR o confirmación escrita) | 0 | >= 3 | PENDIENTE |
 | Piden paquetes por clases (gatillo [[ADR-002-alcance-mvp-planes-roles-y-pagos]]) | 0 | >= 3 (reabre alcance) | PENDIENTE |
 | Aceptan adelantos / pagos parciales | 0 | Monitoreo | PENDIENTE |
 | Tienen recepción/staff distinto del dueño | 0 | Monitoreo | PENDIENTE |
@@ -34,7 +34,8 @@ confianza: alta
 | 1 | — | `[PENDIENTE]` | — | — | — | — | — | — |
 
 ## Reglas de decisión (Seguir / Parar)
-- **SEGUIR A FASE 1:** Al completar 10 visitas, **>= 3 negocios aceptan pagar** un piloto o preventa (`raw/fundacion/2026-11-13-plan-fundacional.md`).
+- **Criterio de piloto cerrado:** Un piloto cuenta como cerrado **solo con seña pagada por QR o confirmación escrita por WhatsApp** (con monto y fecha de inicio). Un "sí" verbal **no cuenta**.
+- **SEGUIR A FASE 1:** Al completar 10 visitas, **>= 3 negocios cierran** un piloto o preventa bajo ese criterio (`raw/fundacion/2026-11-13-plan-fundacional.md`).
 - **REABRIR ALCANCE DE CLASES:** Si **>= 3 de 10 negocios** venden y piden paquetes por clases, se reabre [[ADR-002-alcance-mvp-planes-roles-y-pagos]] antes de diseñar el modelo de datos final.
 - **PARAR / REPLANTEAR NICHO:** Si con 10 visitas **menos de 3 aceptan pagar** piloto o preventa, **no se escribe código** del MVP actual y se replantea el nicho o el problema (`raw/fundacion/2026-11-13-plan-fundacional.md`).
 
