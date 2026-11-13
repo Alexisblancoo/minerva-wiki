@@ -15,7 +15,7 @@ confianza: baja
 
 | Agente | Asignadas | Aprobadas a la primera | Devueltas | Sirve para |
 | --- | --- | --- | --- | --- |
-| OpenCode (DeepSeek V4.1 Flash) | 0 | 0 | 0 | [HIPÓTESIS] boilerplate, documentación, verificación |
+| OpenCode (DeepSeek V4.1 Flash) | 1 | 1 | 0 | Boilerplate y configuración: T01 entregó bien, explicó cada desvío y no salió del alcance (13 min) |
 | Hermes Agent | 0 | 0 | 0 | [HIPÓTESIS] pruebas independientes |
 | Antigravity (Gemini) | 0 | 0 | 0 | [HIPÓTESIS] UI y configuración PWA |
 | Codex (GPT Luna) | 0 | 0 | 0 | [HIPÓTESIS] SQL, RLS, autenticación |
@@ -25,4 +25,8 @@ confianza: baja
 ## Tareas Hito 1
 | Tarea | Agente | Rama | Estado |
 | --- | --- | --- | --- |
-| T01 Scaffold + AGENTS.md | OpenCode | tarea/01-scaffold | ORDEN ENTREGADA |
+| T01 Scaffold + AGENTS.md | OpenCode | tarea/01-scaffold | APROBADA a la primera, integrada en main (2026-11-13) |
+
+## Notas de revisión
+- **T01:** el diff coincide con la orden y corrí typecheck, lint, test y build por mi cuenta: pasan. `cn` y `@tailwindcss/turbopack` los revisé en npm y son legítimos (el primero lo mantiene el autor de shadcn). `next.config.ts` con `cacheComponents` y `partialPrefetching` es el valor por defecto de la plantilla de Next 16.4.6, comprobado generando una plantilla limpia; no lo agregó el agente.
+- **Pendientes que salen de T01:** (1) 7 vulnerabilidades moderadas en `npm audit`, tarea aparte; (2) decidir antes de T07 si se mantiene `cacheComponents`, porque exige envolver en Suspense las páginas que leen cookies de sesión.
