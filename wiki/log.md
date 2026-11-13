@@ -1,0 +1,18 @@
+# Bitácora — Minerva
+
+Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
+
+## [2026-11-13] ingesta | Plan fundacional de Minerva
+- Creada la estructura inicial de 3 capas (`CLAUDE.md`, `raw/`, `wiki/`).
+- Guardada la fuente original en `raw/fundacion/2026-11-13-plan-fundacional.md`.
+- Creados [[2026-11-13-plan-fundacional]], [[vision]], [[supuestos]] e [[index]].
+- Pendiente visto bueno del fundador y respuestas a las 5 preguntas de diseño antes de armar `validacion/`, `arquitectura/`, `decisiones/`, `producto/`, `negocio/` y `roadmap.md`.
+
+## [2026-11-13] decidir | Definiciones operativas del MVP (WhatsApp, alcance, roles, zona horaria, QR y hosting)
+- Creados [[ADR-001-whatsapp-numero-central-y-tope]] y [[ADR-002-alcance-mvp-planes-roles-y-pagos]].
+- Actualizados [[vision]] y [[supuestos]] (`S-04`, `S-07`, `S-08`, `S-09`) con las decisiones tomadas y sin tocar `raw/`.
+
+## [2026-11-13] validacion | Kit de validación en calle para Fase 0
+- Creados [[guion-visita]], [[plantilla-entrevista]] y [[tablero-seguir-parar]] en `wiki/validacion/`.
+- Actualizado [[index]] con las nuevas páginas de `decisiones/` y `validacion/`.
+
