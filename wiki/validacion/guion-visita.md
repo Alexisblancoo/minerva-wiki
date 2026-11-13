@@ -9,6 +9,7 @@ relacionadas:
   - "[[tablero-seguir-parar]]"
   - "[[ADR-001-whatsapp-numero-central-y-tope]]"
   - "[[ADR-002-alcance-mvp-planes-roles-y-pagos]]"
+  - "[[ADR-010-demo-desechable-fase-0]]"
 creado: 2026-11-13
 actualizado: 2026-11-13
 confianza: media
@@ -37,9 +38,10 @@ confianza: media
 6. **Recordatorios por WhatsApp (`S-08`, [[ADR-001-whatsapp-numero-central-y-tope]]):** *"¿Les avisás por WhatsApp antes de que venzan, o recién cuando vienen y ya están vencidos?"*
 7. **Dolor principal (`S-03`, `S-06`):** *"Si pudieras resolver un solo problema administrativo del negocio mañana mismo, ¿cuál sería?"* (observar si mencionan facturación SIAT, rutinas o hardware).
 
-### 3. Validación de la propuesta y cierre de piloto (`S-05`, `S-08`, `S-09`)
-*(Solo si expresaron dolor con mensualidades/vencimientos)*
-> "Estoy armando una herramienta súper simple pensada para el celular: anotás al socio y su pago en 10 segundos, en la puerta ves al instante si está al día (sin mostrarle tus ingresos a recepción), y el sistema manda solo un WhatsApp recordando el vencimiento desde un número de avisos con el nombre de tu negocio."
+### 3. Demo desechable y cierre de piloto (`S-05`, `S-08`, `S-09`, [[ADR-010-demo-desechable-fase-0]])
+*(Recién aquí, **después** de terminar todas las preguntas de diagnóstico y **nunca antes**, mostrar la demo desechable en el celular si el entrevistado expresó dolor con mensualidades/vencimientos)*
+
+> "Mirá, esto es un ejemplo rápido en el celular de cómo se vería: acá ves quién debe, acá buscás al socio en la puerta y te sale al toque si está al día o vencido, y así sale el aviso automático de WhatsApp desde el número de avisos nombrando a tu negocio."
 
 1. **Objeción número central (`S-08`):** *"¿Te molestaría que el recordatorio salga de un número de avisos de Minerva nombrando a tu gimnasio y derivando consultas a tu WhatsApp?"*
 2. **Disposición a pagar (`S-09`):** *"Si esto te ahorra tiempo y te recupera mensualidades perdidas, ¿cuánto te parecería razonable pagar al mes en bolivianos?"*

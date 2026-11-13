@@ -48,7 +48,7 @@ flowchart LR
 ```
 
 ## Estado actual
-- **Fase actual:** Fase 0 — Validación (sin código).
+- **Fase actual:** Fase 0 — Validación (sin código de producto; solo se permite una demo desechable de 3 pantallas en máximo 3 días según [[ADR-010-demo-desechable-fase-0]], sin cambiar el criterio de salida).
 - **Visitas realizadas:** 0 / 10.
 - **Pilotos o preventas cerradas:** 0 / 3.
 - **Siguiente paso inmediato:** Ejecutar las 10 visitas de validación en calle usando [[guion-visita]] y registrar resultados en [[tablero-seguir-parar]].

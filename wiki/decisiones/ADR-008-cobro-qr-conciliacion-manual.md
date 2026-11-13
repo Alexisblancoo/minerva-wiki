@@ -27,3 +27,4 @@ El plan define que el cobro a los clientes de Minerva es en bolivianos por QR (`
 ## Consecuencias
 - **Positivas:** Cero tiempo de desarrollo ni comisiones de pasarela durante la validación y el piloto.
 - **Negativas / Riesgos:** No escala a decenas de clientes sin intervención manual; exige un campo simple de estado/vigencia en la tabla `tenants` para suspender acceso si un piloto deja de pagar.
+

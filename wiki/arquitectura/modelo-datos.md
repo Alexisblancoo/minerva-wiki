@@ -107,3 +107,4 @@ Todas las tablas de negocio incluyen `tenant_id` (`uuid NOT NULL REFERENCES tena
 - **`S-04` (Dos roles `dueno` y `recepcion`):** Si aparece un rol adicional (ej. entrenador) o múltiples sucursales por dueño, `tenant_users` necesitará nuevos valores de `rol` o `sucursal_id`.
 - **`S-08` (Número central y tope mensual):** Si cada gimnasio termina usando su propio WABA en el futuro, `tenants` requerirá campos `waba_phone_number_id` y `meta_token_ref`.
 - **`S-06` (Sin SIAT ni hardware):** Si se agregara facturación SIAT, `pagos` requeriría datos fiscales del socio (`nit_ci`, `razon_social`) y tabla de facturas.
+

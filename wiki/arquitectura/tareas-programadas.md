@@ -45,3 +45,4 @@ flowchart TD
 - **`S-08` (Tope mensual y número central):** La verificación de tope mensual y el envío centralizado dependen de [[ADR-001-whatsapp-numero-central-y-tope]]. El número exacto de días de anticipación (ej. 3 días antes + el mismo día) se terminará de validar con los dueños en Fase 0.
 - **`S-07` (Solo planes por fecha):** El cron solo consulta `socios.fecha_vencimiento_actual`. Si se agregaran paquetes por clases, el aviso de clases restantes debería dispararse por evento (al descontar una clase) y no solo por cron diario.
 - **Dependencia de [[ADR-009-hosting-y-regla-comercial]]:** El disparador exacto del cron (cron nativo del hosting comercial vs. `pg_cron` + `pg_net` de Supabase) se cerrará cuando se elija el hosting antes del primer piloto pagado.
+

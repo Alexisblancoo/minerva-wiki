@@ -56,3 +56,4 @@ sequenceDiagram
   - Si las entrevistas muestran que los dueños **rechazan** que el aviso salga de un número central de Minerva, habría que adelantar el onboarding multi-WABA (número propio por gimnasio) previsto para Fase 2.
   - Si la tarifa real de Meta para Bolivia hace inviable absorber el costo con el precio que el mercado acepta pagar (`S-09`), habrá que ajustar el tope de avisos por socio o cobrar paquetes de mensajes aparte.
 - **`S-07` (Solo planes por fecha):** La plantilla actual avisa por **fecha de vencimiento**. Si se reabren paquetes por clases (>= 3 de 10 visitas), se necesitaría una segunda plantilla para aviso de *"te quedan N clases"*.
+

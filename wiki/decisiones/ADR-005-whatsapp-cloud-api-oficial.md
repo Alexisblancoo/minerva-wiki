@@ -31,3 +31,4 @@ El aviso automático de vencimientos es parte central de la propuesta de valor (
 ## Consecuencias
 - **Positivas:** Cero riesgo de baneo por automatización no autorizada y arquitectura limpia basada en webhooks HTTPS.
 - **Negativas / Riesgos:** Requiere aprobación previa de plantillas de utilidad en Meta y tiene costo por mensaje enviado fuera de la ventana de 24 h (`[PENDIENTE: investigar]` tarifa exacta para Bolivia).
+

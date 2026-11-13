@@ -66,3 +66,4 @@ FOR SELECT USING (
   - Si las entrevistas revelan que el dueño es el único usuario en el 100% de los casos, se simplifican las restricciones de `recepcion`, aunque mantener la separación `dueno`/`recepcion` es barato y seguro.
   - Si aparece un rol `profesor` que solo ve si el socio está al día pero **no** puede registrar pagos ni crear socios, habrá que restringir `INSERT`/`UPDATE` en `socios` y `pagos` solo a `dueno` y `recepcion`.
 - **`S-07` (Pagos parciales / adelantos):** Si `recepcion` necesitara ver cuánto debe exactamente un socio en cuotas, habrá que exponer un saldo por socio sin exponer el total facturado del mes del gimnasio.
+

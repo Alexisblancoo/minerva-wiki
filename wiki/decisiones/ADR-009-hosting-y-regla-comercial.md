@@ -27,3 +27,4 @@ confianza: alta
 ## Consecuencias
 - **Positivas:** Cumple términos de servicio desde el primer cobro y evita costos fijos sorpresa en `negocio/`.
 - **Negativas / Riesgos:** Introduce una tarea obligatoria previa al lanzamiento de Fase 1 (evaluar alternativas vs. Vercel Pro).
+

@@ -33,3 +33,4 @@ Minerva es un SaaS B2B multi-tenant donde cada gimnasio es un inquilino (`tenant
 ## Consecuencias
 - **Positivas:** Aislamiento de datos aplicado por el motor de base de datos, Auth resuelto sin código extra y migraciones reproducibles.
 - **Negativas / Riesgos:** Las operaciones administrativas (ej. cron global o webhook de WhatsApp sin sesión de usuario) requieren cliente de servicio (`service_role`) cuidadosamente aislado en el servidor.
+

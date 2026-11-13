@@ -22,3 +22,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Creadas las 7 páginas de `wiki/arquitectura/` ([[vision-general]], [[modelo-datos]], [[multi-tenant-rls]], [[rutas-servidor]], [[whatsapp]], [[tareas-programadas]], [[seguridad]]), marcando dependencias explícitas de supuestos `S-xx`.
 - Actualizado [[index]] y detenida la ejecución en paso 5 a la espera de las primeras entrevistas para paso 6.
 
+## [2026-11-13] decidir | Demo desechable permitida en Fase 0 (ADR-010)
+- Creado [[ADR-010-demo-desechable-fase-0]] (3 pantallas, máximo 3 días, sin login/DB/WhatsApp real, sin reutilizar código).
+- Ajustada la regla de Fase 0 en `CLAUDE.md` y actualizados [[vision]], [[guion-visita]] (mostrar solo después de las preguntas) e [[index]].
+

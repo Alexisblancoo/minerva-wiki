@@ -26,3 +26,4 @@ Los servidores cloud y PostgreSQL operan por defecto en UTC. En Santa Cruz de la
 ## Consecuencias
 - **Positivas:** Un pago a las 22:00 en Santa Cruz cuenta en el día y mes correctos; el cron diario nunca avisa un día antes o después por error de UTC.
 - **Negativas / Riesgos:** Toda conversión en servidor/UI debe usar explícitamente `America/La_Paz` y nunca la zona horaria del navegador o del servidor por defecto.
+

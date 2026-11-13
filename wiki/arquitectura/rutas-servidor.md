@@ -54,3 +54,4 @@ Las lecturas simples protegidas por RLS pueden hacerse desde Server Components; 
   - `POST /api/pagos` calcula un período completo sin saldos. Si la calle exige pagos parciales, cambia el contrato de entrada (recibir `monto_abonado`) y la lógica de vigencia.
   - Si se reabren **paquetes por clases** (>= 3 de 10 visitas), habrá que agregar `POST /api/asistencias` para registrar entradas y descontar clases.
 - **`S-08` (Número central de WhatsApp):** `/api/webhooks/whatsapp` asume un único `verify_token` y `app_secret` central. Si en Fase 2 cada gimnasio tiene su WABA, habrá que rutear por `phone_number_id` al tenant correspondiente.
+

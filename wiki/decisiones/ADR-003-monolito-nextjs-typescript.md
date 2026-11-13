@@ -31,3 +31,4 @@ El fundador trabaja solo, sin capital y con prioridad número uno en velocidad (
 ## Consecuencias
 - **Positivas:** Un solo deploy, tipado compartido de punta a punta y cero necesidad de mantener una app móvil nativa en el MVP.
 - **Negativas / Riesgos:** Las capacidades offline de una PWA quedan limitadas si no se diseñan explícitamente (por ahora se asume conexión en el gimnasio).
+

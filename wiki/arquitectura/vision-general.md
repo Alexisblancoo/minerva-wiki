@@ -72,3 +72,4 @@ flowchart TB
 - **`S-04` (Roles `dueno` y `recepcion`):** Si las visitas muestran un tercer rol (ej. profesor que solo marca asistencia sin cobrar), habrá que ampliar la matriz de permisos en [[multi-tenant-rls]] y [[seguridad]].
 - **`S-07` (Solo planes por fecha y sin adelantos):** Si >= 3 de 10 negocios piden paquetes por clases o pagos parciales, hay que agregar tabla de asistencias/descuento de clases o cuenta corriente en [[modelo-datos]].
 - **`S-08` (Número central de WhatsApp):** Si los dueños rechazan el número central de Minerva, habría que adelantar el onboarding multi-WABA de Fase 2 en [[whatsapp]].
+

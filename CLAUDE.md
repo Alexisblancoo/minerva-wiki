@@ -61,7 +61,7 @@ Formato de `log.md`: `## [AAAA-MM-DD] operación | título`
 - `raw/` es intocable.
 - Al iniciar cada sesión leé `CLAUDE.md`, `index.md` y las últimas 5 entradas de `log.md` antes de responder.
 - La calle manda: si una entrevista contradice el plan, gana la entrevista y me lo decís de frente.
-- En Fase 0 no se escribe código.
+- En Fase 0 no se escribe código de producto (única excepción: la demo desechable de máximo 3 días definida en `wiki/decisiones/ADR-010-demo-desechable-fase-0.md`, sin login, sin base de datos y sin reutilizar código).
 - La bóveda es un repositorio git privado, con un commit por operación. Nunca guardes claves, tokens ni contraseñas.
 - Si no tenés acceso a mis archivos, entregá cada archivo en un bloque de código con su ruta arriba.
 

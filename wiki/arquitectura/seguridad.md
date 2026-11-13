@@ -41,3 +41,4 @@ confianza: media
 ## Dependencias de supuestos abiertos (`S-xx`)
 - **`S-04` (Roles `dueno` y `recepcion`):** La política de autorización asume que estos 2 roles cubren la operación. Si la calle exige más roles o acceso desde múltiples dispositivos compartidos en recepción (ej. cambio rápido de turno con PIN), habrá que revisar la gestión de sesiones.
 - **`S-08` (Número central de WhatsApp):** Con un número central, hay un único conjunto de credenciales de Meta en el servidor. Si en Fase 2 cada gimnasio conecta su propio WABA, habrá que cifrar/aislar tokens por tenant o usar permisos delegados de Meta.
+

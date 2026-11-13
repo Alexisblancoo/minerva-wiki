@@ -31,6 +31,7 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[ADR-007-zona-horaria-utc-la-paz]] — Almacenamiento en UTC y cálculos de vencimiento/cortes en `America/La_Paz`.
 - [[ADR-008-cobro-qr-conciliacion-manual]] — Cobro a gimnasios en Bs por QR con conciliación manual en Fase 1.
 - [[ADR-009-hosting-y-regla-comercial]] — Desarrollo en Vercel gratis; ADR de hosting comercial obligatorio antes del primer piloto pagado.
+- [[ADR-010-demo-desechable-fase-0]] — Demo desechable de 3 pantallas en máximo 3 días para mostrar al final de la visita en Fase 0.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).

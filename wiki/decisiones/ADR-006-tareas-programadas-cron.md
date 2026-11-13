@@ -31,3 +31,4 @@ El sistema debe ejecutar un proceso diario que detecte socios próximos a vencer
 ## Consecuencias
 - **Positivas:** Mantiene un solo lenguaje (TypeScript), reutiliza la integración de WhatsApp y facilita pruebas locales.
 - **Negativas / Riesgos:** Requiere control estricto de idempotencia (tabla de registro de avisos enviados) para evitar mensajes duplicados si el cron reintenta.
+
