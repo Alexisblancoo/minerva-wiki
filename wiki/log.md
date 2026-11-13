@@ -46,3 +46,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Creados [[2026-11-13-videos-agencia]] y [[competidor-agencia-sistemas-a-medida]]. Agregados `S-10` y `S-11` a [[supuestos]], ambos ABIERTO; `S-01` a `S-09` sin cambios.
 - Corrección: lo señalado antes como contradicción con [[ADR-008-cobro-qr-conciliacion-manual]] es una brecha: ese ADR trata el cobro de Minerva a gimnasios, no la verificación de pagos de socios.
 - Guardada la orden [[T01-scaffold]] en `wiki/producto/ordenes/`. Actualizado [[index]].
+
+## [2026-11-13] producto | T01 aprobada e integrada; S-11 con observación del fundador
+- T01 (scaffold de `minerva-app`, OpenCode) APROBADA a la primera: revisada contra la orden y los ADR-003/004; typecheck, lint, test y build verificados por el director técnico; integrada en `main` de `C:\Users\juice\Minerva`. Registro en [[agentes]].
+- Actualizado `S-11` en [[supuestos]] con la observación del fundador sobre billares y gimnasios en Santa Cruz (señal de mercado, no de disposición a pagar).
+- Pendientes: `npm audit` en tarea aparte y decisión sobre `cacheComponents` antes de T07.
