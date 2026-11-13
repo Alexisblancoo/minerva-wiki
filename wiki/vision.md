@@ -5,9 +5,12 @@ fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:
   - "[[supuestos]]"
+  - "[[roadmap]]"
+  - "[[plan-construccion]]"
   - "[[2026-11-13-plan-fundacional]]"
   - "[[ADR-001-whatsapp-numero-central-y-tope]]"
   - "[[ADR-002-alcance-mvp-planes-roles-y-pagos]]"
+  - "[[ADR-011-construccion-mvp-antes-visitas]]"
   - "[[tablero-seguir-parar]]"
 creado: 2026-11-13
 actualizado: 2026-11-13
@@ -42,14 +45,14 @@ Definiciones operativas del MVP (ver [[ADR-001-whatsapp-numero-central-y-tope]] 
 
 ```mermaid
 flowchart LR
-    F0["Fase 0: Validación (sin código)<br/>Meta: 10 visitas -> >= 3 preventas/pilotos"] -->|"Cumple >= 3"| F1["Fase 1: Piloto<br/>Meta: 1-3 negocios pagando<br/>4 semanas de uso autónomo"]
+    F0["Fase 0: Validación + Hitos 1-3<br/>Meta: 10 visitas con sistema real -> >= 3 pilotos cerrados"] -->|"Cumple >= 3"| F1["Fase 1: Piloto + Hito 4<br/>Meta: 1-3 negocios pagando<br/>4 semanas de uso autónomo"]
     F0 -->|"No cumple"| RP["Replantear nicho o dolor"]
     F1 -->|"4 semanas estables"| F2["Fase 2: Producto<br/>Múltiples clientes, cobro mensual<br/>y alta autónoma"]
 ```
 
 ## Estado actual
-- **Fase actual:** Fase 0 — Validación (sin código de producto; solo se permite una demo desechable de 3 pantallas en máximo 3 días según [[ADR-010-demo-desechable-fase-0]], sin cambiar el criterio de salida).
-- **Visitas realizadas:** 0 / 10.
-- **Pilotos o preventas cerradas:** 0 / 3.
-- **Siguiente paso inmediato:** Ejecutar las 10 visitas de validación en calle usando [[guion-visita]] y registrar resultados en [[tablero-seguir-parar]].
+- **Fase actual:** Fase 0 — Construcción de Hitos 1 a 3 en `minerva-app` (límite: 3 semanas, sobre supuestos `S-01` a `S-09` aún `ABIERTO`, ver [[ADR-011-construccion-mvp-antes-visitas]] y [[plan-construccion]]).
+- **Visitas realizadas:** 0 / 10 (se ejecutan al terminar Hito 3 mostrando el sistema real).
+- **Pilotos cerrados (seña QR o confirmación escrita):** 0 / 3.
+- **Siguiente paso inmediato:** Completar Hitos 1, 2 y 3 en `minerva-app` dentro del límite de 3 semanas y salir a ejecutar las 10 visitas con [[guion-visita]] y [[tablero-seguir-parar]].
 

@@ -5,7 +5,11 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 ## Núcleo
 - [[vision]] — Síntesis de por qué existe Minerva, propuesta de valor, fases y estado actual (Fase 0).
 - [[supuestos]] — Registro de los 9 supuestos iniciales (S-01 a S-09) pendientes de validación en calle.
+- [[roadmap]] — Fases 0–2, criterios de salida, límite de 3 semanas y bloqueos pendientes.
 - [[log]] — Bitácora cronológica de todas las operaciones realizadas sobre la wiki.
+
+## Producto (`wiki/producto/`)
+- [[plan-construccion]] — Plan de 4 hitos para `minerva-app` con entregables, verificación y dependencias `S-xx`.
 
 ## Validación (`wiki/validacion/`)
 - [[guion-visita]] — Guion de entrevista en frío para Fase 0 (incluye puerta, adelantos y paquetes por clases).
@@ -31,7 +35,8 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[ADR-007-zona-horaria-utc-la-paz]] — Almacenamiento en UTC y cálculos de vencimiento/cortes en `America/La_Paz`.
 - [[ADR-008-cobro-qr-conciliacion-manual]] — Cobro a gimnasios en Bs por QR con conciliación manual en Fase 1.
 - [[ADR-009-hosting-y-regla-comercial]] — Desarrollo en Vercel gratis; ADR de hosting comercial obligatorio antes del primer piloto pagado.
-- [[ADR-010-demo-desechable-fase-0]] — Demo desechable de 3 pantallas en máximo 3 días para mostrar al final de la visita en Fase 0.
+- [[ADR-010-demo-desechable-fase-0]] — *(Reemplazado por ADR-011)* Demo desechable de 3 pantallas en Fase 0.
+- [[ADR-011-construccion-mvp-antes-visitas]] — Construcción del MVP en `minerva-app` hasta Hito 3 (límite 3 semanas) antes de visitas.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).

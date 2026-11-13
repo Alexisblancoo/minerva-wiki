@@ -9,7 +9,7 @@ relacionadas:
   - "[[tablero-seguir-parar]]"
   - "[[ADR-001-whatsapp-numero-central-y-tope]]"
   - "[[ADR-002-alcance-mvp-planes-roles-y-pagos]]"
-  - "[[ADR-010-demo-desechable-fase-0]]"
+  - "[[ADR-011-construccion-mvp-antes-visitas]]"
 creado: 2026-11-13
 actualizado: 2026-11-13
 confianza: media
@@ -22,7 +22,7 @@ confianza: media
 ## Notas prácticas antes de entrar
 - **Horario:** Ir en **horas bajas** (ej. media mañana o media tarde), nunca en hora pico de ingreso.
 - **Si no está el dueño:** Preguntar cuándo viene y aprovechar para hacerle a recepción únicamente las preguntas de **control actual** y **quién opera la puerta**.
-- **No pitchear ni mostrar la demo antes de tiempo:** Primero entender cómo trabajan hoy; recién en la sección 3 mostrar la demo si hay dolor real.
+- **No pitchear ni mostrar el sistema antes de tiempo:** Primero entender cómo trabajan hoy; recién en la sección 3 mostrar el sistema real si hay dolor real.
 - **Hechos pasados > promesas futuras:** Preguntar por el mes pasado y montos reales en lugar de hipótesis.
 - **La calle manda:** Si cuentan otro dolor más urgente (ej. captar alumnos o rutinas), anotarlo tal cual sin defender el plan original.
 
@@ -41,10 +41,10 @@ confianza: media
 7. **Adelantos y pagos parciales (`S-07`, [[ADR-002-alcance-mvp-planes-roles-y-pagos]]):** *"Cuando un socio no tiene completo, ¿acepta adelantos / pagos parciales o solo mes completo?"*
 8. **Recordatorios por WhatsApp (`S-08`, [[ADR-001-whatsapp-numero-central-y-tope]]):** *"¿Les avisa por WhatsApp antes de que venzan, o recién cuando vienen y ya están vencidos?"*
 
-### 3. Demo desechable y cierre de piloto (`S-05`, `S-08`, `S-09`, [[ADR-010-demo-desechable-fase-0]])
-*(Recién aquí, **después** de terminar todas las preguntas de diagnóstico y **nunca antes**, mostrar la demo desechable en el celular si el entrevistado expresó dolor con mensualidades/vencimientos)*
+### 3. Sistema real y cierre de piloto (`S-05`, `S-08`, `S-09`, [[ADR-011-construccion-mvp-antes-visitas]])
+*(Recién aquí, **después** de terminar todas las preguntas de diagnóstico y **nunca antes**, mostrar el sistema real del Hito 3 en el celular si el entrevistado expresó dolor con mensualidades/vencimientos)*
 
-> "Mire, esto es un ejemplo rápido en el celular de cómo se vería: acá ve quién debe, acá busca al socio en la puerta y le sale al instante si está al día o vencido, y así sale el aviso automático de WhatsApp desde el número de avisos nombrando a su negocio."
+> "Mire, este es el sistema funcionando en el celular: acá ve quién debe y quién vence esta semana, acá busca al socio en la puerta y le sale al instante si está al día o vencido, y con esto mismo se programa el aviso automático de WhatsApp desde el número de avisos nombrando a su negocio."
 
 1. **Objeción número central (`S-08`):** *"¿Le molestaría que el recordatorio salga de un número de avisos de Minerva nombrando a su gimnasio y derivando consultas a su WhatsApp?"*
 2. **Anclaje de precio (`S-09`):** Decir textualmente: *"El piloto cuesta `[PRECIO]` Bs al mes"* y **anotar la reacción textual** (sin bajar el precio de inmediato ni preguntar cuánto pagaría).

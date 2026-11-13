@@ -8,10 +8,13 @@ relacionadas:
   - "[[guion-visita]]"
   - "[[tablero-seguir-parar]]"
   - "[[ADR-002-alcance-mvp-planes-roles-y-pagos]]"
+  - "[[ADR-011-construccion-mvp-antes-visitas]]"
 creado: 2026-11-13
 actualizado: 2026-11-13
 confianza: alta
 ---
+
+> **ESTADO: REEMPLAZADO por [[ADR-011-construccion-mvp-antes-visitas]].** Se decidió construir directamente el MVP en `minerva-app` hasta el Hito 3 (máximo 3 semanas) y mostrar el sistema real en las visitas de Fase 0 en lugar de una demo desechable.
 
 **Por qué existe:** Permite mostrar algo tangible en el celular al cierre de las visitas en frío sin violar la velocidad de Fase 0 ni empezar a construir el producto antes de validar.
 **Para qué sirve:** Definir exactamente qué incluye, cuánto tiempo máximo toma y qué queda prohibido en la demo desechable.

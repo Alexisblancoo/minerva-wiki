@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sin título.md",
+                "file": "wiki/decisiones/ADR-011-construccion-mvp-antes-visitas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sin título"
+              "title": "ADR-011-construccion-mvp-antes-visitas"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sin título.md",
+                "file": "wiki/decisiones/ADR-011-construccion-mvp-antes-visitas.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Sin título.md",
+                "file": "wiki/decisiones/ADR-011-construccion-mvp-antes-visitas.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -189,9 +189,17 @@
   },
   "active": "9ae20b26170b111f",
   "lastOpenFiles": [
-    "wiki/validacion/guion-visita.md",
+    "wiki/decisiones/ADR-009-hosting-y-regla-comercial.md",
+    "wiki/decisiones/ADR-004-datos-supabase-rls-y-zod.md",
+    "wiki/decisiones/ADR-003-monolito-nextjs-typescript.md",
+    "wiki/decisiones/ADR-002-alcance-mvp-planes-roles-y-pagos.md",
+    "wiki/decisiones/ADR-001-whatsapp-numero-central-y-tope.md",
     "CLAUDE.md",
+    "wiki/producto/plan-construccion.md",
+    "wiki/validacion/guion-visita.md",
     "Sin título.md",
+    "wiki/roadmap.md",
+    "wiki/decisiones/ADR-011-construccion-mvp-antes-visitas.md",
     "wiki/decisiones/ADR-010-demo-desechable-fase-0.md"
   ]
 }

@@ -30,3 +30,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Actualizado [[guion-visita]] con nueva apertura de usted, dolor principal primero, cuantificación de vencidos/plata perdida, sistemas previos, precio fijo `[PRECIO] Bs/mes`, cierre con seña QR reembolsable o WhatsApp escrito, y notas prácticas de horario/recepción.
 - Actualizado [[tablero-seguir-parar]] aclarando que solo cuenta como piloto cerrado una seña pagada o confirmación escrita (no un "sí" verbal).
 
+## [2026-11-13] decidir | Construcción del MVP antes de completar visitas de Fase 0 (ADR-011)
+- Creado [[ADR-011-construccion-mvp-antes-visitas]] aceptando explícitamente el riesgo de programar sobre supuestos `S-01` a `S-09` sin validar, con límite de 3 semanas hasta el Hito 3.
+- Marcado [[ADR-010-demo-desechable-fase-0]] como reemplazado por `ADR-011`.
+- Ajustada la regla de Fase 0 en `CLAUDE.md` y actualizados [[vision]], [[guion-visita]] (sistema real en lugar de demo) e [[index]].
+- Creados [[roadmap]] y [[plan-construccion]] con los 4 hitos, criterios de verificación y dependencias `S-xx`.
+
