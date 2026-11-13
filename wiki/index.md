@@ -12,9 +12,25 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[plantilla-entrevista]] — Plantilla de notas crudas para copiar en `raw/entrevistas/`.
 - [[tablero-seguir-parar]] — Marcador de Fase 0 (0/10 visitas, 0/3 pilotos y gatillo de paquetes por clases).
 
+## Arquitectura (`wiki/arquitectura/`)
+- [[vision-general]] — Topología del monolito Next.js + Supabase + Meta Cloud API y dependencias de `S-xx`.
+- [[modelo-datos]] — Esquema relacional MVP en borrador (`tenants`, `tenant_users`, `planes`, `socios`, `pagos`, `notificaciones_whatsapp`).
+- [[multi-tenant-rls]] — Aislamiento por `tenant_id`, matriz de permisos `dueno`/`recepcion` y políticas RLS en borrador.
+- [[rutas-servidor]] — Contratos de endpoints autenticados, validación Zod y rutas de sistema (`/api/cron/*`, `/api/webhooks/*`).
+- [[whatsapp]] — Flujo de envío por Cloud API oficial desde número central, plantilla y tope mensual.
+- [[tareas-programadas]] — Barrido diario de vencimientos en `America/La_Paz` con idempotencia estricta.
+- [[seguridad]] — Controles de Auth, RLS, firmas HMAC, secretos de servidor y privacidad mínima.
+
 ## Decisiones (`wiki/decisiones/`)
 - [[ADR-001-whatsapp-numero-central-y-tope]] — Número central de Minerva en MVP y tope mensual de avisos absorbido en el abono.
-- [[ADR-002-alcance-mvp-planes-roles-y-pagos]] — Solo planes por fecha, roles `dueno`/`recepcion`, pagos completos con `monto`, UTC/`America/La_Paz`, QR manual y regla de hosting.
+- [[ADR-002-alcance-mvp-planes-roles-y-pagos]] — Solo planes por fecha, roles `dueno`/`recepcion` y pagos completos guardando `monto`.
+- [[ADR-003-monolito-nextjs-typescript]] — Monolito TypeScript estricto + Next.js App Router + Tailwind/shadcn como PWA.
+- [[ADR-004-datos-supabase-rls-y-zod]] — Supabase (PostgreSQL + Auth + RLS con `tenant_id`), tipos generados, migraciones SQL y Zod.
+- [[ADR-005-whatsapp-cloud-api-oficial]] — Uso exclusivo de WhatsApp Cloud API oficial de Meta (prohibidas APIs no oficiales).
+- [[ADR-006-tareas-programadas-cron]] — Proceso diario en ruta Next.js `/api/cron/vencimientos` protegida por secreto e idempotente.
+- [[ADR-007-zona-horaria-utc-la-paz]] — Almacenamiento en UTC y cálculos de vencimiento/cortes en `America/La_Paz`.
+- [[ADR-008-cobro-qr-conciliacion-manual]] — Cobro a gimnasios en Bs por QR con conciliación manual en Fase 1.
+- [[ADR-009-hosting-y-regla-comercial]] — Desarrollo en Vercel gratis; ADR de hosting comercial obligatorio antes del primer piloto pagado.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).

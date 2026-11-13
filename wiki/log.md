@@ -16,3 +16,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Creados [[guion-visita]], [[plantilla-entrevista]] y [[tablero-seguir-parar]] en `wiki/validacion/`.
 - Actualizado [[index]] con las nuevas páginas de `decisiones/` y `validacion/`.
 
+## [2026-11-13] arquitectura | ADRs del stack y documentación de arquitectura MVP (paso 5)
+- Partido [[ADR-002-alcance-mvp-planes-roles-y-pagos]] dejando solo alcance (planes, roles y pagos).
+- Creados [[ADR-003-monolito-nextjs-typescript]], [[ADR-004-datos-supabase-rls-y-zod]], [[ADR-005-whatsapp-cloud-api-oficial]], [[ADR-006-tareas-programadas-cron]], [[ADR-007-zona-horaria-utc-la-paz]], [[ADR-008-cobro-qr-conciliacion-manual]] y [[ADR-009-hosting-y-regla-comercial]].
+- Creadas las 7 páginas de `wiki/arquitectura/` ([[vision-general]], [[modelo-datos]], [[multi-tenant-rls]], [[rutas-servidor]], [[whatsapp]], [[tareas-programadas]], [[seguridad]]), marcando dependencias explícitas de supuestos `S-xx`.
+- Actualizado [[index]] y detenida la ejecución en paso 5 a la espera de las primeras entrevistas para paso 6.
+
