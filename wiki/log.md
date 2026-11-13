@@ -51,3 +51,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - T01 (scaffold de `minerva-app`, OpenCode) APROBADA a la primera: revisada contra la orden y los ADR-003/004; typecheck, lint, test y build verificados por el director técnico; integrada en `main` de `C:\Users\juice\Minerva`. Registro en [[agentes]].
 - Actualizado `S-11` en [[supuestos]] con la observación del fundador sobre billares y gimnasios en Santa Cruz (señal de mercado, no de disposición a pagar).
 - Pendientes: `npm audit` en tarea aparte y decisión sobre `cacheComponents` antes de T07.
+
+## [2026-11-13] producto | Repos subidos a GitHub y orden T02
+- Subidos como privados: `minerva-wiki` (rama `master`) y `minerva-app` (`main` y `tarea/01-scaffold`), cuenta del fundador. El fundador continuará en otra PC clonando desde GitHub.
+- Creada la orden [[T02-pwa]] (Antigravity): PWA sin cacheo de datos por seguridad en dispositivos compartidos de recepción.
