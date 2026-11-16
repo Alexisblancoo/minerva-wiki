@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/04-migracion-base-rls
 zona_critica: true
-estado: devuelta
+estado: aprobada
 depende_de: [T03]
 fuentes: []
 relacionadas:

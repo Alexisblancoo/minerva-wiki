@@ -120,3 +120,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T04 devuelta a Codex con correcciones
 - La migración está aplicada en `minerva-dev` y su lógica de seguridad es correcta (verificado con consultas de solo lectura y `supabase db advisors`, sin hallazgos). Limpieza de pruebas sin residuos.
 - Devuelta por codificación rota y secciones borradas en README, pruebas agrupadas sin verificación de "nada cambió", privilegios sobrantes de `authenticated` y script `db:types` solo para Windows. Orden de corrección guardada al final de [[T04-migracion-base-rls]]; detalle en [[agentes]].
+
+## [2026-11-16] producto | T04 aprobada tras una corrección (Codex)
+- [[T04-migracion-base-rls]] APROBADA: dos migraciones aplicadas en `minerva-dev` (`base_tenants`, `quitar_privilegios_sobrantes`); `authenticated` solo con SELECT y UPDATE de dos columnas, verificado en la base. 17 pruebas de integración dos veces seguidas, sin residuos.
+- Acentos reemplazados por `?` en textos (defecto del sandbox de Codex) corregidos por el director técnico. 5 commits en `tarea/04-migracion-base-rls`. Integración a la espera del fundador, junto con [[T09-ci]].
