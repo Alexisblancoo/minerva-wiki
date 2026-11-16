@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-001: Número central de WhatsApp y tope de avisos en MVP"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

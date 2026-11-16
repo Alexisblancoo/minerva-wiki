@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-011: Construcción del MVP antes de completar visitas de Fase 0"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:
@@ -39,3 +40,4 @@ Inicialmente se definió no escribir código de producto en Fase 0 (`raw/fundaci
 ## Consecuencias
 - **Positivas:** Se evita tirar código de una demo desechable y se llega a la visita en frío con software real operable.
 - **Negativas:** Mayor costo hundido antes de validar; exige disciplina férrea en el límite de 3 semanas para el Hito 3 y honestidad total para no defender el código si la calle lo contradice.
+

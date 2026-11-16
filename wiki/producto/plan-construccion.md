@@ -91,3 +91,4 @@ flowchart LR
 - **Supuestos `S-xx` de los que depende:**
   - **`S-08` (Número central y tope mensual):** Si los dueños rechazan el número central o la tarifa real de Meta para Bolivia invalida el margen, hay que ajustar el tope, el precio (`S-09`) o el flujo de WABA.
   - **Dependencia previa de [[ADR-009-hosting-y-regla-comercial]]:** Antes de operar el Hito 4 con el primer piloto pagado, debe estar cerrado el ADR de hosting comercial y su disparador de cron.
+

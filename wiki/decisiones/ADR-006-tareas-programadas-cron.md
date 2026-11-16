@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-006: Tareas programadas diarias vía endpoint Next.js protegido"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-002: Alcance MVP (planes, roles y pagos)"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

@@ -32,7 +32,7 @@ Las lecturas simples protegidas por RLS pueden hacerse desde Server Components; 
 | `GET /api/socios?q=...` | `dueno`, `recepcion` | Query de búsqueda | Búsqueda rápida para **control de ingreso** (devuelve estado al día / vencido según `America/La_Paz`). |
 | `POST /api/pagos` | `dueno`, `recepcion` | `socio_id`, `plan_id`, `metodo` | Calcula `fecha_inicio` y `fecha_vencimiento` en `America/La_Paz`, toma `precio_bs` del plan, inserta en `pagos` y actualiza `socios.fecha_vencimiento_actual`. |
 | `GET /api/panel/resumen` | **Solo `dueno`** | `mes?` (`YYYY-MM`) | Devuelve: quién debe, quién vence esta semana e **ingresos del mes**. Devuelve `403` si `rol = 'recepcion'`. |
-| `POST /api/planes` / `PATCH /api/planes/[id]` | **Solo `dueno`** | `nombre`, `duracion_dias`, `precio_bs` | Administra planes del gimnasio. |
+| `POST /api/planes` / `PATCH /api/planes/[id]` | **Solo `dueno`** | `nombre`, `duracion_unidad`, `duracion_cantidad`, `precio_bs` | Administra planes del gimnasio. |
 
 ### 2. Rutas de sistema (sin sesión de usuario)
 

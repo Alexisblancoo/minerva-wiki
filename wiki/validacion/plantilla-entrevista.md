@@ -1,6 +1,6 @@
 ---
 titulo: "Plantilla de notas de entrevista (para raw/entrevistas/)"
-tipo: supuesto
+tipo: validacion
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:
@@ -15,6 +15,8 @@ confianza: alta
 **Por qué existe:** Estandariza las notas crudas de cada visita para que ninguna entrevista olvide los datos críticos de validación.
 **Para qué sirve:** Copiarla en `raw/entrevistas/AAAA-MM-DD-nombre-negocio.md` tras cada visita y luego ejecutar `INGERIR`.
 **Cómo se usa:** Completar con hechos literales, citas textuales y números observados (sin maquillar ni interpretar de más; el análisis va en `wiki/`).
+
+> **Desde 2026-11-15:** la versión que se usa es `plantillas/entrevista-raw.md` (se inserta en Obsidian con el comando "Insertar plantilla"). Agrega vertical, audio y la pregunta de renovación de `S-12`. O más simple: pasarle al agente la transcripción o las notas sueltas y pedir `ENTREVISTA`. El bloque de abajo queda como referencia.
 
 ## Plantilla para copiar en `raw/entrevistas/AAAA-MM-DD-nombre-negocio.md`
 

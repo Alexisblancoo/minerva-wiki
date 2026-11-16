@@ -1,0 +1,56 @@
+filters:
+  and:
+    - 'tipo == "orden"'
+
+properties:
+  tarea:
+    displayName: "Tarea"
+  titulo:
+    displayName: "Orden"
+  agente:
+    displayName: "Agente"
+  hito:
+    displayName: "Hito"
+  rama:
+    displayName: "Rama"
+  zona_critica:
+    displayName: "Zona crítica"
+  estado:
+    displayName: "Estado"
+  depende_de:
+    displayName: "Depende de"
+
+views:
+  - type: table
+    name: "Por estado"
+    order:
+      - tarea
+      - titulo
+      - agente
+      - hito
+      - zona_critica
+      - depende_de
+      - rama
+    groupBy:
+      property: estado
+  - type: table
+    name: "Por agente"
+    order:
+      - tarea
+      - titulo
+      - estado
+      - hito
+      - zona_critica
+    groupBy:
+      property: agente
+  - type: table
+    name: "Para lanzar ahora"
+    filters:
+      and:
+        - 'estado == "lista"'
+    order:
+      - tarea
+      - titulo
+      - agente
+      - depende_de
+      - rama

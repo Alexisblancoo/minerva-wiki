@@ -38,4 +38,15 @@ confianza: baja
 | S-09 | Existe un precio en bolivianos (cobrado por QR con conciliación manual en Fase 1) rentable para Minerva y atractivo para el gimnasio. | `raw/fundacion/2026-11-13-plan-fundacional.md`, [[ADR-002-alcance-mvp-planes-roles-y-pagos]] | ABIERTO | `[PENDIENTE: investigar]` disposición a pagar en Fase 0 y costo fijo de hosting comercial. |
 | S-10 | Los negocios querrán que el pago por QR de sus socios/clientes se verifique solo, y existe una forma viable de hacerlo en Bolivia. | `raw/competencia/2026-11-13-videos-agencia-sistemas-a-medida.md` | ABIERTO | La competencia lo promete ("pagado al instante", "el sistema valida el pago") sin explicar cómo ([[2026-11-13-videos-agencia]]). El MVP registra pagos a mano. `[PENDIENTE: investigar]` mecanismo real y si los dueños lo piden en las visitas. |
 | S-11 | Minerva puede crecer como plataforma de varios verticales sobre un núcleo común (tenant, roles, cobros por QR, WhatsApp, panel) en vez de un solo vertical. | `[SUPUESTO]` idea del fundador, 2026-11-13, tras ver [[2026-11-13-videos-agencia]] | ABIERTO | Los videos muestran que otros venden el patrón en 4 rubros, pero no que haya demanda ni margen. Ver [[competidor-agencia-sistemas-a-medida]]. Observación del fundador (2026-11-13, sin cifras ni entrevistas): en Santa Cruz hay muchos billares y gimnasios, con un boom impulsado por TikTok. Es una señal de mercado grande, no de disposición a pagar por software. `[PENDIENTE: investigar]` conversar con 3 o 4 dueños de billar durante las visitas de Fase 0. |
+| S-12 | Cuando un socio paga vencido, el gimnasio cuenta el nuevo período desde el día del pago (no desde la fecha anterior); cuando paga antes de vencer, no pierde días. | `[SUPUESTO]` del mantenedor, 2026-11-15, [[ADR-012-regla-de-vigencias-y-renovacion]] | ABIERTO | Sin evidencia. Pregunta agregada a `plantillas/entrevista-raw.md`. Si la calle dice lo contrario, cambia un solo punto de la regla. |
+
+## Supuestos del vertical de clínicas (en espera)
+
+Ver [[vertical-clinicas]]. La única fuente es una plantilla generada por IA ([[2026-11-15-plantilla-clinicas-gemini]]); ninguno tiene evidencia de calle.
+
+| ID | Supuesto | Fuente origen | Estado | Evidencia / Notas |
+| --- | --- | --- | --- | --- |
+| S-13 | Clínicas dentales y de estética chicas de Santa Cruz pierden turnos porque el paciente no avisa, y esa hora vacía les cuesta plata medible. | `raw/verticales/2026-11-15-plantilla-clinicas-gemini.md` | ABIERTO | `[PENDIENTE: investigar]` con [[guion-visita-clinicas]] en 3 a 5 clínicas. |
+| S-14 | Hoy recuerdan los turnos a mano por WhatsApp y pagarían por un recordatorio automático con confirmación. | `raw/verticales/2026-11-15-plantilla-clinicas-gemini.md` | ABIERTO | `[PENDIENTE: investigar]` cuánto tiempo les lleva y si ya pagan por algún sistema. |
+| S-15 | Se puede vender agenda y recordatorios a clínicas sin guardar datos clínicos del paciente. | `[SUPUESTO]` del mantenedor, 2026-11-15 | ABIERTO | `[PENDIENTE: investigar]` qué datos necesitan para dar un turno y qué exige la normativa boliviana sobre datos de salud. |
 

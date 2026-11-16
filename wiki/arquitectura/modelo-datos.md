@@ -60,7 +60,7 @@ Todas las tablas de negocio incluyen `tenant_id` (`uuid NOT NULL REFERENCES tena
 - `id` (`uuid`, PK)
 - `tenant_id` (`uuid`, FK -> `tenants.id`)
 - `nombre` (`text`, not null — ej. "Mensual", "Trimestral")
-- `duracion_dias` (`integer`, not null — ej. 30, 90; o meses calendario, a fijar en producto)
+- `duracion_unidad` (`text`: `'dias' | 'meses'`, not null) y `duracion_cantidad` (`integer`, not null, > 0) — meses calendario o días, según [[ADR-012-regla-de-vigencias-y-renovacion]]
 - `precio_bs` (`numeric(10,2)`, not null)
 - `activo` (`boolean`, default `true`)
 - `created_at` (`timestamptz`, default `now()`)

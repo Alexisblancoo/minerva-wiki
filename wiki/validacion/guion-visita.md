@@ -1,6 +1,6 @@
 ---
 titulo: "Guion de visita en frío (Fase 0)"
-tipo: supuesto
+tipo: validacion
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

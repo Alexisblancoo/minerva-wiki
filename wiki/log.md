@@ -55,3 +55,27 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-13] producto | Repos subidos a GitHub y orden T02
 - Subidos como privados: `minerva-wiki` (rama `master`) y `minerva-app` (`main` y `tarea/01-scaffold`), cuenta del fundador. El fundador continuará en otra PC clonando desde GitHub.
 - Creada la orden [[T02-pwa]] (Antigravity): PWA sin cacheo de datos por seguridad en dispositivos compartidos de recepción.
+
+## [2026-11-15] revisar | Puesta a punto de la bóveda: propiedades, Bases, plantillas, lint y plugins
+- Corregido: [[T02-pwa]] faltaba en [[index]]; [[tablero-seguir-parar]] contradecía a [[ADR-011-construccion-mvp-antes-visitas]] ("no se escribe código"); `tipo` mal usado en `validacion/` y `ordenes/`; fecha límite del Hito 3 escrita como fecha absoluta (2026-12-04) en `CLAUDE.md` y [[roadmap]].
+- Nuevos tipos `validacion`, `orden` y `vertical`; propiedad `estado` en los 11 ADR y propiedades de tarea en las órdenes.
+- Tableros en vivo con Obsidian Bases: `visitas.base`, `decisiones.base` y `ordenes.base`. El marcador de [[tablero-seguir-parar]] y la tabla de tareas de [[agentes]] dejan de mantenerse a mano.
+- Carpeta `plantillas/` (negocio visitado, entrevista cruda, ADR, orden) conectada al plugin Templates.
+- `tools/lint-wiki.mjs` con gancho `pre-commit`: frontmatter, tipos, wikilinks rotos, páginas fuera del índice y cambios a `raw/`.
+- Comandos en `.claude/commands/` y operaciones nuevas en `CLAUDE.md`: `ENTREVISTA`, `ORDENAR`, `CERRAR TAREA`.
+- Plugins de la comunidad instalados: Git 2.43.0 y Advanced Tables 0.23.2. `.obsidian/workspace.json` deja de versionarse.
+
+## [2026-11-15] ingesta | Plantilla de agendamiento médico (Gemini) y vertical de clínicas
+- Fuente guardada por el mantenedor en `raw/verticales/2026-11-15-plantilla-clinicas-gemini.md` a pedido del fundador (excepción a "raw/ solo lo escribe el fundador"). Es una plantilla generada por IA, sin evidencia de mercado.
+- Creados [[2026-11-15-plantilla-clinicas-gemini]] (qué se tomó y qué se descartó), [[vertical-clinicas]] (hipótesis en espera, sin código, con condición de apertura) y [[guion-visita-clinicas]].
+- Agregados `S-13`, `S-14` y `S-15` a [[supuestos]], todos ABIERTO. No se adoptó la estructura `/docs` ni Evolution API (prohibida por [[ADR-005-whatsapp-cloud-api-oficial]]).
+
+## [2026-11-15] decidir | Regla de vigencias y renovación (ADR-012)
+- Creado [[ADR-012-regla-de-vigencias-y-renovacion]]: planes en días o meses calendario, vencimiento inclusivo, renovación desde el vencimiento si paga al día y desde hoy si paga vencido. Depende del nuevo supuesto `S-12`.
+- Actualizados [[modelo-datos]] y [[rutas-servidor]] (`duracion_unidad` + `duracion_cantidad` en lugar de `duracion_dias`).
+
+## [2026-11-15] producto | Tareas del Hito 1 por escrito y órdenes de la ola 1
+- Creado [[hito-1-tareas]] con las 11 tareas, agente de cada una, olas en paralelo y bloqueos. Cambia respecto de lo anotado el 2026-11-13: la zona crítica es T04 a T08 y T09 pasa a ser CI.
+- Órdenes listas para lanzar en paralelo: [[T02-pwa]] (Antigravity), [[T03-entorno-supabase]] (OpenCode) y [[T20-calculo-vigencias]] (Codex, adelantada del Hito 2).
+- [[T04-migracion-base-rls]] queda en borrador: necesita T03 integrada y que el fundador cree el proyecto de Supabase y cargue `.env.local`. Nota agregada en [[multi-tenant-rls]]: la primera migración es más restrictiva que la matriz.
+- Sin verificar: que la CLI de Supabase aplique migraciones y genere tipos sin Docker en esta máquina.

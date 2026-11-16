@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-008: Cobro a gimnasios en Bs por QR con conciliación manual en Fase 1"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

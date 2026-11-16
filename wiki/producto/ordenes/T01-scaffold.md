@@ -1,6 +1,12 @@
 ---
 titulo: "Orden T01: Scaffold de minerva-app"
-tipo: producto
+tipo: orden
+tarea: T01
+hito: 1
+agente: OpenCode
+rama: tarea/01-scaffold
+zona_critica: false
+estado: aprobada
 fuentes: []
 relacionadas:
   - "[[plan-construccion]]"

@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-004: Supabase (PostgreSQL + Auth + RLS) y validación con Zod"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

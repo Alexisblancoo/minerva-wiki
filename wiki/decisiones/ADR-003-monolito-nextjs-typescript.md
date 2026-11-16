@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-003: Monolito Next.js + TypeScript estricto + Tailwind/shadcn (PWA)"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

@@ -1,0 +1,95 @@
+filters:
+  and:
+    - 'tipo == "negocio-visitado"'
+
+formulas:
+  dias_desde_visita: 'if(fecha_visita, (today() - date(fecha_visita)).days, "")'
+
+properties:
+  negocio:
+    displayName: "Negocio"
+  fecha_visita:
+    displayName: "Fecha"
+  socios_activos:
+    displayName: "Socios"
+  control_actual:
+    displayName: "Control actual"
+  staff_distinto_dueno:
+    displayName: "Tiene staff"
+  pide_clases:
+    displayName: "Pide clases"
+  acepta_adelantos:
+    displayName: "Adelantos"
+  precio_dicho_bs:
+    displayName: "Precio dicho (Bs)"
+  reaccion_precio:
+    displayName: "Reacción al precio"
+  proximo_paso:
+    displayName: "Próximo paso"
+  fecha_proximo_paso:
+    displayName: "Para cuándo"
+  formula.dias_desde_visita:
+    displayName: "Días desde la visita"
+
+views:
+  - type: table
+    name: "Tablero Fase 0"
+    order:
+      - negocio
+      - vertical
+      - rubro
+      - fecha_visita
+      - socios_activos
+      - control_actual
+      - staff_distinto_dueno
+      - pide_clases
+      - acepta_adelantos
+      - precio_dicho_bs
+      - estado
+    groupBy:
+      property: estado
+    summaries:
+      socios_activos: Average
+  - type: table
+    name: "Pilotos cerrados"
+    filters:
+      and:
+        - 'estado == "piloto-cerrado"'
+    order:
+      - negocio
+      - vertical
+      - fecha_visita
+      - precio_dicho_bs
+      - proximo_paso
+      - fecha_proximo_paso
+    summaries:
+      precio_dicho_bs: Sum
+  - type: table
+    name: "Seguimiento pendiente"
+    filters:
+      and:
+        - 'estado == "interesado"'
+    order:
+      - negocio
+      - proximo_paso
+      - fecha_proximo_paso
+      - formula.dias_desde_visita
+      - reaccion_precio
+  - type: table
+    name: "Gatillo: piden clases"
+    filters:
+      and:
+        - "pide_clases == true"
+    order:
+      - negocio
+      - rubro
+      - fecha_visita
+  - type: table
+    name: "Por vertical"
+    order:
+      - negocio
+      - rubro
+      - estado
+      - precio_dicho_bs
+    groupBy:
+      property: vertical

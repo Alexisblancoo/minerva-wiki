@@ -1,0 +1,35 @@
+filters:
+  and:
+    - 'tipo == "decision"'
+
+properties:
+  titulo:
+    displayName: "Decisión"
+  estado:
+    displayName: "Estado"
+  confianza:
+    displayName: "Confianza"
+  creado:
+    displayName: "Fecha"
+
+views:
+  - type: table
+    name: "Vigentes"
+    filters:
+      and:
+        - 'estado != "reemplazada"'
+    order:
+      - file.name
+      - titulo
+      - estado
+      - confianza
+      - creado
+  - type: table
+    name: "Todas por estado"
+    order:
+      - file.name
+      - titulo
+      - confianza
+      - creado
+    groupBy:
+      property: estado

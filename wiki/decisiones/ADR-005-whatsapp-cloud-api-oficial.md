@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-005: Uso exclusivo de WhatsApp Cloud API oficial de Meta"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

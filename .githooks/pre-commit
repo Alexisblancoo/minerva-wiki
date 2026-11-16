@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bloquea commits que rompen las reglas de la wiki (ver tools/lint-wiki.mjs).
+exec node tools/lint-wiki.mjs --staged

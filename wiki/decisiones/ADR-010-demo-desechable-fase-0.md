@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-010: Demo desechable en Fase 0 para mostrar al final de la visita"
 tipo: decision
+estado: reemplazada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

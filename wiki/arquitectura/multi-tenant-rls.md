@@ -35,6 +35,8 @@ confianza: media
 | `pagos` | `SELECT` (todos), `INSERT` | `INSERT` (registrar pago), `SELECT` restringido | Total |
 | `notificaciones_whatsapp` | `SELECT` (su tenant) | `SELECT` (estado de aviso por socio) | `INSERT`, `UPDATE` (cron y webhook) |
 
+> **Ajuste para el Hito 1 (2026-11-15, [[T04-migracion-base-rls]]):** la primera migración es más restrictiva que esta matriz. `dueno` no puede insertar ni modificar `tenant_users` (el alta de usuarios se hace con `service_role` desde un script de admin hasta que exista una pantalla de usuarios), y `recepcion` puede leer la fila completa de su `tenant` porque RLS no filtra columnas. La matriz se actualiza cuando la T04 quede aprobada.
+
 > **Nota crítica sobre `recepcion` y `pagos`:** Si `recepcion` puede hacer `SELECT` libre sobre `pagos`, podría sumar los montos del mes desde el cliente o devtools. Por eso, en el MVP:
 > - El panel de **ingresos del mes** solo se consulta vía ruta de servidor / RPC que verifica `rol = 'dueno'`.
 > - Para `recepcion`, el estado del socio en control de ingreso se lee desde `socios.fecha_vencimiento_actual` (sin exponer `monto_bs` históricos de otros pagos).

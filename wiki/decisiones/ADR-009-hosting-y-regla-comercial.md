@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-009: Hosting de la aplicación y regla de uso comercial"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

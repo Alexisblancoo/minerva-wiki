@@ -1,6 +1,12 @@
 ---
 titulo: "Orden T02: Configuración PWA"
-tipo: producto
+tipo: orden
+tarea: T02
+hito: 1
+agente: Antigravity
+rama: tarea/02-pwa
+zona_critica: false
+estado: lista
 fuentes: []
 relacionadas:
   - "[[plan-construccion]]"

@@ -22,10 +22,10 @@ confianza: baja
 | Mistral Vibe | 0 | 0 | 0 | sin asignar |
 | Pi | 0 | 0 | 0 | sin asignar |
 
-## Tareas Hito 1
-| Tarea | Agente | Rama | Estado |
-| --- | --- | --- | --- |
-| T01 Scaffold + AGENTS.md | OpenCode | tarea/01-scaffold | APROBADA a la primera, integrada en main (2026-11-13) |
+## Tareas
+La lista completa y las olas están en [[hito-1-tareas]]. El estado de cada orden se ve en vivo acá:
+
+![[ordenes.base#Por agente]]
 
 ## Notas de revisión
 - **T01:** el diff coincide con la orden y corrí typecheck, lint, test y build por mi cuenta: pasan. `cn` y `@tailwindcss/turbopack` los revisé en npm y son legítimos (el primero lo mantiene el autor de shadcn). `next.config.ts` con `cacheComponents` y `partialPrefetching` es el valor por defecto de la plantilla de Next 16.4.6, comprobado generando una plantilla limpia; no lo agregó el agente.

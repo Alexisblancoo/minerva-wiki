@@ -1,6 +1,7 @@
 ---
 titulo: "ADR-007: Zona horaria (almacenamiento UTC y vencimientos en America/La_Paz)"
 tipo: decision
+estado: aceptada
 fuentes:
   - raw/fundacion/2026-11-13-plan-fundacional.md
 relacionadas:

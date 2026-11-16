@@ -4,19 +4,29 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 
 ## Núcleo
 - [[vision]] — Síntesis de por qué existe Minerva, propuesta de valor, fases y estado actual (Fase 0).
-- [[supuestos]] — Registro de 11 supuestos (S-01 a S-11) pendientes de validación; S-10 y S-11 vienen de la competencia.
-- [[roadmap]] — Fases 0–2, criterios de salida, límite de 3 semanas y bloqueos pendientes.
+- [[supuestos]] — Registro de 15 supuestos (S-01 a S-15); S-12 es la regla de renovación y S-13 a S-15 son del vertical de clínicas.
+- [[roadmap]] — Fases 0–2, criterios de salida, fecha límite del Hito 3 (2026-12-04) y bloqueos pendientes.
 - [[log]] — Bitácora cronológica de todas las operaciones realizadas sobre la wiki.
 
 ## Producto (`wiki/producto/`)
 - [[plan-construccion]] — Plan de 4 hitos para `minerva-app` con entregables, verificación y dependencias `S-xx`.
+- [[hito-1-tareas]] — Las 11 tareas del Hito 1, qué agente recibe cada una, olas de trabajo en paralelo y bloqueos.
 - [[agentes]] — Registro de agentes ejecutores: tareas asignadas, aprobadas, devueltas y para qué sirve cada uno.
-- [[T01-scaffold]] — Orden entregada al ejecutor de la T01 (scaffold de `minerva-app`).
+
+### Órdenes (`wiki/producto/ordenes/`)
+Tablero en vivo: `ordenes.base`.
+- [[T01-scaffold]] — Scaffold de `minerva-app` (OpenCode). Aprobada.
+- [[T02-pwa]] — PWA instalable sin cacheo de datos (Antigravity). Lista.
+- [[T03-entorno-supabase]] — Entorno validado con Zod y clientes de Supabase (OpenCode). Lista.
+- [[T04-migracion-base-rls]] — Migración `tenants` + `tenant_users`, RLS y pruebas de aislamiento (Codex). Borrador hasta tener T03 y el proyecto de Supabase.
+- [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Lista.
 
 ## Validación (`wiki/validacion/`)
-- [[guion-visita]] — Guion de entrevista en frío para Fase 0 (incluye puerta, adelantos y paquetes por clases).
+Tablero en vivo: `visitas.base`.
+- [[guion-visita]] — Guion de entrevista en frío para Fase 0 en gimnasios (incluye puerta, adelantos y paquetes por clases).
+- [[guion-visita-clinicas]] — Guion de 7 preguntas para explorar el vertical de clínicas sin vender ni ofrecer piloto.
 - [[plantilla-entrevista]] — Plantilla de notas crudas para copiar en `raw/entrevistas/`.
-- [[tablero-seguir-parar]] — Marcador de Fase 0 (0/10 visitas, 0/3 pilotos y gatillo de paquetes por clases).
+- [[tablero-seguir-parar]] — Metas y reglas de decisión de Fase 0; el marcador lo calcula `visitas.base`.
 
 ## Arquitectura (`wiki/arquitectura/`)
 - [[vision-general]] — Topología del monolito Next.js + Supabase + Meta Cloud API y dependencias de `S-xx`.
@@ -28,6 +38,7 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[seguridad]] — Controles de Auth, RLS, firmas HMAC, secretos de servidor y privacidad mínima.
 
 ## Decisiones (`wiki/decisiones/`)
+Tablero en vivo: `decisiones.base`.
 - [[ADR-001-whatsapp-numero-central-y-tope]] — Número central de Minerva en MVP y tope mensual de avisos absorbido en el abono.
 - [[ADR-002-alcance-mvp-planes-roles-y-pagos]] — Solo planes por fecha, roles `dueno`/`recepcion` y pagos completos guardando `monto`.
 - [[ADR-003-monolito-nextjs-typescript]] — Monolito TypeScript estricto + Next.js App Router + Tailwind/shadcn como PWA.
@@ -39,11 +50,13 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[ADR-009-hosting-y-regla-comercial]] — Desarrollo en Vercel gratis; ADR de hosting comercial obligatorio antes del primer piloto pagado.
 - [[ADR-010-demo-desechable-fase-0]] — *(Reemplazado por ADR-011)* Demo desechable de 3 pantallas en Fase 0.
 - [[ADR-011-construccion-mvp-antes-visitas]] — Construcción del MVP en `minerva-app` hasta Hito 3 (límite 3 semanas) antes de visitas.
+- [[ADR-012-regla-de-vigencias-y-renovacion]] — Planes en días o meses calendario, vencimiento inclusivo y desde cuándo corre una renovación.
 
 ## Negocio (`wiki/negocio/`)
 - [[competidor-agencia-sistemas-a-medida]] — Agencia boliviana de sistemas personalizados vista en 4 videos; datos limitados.
+- [[vertical-clinicas]] — Hipótesis de un segundo vertical (agenda y recordatorio de turnos); en espera, sin código, con condición de apertura.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).
 - [[2026-11-13-videos-agencia]] — Resumen de 4 guiones de video de una agencia de sistemas a medida (`raw/competencia/`).
-
+- [[2026-11-15-plantilla-clinicas-gemini]] — Plantilla de agendamiento médico generada por IA: qué se tomó y qué se descartó.
