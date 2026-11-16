@@ -129,3 +129,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Con OK del fundador: [[T09-ci]] (`1556c21`) y [[T04-migracion-base-rls]] (`5d2e55f`) integradas en `main` y subidas a GitHub. En `main`: typecheck, lint, 47 pruebas, 17 de integración y build pasan.
 - El conflicto del README se resolvió reescribiéndolo completo a pedido del fundador: qué es, estado, stack, diagrama, puesta en marcha, scripts, variables, base de datos y seguridad, zona horaria, PWA, CI, estructura y reglas de trabajo.
 - Instalada la skill de diseño `impeccable` 4.9.2 (github.com/pbakaus/impeccable, Apache 2.0) en `~/.claude/skills/`, copiando solo la carpeta de Claude Code y **sin** el hook automático del instalador. Su motor se descarga de los releases del repo y se verifica por SHA-256. Se usará para pantallas (T10 en adelante), no para documentos.
+
+## [2026-11-16] producto | Ola 3 lanzada: T05, T06 y T08
+- Wiki subida a GitHub. CI de `main` verde (run 43822526480).
+- Decisión: se mantiene `cacheComponents`; la guía de Next 16 incluida en el proyecto explica cómo leer la sesión detrás de `<Suspense>`.
+- Creadas [[T05-revision-rls]] (OpenCode), [[T06-login]] (Codex) y [[T08-alta-admin]] (Codex), con worktrees en `C:\Users\juice\Minerva-tareas\` (node_modules copiado de `main` con robocopy en ~80 s en lugar de `npm ci`). Las órdenes de Codex exigen editar con apply_patch y traen el criterio que detecta acentos rotos.

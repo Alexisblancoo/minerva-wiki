@@ -19,6 +19,9 @@ Tablero en vivo: `ordenes.base`.
 - [[T02-pwa]] — PWA instalable sin cacheo de datos (Antigravity). Aprobada e integrada en `main`.
 - [[T03-entorno-supabase]] — Entorno validado con Zod y clientes de Supabase (OpenCode). Aprobada e integrada en `main`.
 - [[T04-migracion-base-rls]] — Migración `tenants` + `tenant_users`, RLS y pruebas de aislamiento (Codex). Aprobada tras una corrección e integrada en `main`.
+- [[T05-revision-rls]] — Revisión adversaria de la RLS: un agente distinto intenta romper el aislamiento (OpenCode). En curso (ola 3).
+- [[T06-login]] — Login con correo y contraseña, compatible con cacheComponents (Codex). En curso (ola 3).
+- [[T08-alta-admin]] — Script de alta de gimnasios con todo o nada, y gimnasio de demostración (Codex). En curso (ola 3).
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 

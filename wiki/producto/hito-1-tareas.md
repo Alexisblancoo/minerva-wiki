@@ -92,4 +92,4 @@ flowchart LR
 
 ## Pendientes que bloquean
 - ~~**Antes de T04:** proyecto de Supabase de desarrollo y `.env.local`.~~ Hecho el 2026-11-15 (ver [[T04-migracion-base-rls]]).
-- **Antes de T07:** decidir si se mantiene `cacheComponents` en `next.config.ts` (ver notas de T01 en [[agentes]]).
+- ~~**Antes de T07:** decidir si se mantiene `cacheComponents`.~~ Decidido el 2026-11-16: se mantiene (ver [[T06-login]]).
