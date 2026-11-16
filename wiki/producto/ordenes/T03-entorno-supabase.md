@@ -6,7 +6,7 @@ hito: 1
 agente: OpenCode
 rama: tarea/03-entorno-supabase
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T01]
 fuentes: []
 relacionadas:

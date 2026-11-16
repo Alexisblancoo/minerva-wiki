@@ -98,3 +98,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T02 aprobada (Antigravity), pendiente de integrar
 - Código correcto y dentro del alcance. El sandbox del agente no le dejó escribir iconos, ni correr test/build, ni usar git. El director técnico copió los PNG, corrió los 5 criterios (typecheck, lint, 4 pruebas, build con `/manifest.webmanifest`, curl a manifest, `sw.js` e icono) y hizo 6 commits en `tarea/02-pwa`.
 - Integración a `main` a la espera de confirmación del fundador. Detalle en [[agentes]] y [[T02-pwa]].
+
+## [2026-11-16] producto | T02 integrada en main; T03 aprobada (OpenCode)
+- Con OK del fundador, `tarea/02-pwa` integrada en `main` (`1315fbf`); typecheck, lint y 4 pruebas pasan en `main`. Sin push.
+- [[T03-entorno-supabase]] APROBADA a la primera: 11 pruebas, build sin `.env.local`, dependencias oficiales. Al integrarla choca solo `README.md` (las dos tareas agregaron una sección al final): se dejan ambas.
+- Pendientes de T03 para la orden T07 (proxy y cabeceras de sesión) anotados en [[agentes]]. Al integrar T03, [[T04-migracion-base-rls]] pasa a `lista`.

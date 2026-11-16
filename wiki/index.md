@@ -16,8 +16,8 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 ### Órdenes (`wiki/producto/ordenes/`)
 Tablero en vivo: `ordenes.base`.
 - [[T01-scaffold]] — Scaffold de `minerva-app` (OpenCode). Aprobada.
-- [[T02-pwa]] — PWA instalable sin cacheo de datos (Antigravity). Aprobada; en `tarea/02-pwa`, falta integrar a `main`.
-- [[T03-entorno-supabase]] — Entorno validado con Zod y clientes de Supabase (OpenCode). Lista.
+- [[T02-pwa]] — PWA instalable sin cacheo de datos (Antigravity). Aprobada e integrada en `main`.
+- [[T03-entorno-supabase]] — Entorno validado con Zod y clientes de Supabase (OpenCode). Aprobada; falta integrar a `main`.
 - [[T04-migracion-base-rls]] — Migración `tenants` + `tenant_users`, RLS y pruebas de aislamiento (Codex). Borrador hasta tener T03 integrada; Supabase ya listo.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Lista.
 
