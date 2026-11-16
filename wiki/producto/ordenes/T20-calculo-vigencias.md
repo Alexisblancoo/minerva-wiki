@@ -29,9 +29,19 @@ confianza: alta
 
 AGENTE: Codex. ZONA CRÍTICA: cálculo de vencimientos. Pruebas
 obligatorias.
-RAMA: tarea/20-calculo-vigencias (creada desde main actualizado)
-DIRECTORIO DE TRABAJO: raíz del repo minerva-app. Leé AGENTS.md
-primero.
+RAMA: tarea/20-calculo-vigencias (YA CREADA por el director técnico)
+DIRECTORIO DE TRABAJO: C:\Users\juice\Minerva-tareas\20-calculo-vigencias
+(abrí ESA carpeta, no C:\Users\juice\Minerva: ahí trabaja otro
+agente). Ya está parada en la rama y con `npm ci` hecho. Leé
+AGENTS.md primero.
+
+## Git en esta tarea
+- No crees ni cambies ramas. Nada de pull, push ni merge.
+- Si tu sandbox te deja escribir en .git, hacé commits chicos (el de
+  pruebas antes que el de implementación).
+- Si un commit falla por permisos, NO reintentes con bypass:
+  dejá los cambios sin commitear, anotalo en la entrega y seguí.
+  El director técnico hace los commits.
 
 ## Objetivo
 Un módulo de funciones puras, sin base de datos, sin red y sin
@@ -111,8 +121,8 @@ export function estadoDelSocio(entrada: {
   `diasAtraso` es 1 el día siguiente.
 
 ## Pasos
-1. `git switch main && git pull && git switch -c
-   tarea/20-calculo-vigencias`.
+1. Confirmá con `git branch --show-current` que estás en
+   tarea/20-calculo-vigencias.
 2. Escribí primero los dos archivos de prueba con todos los casos
    de abajo. Corré `npm run test` y confirmá que fallan.
 3. Implementá hasta que pasen. Commits chicos en español e
@@ -165,9 +175,9 @@ Integración de las dos piezas:
 4. Las mismas pruebas con otra zona horaria. En PowerShell:
    `$env:TZ="Asia/Tokyo"; npm run test; $env:TZ="UTC"; npm run test;
    Remove-Item Env:TZ` -> pasan las dos veces.
-5. `git diff main --stat` -> solo archivos de src/lib/vigencia/.
-6. `git status` limpio y `git branch --show-current` ->
-   tarea/20-calculo-vigencias.
+5. `git diff main --stat` (más `git status --short` si no pudiste
+   commitear) -> solo archivos de src/lib/vigencia/.
+6. `git branch --show-current` -> tarea/20-calculo-vigencias.
 
 ## Entrega (pegame esto de vuelta)
 - Rama usada y `git log --oneline main..HEAD` (el commit de pruebas

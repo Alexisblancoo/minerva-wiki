@@ -89,3 +89,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - A pedido del fundador, el mantenedor creó la organización "Minerva" y el proyecto `minerva-dev` (ref `bovezszyedjaffdahdrx`, `sa-east-1`, plan gratis) con la CLI, y escribió `.env.local` de `minerva-app` sin mostrar claves. La contraseña de la base solo existe dentro de `.env.local`.
 - Verificado sin Docker: listado de migraciones y generación de tipos por `--db-url`. Claves anon y service role responden como se espera. Actualizada [[T04-migracion-base-rls]]: solo falta T03 integrada.
 - Fundador aprueba [[ADR-013-precio-del-piloto]] con el dólar a 11,71 Bs. Rehecha la cuenta en [[precios-y-costos]]: costo fijo 539 Bs/mes, equilibrio con 3 gimnasios, +52 Bs/mes con 3 pilotos.
+
+## [2026-11-15] producto | T02 bloqueada por el sandbox de Antigravity; worktrees por tarea
+- Intento 1 de [[T02-pwa]]: Antigravity no pudo crear la rama (`.git/index.lock: Permission denied`) y un gancho de seguridad frenó el reintento con bypass. No tocó archivos. No cuenta como devuelta: fue un problema de entorno, no de la entrega.
+- Creados worktrees en `C:\Users\juice\Minerva-tareas\` para `tarea/02-pwa` y `tarea/20-calculo-vigencias`. T03 corre en `C:\Users\juice\Minerva` (ya estaba en curso en esa carpeta).
+- [[T02-pwa]] pasa a versión 2 (sin escribir en git; commits del director técnico) y [[T20-calculo-vigencias]] apunta a su worktree. Nota en [[agentes]].

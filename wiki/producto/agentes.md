@@ -27,6 +27,10 @@ La lista completa y las olas están en [[hito-1-tareas]]. El estado de cada orde
 
 ![[ordenes.base#Por agente]]
 
+## Cómo trabaja cada agente (carpetas)
+- Cada tarea en paralelo tiene su propia carpeta (worktree de git) en `C:\Users\juice\Minerva-tareas\NN-nombre`, ya parada en su rama y con `npm ci` hecho. `C:\Users\juice\Minerva` queda para una sola tarea a la vez.
+- **Antigravity no puede escribir en `.git`** (sandbox, 2026-11-15, intento 1 de T02): sus órdenes le prohíben comandos git que escriban y el director técnico hace los commits.
+
 ## Notas de revisión
 - **T01:** el diff coincide con la orden y corrí typecheck, lint, test y build por mi cuenta: pasan. `cn` y `@tailwindcss/turbopack` los revisé en npm y son legítimos (el primero lo mantiene el autor de shadcn). `next.config.ts` con `cacheComponents` y `partialPrefetching` es el valor por defecto de la plantilla de Next 16.4.6, comprobado generando una plantilla limpia; no lo agregó el agente.
 - **Pendientes que salen de T01:** (1) 7 vulnerabilidades moderadas en `npm audit`, tarea aparte; (2) decidir antes de T07 si se mantiene `cacheComponents`, porque exige envolver en Suspense las páginas que leen cookies de sesión.

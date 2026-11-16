@@ -15,7 +15,7 @@ relacionadas:
   - "[[ADR-003-monolito-nextjs-typescript]]"
   - "[[seguridad]]"
 creado: 2026-11-13
-actualizado: 2026-11-13
+actualizado: 2026-11-15
 confianza: alta
 ---
 
@@ -23,16 +23,27 @@ confianza: alta
 **Para qué sirve:** Trazabilidad: revisar la entrega contra lo que se pidió.
 **Cómo se usa:** Copiar el bloque al agente asignado. Estado de la tarea en [[agentes]].
 
+> **Versión 2 (2026-11-15).** El primer intento de Antigravity quedó bloqueado en el paso 1: su sandbox no puede escribir en `.git` (`index.lock: Permission denied`) y un gancho de seguridad frenó el reintento con bypass. No tocó ningún archivo. Esta versión le da un worktree ya preparado en `C:\Users\juice\Minerva-tareas\02-pwa` y le prohíbe escribir en git; los commits los hace el director técnico al revisar.
+
 ````
 # ORDEN T02 — Configuración PWA de minerva-app
 
 AGENTE: Antigravity (Gemini Flash). Es configuración y assets
 acotados, de bajo riesgo.
-RAMA: tarea/02-pwa (creada desde main)
-DIRECTORIO DE TRABAJO: la raíz del repo minerva-app (donde está
-package.json). Si no lo tenés: `git clone
-https://github.com/Alexisblancoo/minerva-app.git` y trabajá en la
-carpeta resultante. Luego `npm install`.
+RAMA: tarea/02-pwa (YA CREADA por el director técnico)
+DIRECTORIO DE TRABAJO: C:\Users\juice\Minerva-tareas\02-pwa
+(abrí ESA carpeta como espacio de trabajo, no C:\Users\juice\Minerva).
+Ya está parada en tarea/02-pwa y con `npm ci` hecho.
+
+## REGLA DE GIT PARA ESTA TAREA (tu sandbox no puede escribir en .git)
+- NO ejecutes ningún comando git que escriba: nada de switch,
+  checkout, pull, add, commit, stash, branch ni reset.
+- Solo podés usar git para LEER: `git status`, `git diff`,
+  `git diff --stat`, `git branch --show-current`.
+- Dejá todos tus cambios SIN commitear en la carpeta. El director
+  técnico revisa y hace los commits.
+- Si un comando falla por permisos, NO reintentes con bypass del
+  sandbox: anotalo en la entrega y seguí con el resto.
 
 ## Objetivo
 Hacer que la app sea instalable como PWA en el celular (manifest,
@@ -76,7 +87,8 @@ iconos y service worker mínimo) SIN cachear ningún dato.
 - NO usar `any` ni `// @ts-ignore`.
 
 ## Pasos
-1. `git switch main && git pull && git switch -c tarea/02-pwa`.
+1. Confirmá con `git branch --show-current` que estás en
+   tarea/02-pwa. NO crees ni cambies ramas.
 2. src/app/manifest.ts exporta `default function manifest():
    MetadataRoute.Manifest` con:
    name "Minerva", short_name "Minerva", description "Gestión para
@@ -119,8 +131,8 @@ iconos y service worker mínimo) SIN cachear ningún dato.
      "addAll" (guardia contra cacheo accidental).
 9. README.md: sección "PWA" de 5 líneas: qué hace, que el service
    worker solo se registra en producción y que no cachea datos.
-10. Commits chicos en español e imperativo en tarea/02-pwa. NO push,
-    NO merge a main.
+10. NO hagas commits (ver REGLA DE GIT). NO push, NO merge a main.
+    Los PNG y el resto de los archivos quedan sin commitear.
 
 ## Criterios de aceptación (corré cada uno y pegá la salida)
 1. `npm run typecheck` -> sin errores.
@@ -135,13 +147,13 @@ iconos y service worker mínimo) SIN cachear ningún dato.
      Content-Type javascript y Cache-Control no-cache.
    - `curl.exe -sI http://localhost:3000/icons/icon-512.png` -> 200.
    Detené el servidor al terminar.
-6. `git diff main --stat` -> solo archivos de la lista permitida;
-   package.json y package-lock.json SIN cambios.
-7. `git status` limpio y `git branch --show-current` ->
-   tarea/02-pwa.
+6. `git status --short` -> solo archivos de la lista permitida
+   (modificados o nuevos); package.json y package-lock.json SIN
+   cambios.
+7. `git branch --show-current` -> tarea/02-pwa.
 
 ## Entrega (pegame esto de vuelta)
-- Rama usada y `git log --oneline main..HEAD`.
+- Salida de `git status --short` y `git diff --stat`.
 - Salida literal de los comandos 1 a 4 y de los 3 curl del punto 5.
 - `git diff main --stat`.
 - Cómo generaste los PNG (herramienta usada) y confirmación de que
