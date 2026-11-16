@@ -15,7 +15,7 @@ confianza: baja
 
 | Agente | Asignadas | Aprobadas a la primera | Devueltas | Sirve para |
 | --- | --- | --- | --- | --- |
-| OpenCode (DeepSeek V4.1 Flash) | 3 | 3 | 0 | Boilerplate, configuración e infraestructura chica: T01 (13 min), T03 (23 min) y T09 bien, explica cada desvío, prueba que sus guardias no den falso verde y no sale del alcance |
+| OpenCode (DeepSeek V4.1 Flash) | 4 | 4 | 0 | Boilerplate, configuración e infraestructura chica: T01 (13 min), T03 (23 min) y T09 bien; también revisión adversaria (T05 encontró un agujero real de RLS), explica cada desvío, prueba que sus guardias no den falso verde y no sale del alcance |
 | Hermes Agent | 0 | 0 | 0 | [HIPÓTESIS] pruebas independientes |
 | Antigravity (Gemini) | 1 | 1 | 0 | Código acotado de UI/config: T02 salió correcta y dentro del alcance, pero su sandbox no puede escribir en `.git`, ni crear carpetas, ni correr test/build en la carpeta de trabajo. Hay que verificar y commitear todo por fuera |
 | Codex (GPT Luna) | 2 | 1 | 1 | Lógica de zona crítica con pruebas primero: T20 correcta, 30 pruebas que detectan los errores reales. Su sandbox no puede escribir en `.git`; hay que lanzarlo con `codex exec -C <carpeta de la tarea>` y commitear por fuera |

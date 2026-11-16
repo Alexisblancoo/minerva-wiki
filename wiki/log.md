@@ -139,3 +139,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T05-revision-rls]] encontró un agujero: un usuario desactivado seguía leyendo su propia fila de `tenant_users`. El director técnico escribió la migración `exigir_membresia_activa_en_fila_propia` en la rama de la T05; **no está aplicada**, falta el OK explícito del fundador.
 - [[T06-login]] y [[T08-alta-admin]] fueron detenidas por Claude Code porque la máquina se quedó sin memoria (3,4 GB de RAM, 0,2 GB libres). El trabajo a medias quedó sin commitear en sus worktrees. La T08 ya dejó creada la demo en `minerva-dev`, sin residuos de prueba.
 - Regla nueva: un agente pesado (Codex con build) a la vez, con los demás programas cerrados.
+
+## [2026-11-16] producto | T05 aprobada y corrección de RLS aplicada
+- Con OK del fundador se aplicó en `minerva-dev` la migración `exigir_membresia_activa_en_fila_propia`: un usuario desactivado ya no lee ninguna fila de `tenant_users`. Política verificada en la base.
+- [[T05-revision-rls]] APROBADA: 33 pruebas de integración dos veces seguidas, sin residuos. Rama `tarea/05-revision-rls` con 3 commits, lista para integrar con OK del fundador.
+- T06 y T08 las relanza el fundador a mano, de a una.

@@ -6,7 +6,7 @@ hito: 1
 agente: OpenCode
 rama: tarea/05-revision-rls
 zona_critica: true
-estado: en-curso
+estado: aprobada
 depende_de: [T04]
 fuentes: []
 relacionadas:
@@ -119,3 +119,6 @@ Podés agregar más casos que se te ocurran; cada uno con su `it`.
   (o "ninguno", diciendo qué intentaste).
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-16)
+**APROBADA.** OpenCode escribió 16 pruebas adversarias (`fa254b0`, `ef4288d`) y encontró un agujero: la rama "fila propia" de la política de lectura de `tenant_users` no exigía `activo`, así que un usuario desactivado seguía viendo su tenant y su rol. El director técnico escribió la migración `20261116075250_exigir_membresia_activa_en_fila_propia.sql` (`1a57a9b`), aplicada en `minerva-dev` con OK del fundador. 33 pruebas de integración pasan dos veces seguidas, sin residuos `t05-%`.
