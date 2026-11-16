@@ -6,7 +6,7 @@ hito: 1
 agente: OpenCode
 rama: tarea/09-ci
 zona_critica: false
-estado: en-curso
+estado: aprobada
 depende_de: [T03]
 fuentes: []
 relacionadas:

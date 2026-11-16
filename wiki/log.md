@@ -112,3 +112,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Con OK del fundador: [[T03-entorno-supabase]] (`bf96504`, conflicto de `README.md` resuelto conservando ambas secciones) y [[T20-calculo-vigencias]] (`2b703a7`) integradas en `main`.
 - Creados worktrees `tarea/04-migracion-base-rls` (con `.env.local` copiado, ignorado por git) y `tarea/09-ci` en `C:\Users\juice\Minerva-tareas\`.
 - [[T04-migracion-base-rls]] pasa a `en-curso` y apunta a su worktree. Creada [[T09-ci]] (OpenCode). Las dos las lanza el director técnico.
+
+## [2026-11-16] producto | T09 aprobada (OpenCode), CI verde en GitHub
+- [[T09-ci]] APROBADA a la primera: workflow con permisos de solo lectura, sin secretos, acciones v7 verificadas. Rama `tarea/09-ci` subida a GitHub; la primera corrida pasó en 1m14s. Integración a `main` a la espera del fundador.
+- OpenCode desde la terminal necesita `-m opencode/deepseek-v4.1-flash-free#high`; sin eso falla con un modelo retirado. Nota en [[agentes]].
