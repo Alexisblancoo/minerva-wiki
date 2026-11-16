@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/08-alta-admin
 zona_critica: true
-estado: en-curso
+estado: aprobada
 depende_de: [T04]
 fuentes: []
 relacionadas:
@@ -149,3 +149,6 @@ commitear y anotalo. El director técnico commitea.
 - Salida literal de los criterios 1 a 8 (contraseñas tapadas).
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-16)
+**APROBADA.** Reanudada tras el corte por memoria. `altaGimnasio` valida con Zod, crea tenant `piloto`, cuentas y membresías, y ante cualquier fallo borra solo lo creado en esa corrida (probado contra una cuenta preexistente). Contraseñas de 27 caracteres con `randomBytes`. `allowImportingTsExtensions` agregado a `tsconfig.json` para el import `.ts` de la demo. Verificado por el director técnico: typecheck, lint, 47 pruebas, 22 de integración, build y `admin:demo`; en la base, 0 residuos `t08-%` y la demo con 2 membresías. El director técnico revirtió el escape `&#63;` en el badge del README (fuera de alcance). Commits `6b25f49`, `90c6cda`, `d3dd0d6`.

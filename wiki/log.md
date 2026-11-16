@@ -153,3 +153,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T06-login]] APROBADA tras reanudar: login con correo y contraseña, sesión validada con `getUser()` detrás de `<Suspense>`. 3 commits en `tarea/06-login`; integración a la espera del fundador.
 - `codex exec` de esta versión no acepta `--full-auto`: se lanza con `-s workspace-write`. Nota en [[agentes]].
 - [[T08-alta-admin]] relanzada sola.
+
+## [2026-11-16] producto | T08 aprobada (Codex): ola 3 completa
+- [[T08-alta-admin]] APROBADA: `npm run admin:alta` y `npm run admin:demo`, con rollback todo o nada. La demo "Gimnasio Demo Minerva" queda en `minerva-dev`; sus contraseñas se obtienen con `npm run admin:demo -- --reset`.
+- Ola 3 completa: T05 en `main`; T06 y T08 aprobadas en sus ramas, integración a la espera del fundador. Falso positivo del criterio de acentos con URL anotado en [[agentes]].
