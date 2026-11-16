@@ -94,3 +94,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Intento 1 de [[T02-pwa]]: Antigravity no pudo crear la rama (`.git/index.lock: Permission denied`) y un gancho de seguridad frenó el reintento con bypass. No tocó archivos. No cuenta como devuelta: fue un problema de entorno, no de la entrega.
 - Creados worktrees en `C:\Users\juice\Minerva-tareas\` para `tarea/02-pwa` y `tarea/20-calculo-vigencias`. T03 corre en `C:\Users\juice\Minerva` (ya estaba en curso en esa carpeta).
 - [[T02-pwa]] pasa a versión 2 (sin escribir en git; commits del director técnico) y [[T20-calculo-vigencias]] apunta a su worktree. Nota en [[agentes]].
+
+## [2026-11-16] producto | T02 aprobada (Antigravity), pendiente de integrar
+- Código correcto y dentro del alcance. El sandbox del agente no le dejó escribir iconos, ni correr test/build, ni usar git. El director técnico copió los PNG, corrió los 5 criterios (typecheck, lint, 4 pruebas, build con `/manifest.webmanifest`, curl a manifest, `sw.js` e icono) y hizo 6 commits en `tarea/02-pwa`.
+- Integración a `main` a la espera de confirmación del fundador. Detalle en [[agentes]] y [[T02-pwa]].

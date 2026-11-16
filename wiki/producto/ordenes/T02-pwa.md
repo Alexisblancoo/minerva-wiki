@@ -6,7 +6,7 @@ hito: 1
 agente: Antigravity
 rama: tarea/02-pwa
 zona_critica: false
-estado: lista
+estado: aprobada
 fuentes: []
 relacionadas:
   - "[[plan-construccion]]"
