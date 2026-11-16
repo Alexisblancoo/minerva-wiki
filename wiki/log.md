@@ -116,3 +116,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T09 aprobada (OpenCode), CI verde en GitHub
 - [[T09-ci]] APROBADA a la primera: workflow con permisos de solo lectura, sin secretos, acciones v7 verificadas. Rama `tarea/09-ci` subida a GitHub; la primera corrida pasó en 1m14s. Integración a `main` a la espera del fundador.
 - OpenCode desde la terminal necesita `-m opencode/deepseek-v4.1-flash-free#high`; sin eso falla con un modelo retirado. Nota en [[agentes]].
+
+## [2026-11-16] producto | T04 devuelta a Codex con correcciones
+- La migración está aplicada en `minerva-dev` y su lógica de seguridad es correcta (verificado con consultas de solo lectura y `supabase db advisors`, sin hallazgos). Limpieza de pruebas sin residuos.
+- Devuelta por codificación rota y secciones borradas en README, pruebas agrupadas sin verificación de "nada cambió", privilegios sobrantes de `authenticated` y script `db:types` solo para Windows. Orden de corrección guardada al final de [[T04-migracion-base-rls]]; detalle en [[agentes]].

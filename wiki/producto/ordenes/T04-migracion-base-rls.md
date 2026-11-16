@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/04-migracion-base-rls
 zona_critica: true
-estado: en-curso
+estado: devuelta
 depende_de: [T03]
 fuentes: []
 relacionadas:
@@ -237,4 +237,121 @@ Políticas y permisos
 - El SQL completo de la migración.
 - Comando exacto con el que generaste los tipos.
 - Qué NO pudiste hacer o qué decidiste distinto a la orden y por qué.
+````
+
+## Corrección 1 (2026-11-16) — devuelta
+
+**Motivo:** README guardado en otra codificación (acentos rotos) y con las secciones de T02/T03 borradas o cortadas; pruebas agrupadas en 3 bloques sin verificar con admin que nada cambió; el rol `authenticated` conserva `TRUNCATE`, `TRIGGER` y `REFERENCES` (verificado con `supabase db query --read-only`); script `db:types` solo para Windows. Lo que estuvo bien: el SQL de la migración, la cobertura de casos, la limpieza sin residuos y el revisor de seguridad de Supabase sin hallazgos.
+
+````
+# CORRECCIÓN T04 — devuelta por el director técnico
+
+AGENTE: Codex. ZONA CRÍTICA. Seguís en la misma carpeta y la misma rama:
+C:\Users\juice\Minerva-tareas\04-migracion-base-rls (tarea/04-migracion-base-rls).
+Tus cambios de la entrega anterior siguen ahí, sin commitear. NO los descartes:
+corregí sobre ellos. En PowerShell usá `npx.cmd` y `npm.cmd`.
+
+## Qué estuvo bien (no lo rompas)
+- El SQL de la migración 20261116060609_base_tenants.sql es correcto y ya está
+  aplicado. NO lo edites.
+- Las pruebas cubren los casos pedidos, pasan dos veces seguidas y la limpieza
+  no deja residuos (verificado en la base: 0 tenants, 0 usuarios t04-).
+- Los tipos generados y el genérico Database en los tres clientes.
+
+## Qué hay que corregir
+
+### 1. Codificación (bloqueante)
+README.md, tests/integration/rls-base.test.ts y tests/integration/ayudas.ts
+quedaron guardados en una codificación que NO es UTF-8: los acentos se ven
+como "�" (ej. "Instalaci�n", "a�sla", "recepci�n"). TODO archivo de texto que
+escribas debe quedar en UTF-8 sin BOM. Si escribís desde PowerShell, no uses
+Set-Content/Out-File sin -Encoding; preferí escribir con node:
+`node -e "require('fs').writeFileSync(ruta, contenido, 'utf8')"` o tu
+herramienta de edición de archivos.
+
+### 2. README.md (bloqueante)
+Borraste la sección "Variables de entorno" (es de la tarea T03) y cortaste la
+sección "PWA" (tarea T02). Hacé esto:
+- Restaurá README.md exactamente como está en main:
+  `git show main:README.md` y escribilo en UTF-8 (sin cambiar nada).
+- Agregá AL FINAL una sección "## Base de datos" de 8 líneas como máximo, en
+  español correcto con acentos, en infinitivo (ej. "Aplicar migraciones:"),
+  con: cómo aplicar migraciones, cómo regenerar tipos, cómo correr las pruebas
+  de integración y qué variables hacen falta.
+- Resultado esperado: `git diff main -- README.md` muestra SOLO líneas
+  agregadas al final.
+
+### 3. Pruebas de integración más precisas (bloqueante)
+En tests/integration/rls-base.test.ts:
+- Partí los 3 bloques grandes en UN `it` POR CASO (un caso = una afirmación de
+  la lista de la orden T04, paso 9). Nombres en español que digan qué se
+  verifica. Así, si algo falla, se sabe qué.
+- Donde hoy aceptás "error o 0 filas", agregá además la verificación con el
+  cliente admin de que NADA cambió:
+  a. Recepción de A intenta cambiar su rol a 'dueno' -> con admin, su rol
+     sigue siendo 'recepcion'.
+  b. Dueño de A intenta borrar el tenant A -> con admin, el tenant A sigue
+     existiendo.
+  c. Dueño de A intenta insertarse en tenant_users de B -> con admin, no
+     existe ninguna fila (tenant B, usuario dueño de A).
+  d. Dueño de A intenta insertar un tenant -> con admin, no existe ningún
+     tenant con ese nombre.
+- La prueba de "baja" (activo = false) debe correr de forma que no afecte a las
+  demás: dejala como último caso del archivo, o restaurá activo = true al
+  terminarla.
+
+### 4. Migración nueva para quitar privilegios sobrantes (bloqueante)
+Verificado en la base: el rol authenticated conserva TRUNCATE, TRIGGER y
+REFERENCES sobre public.tenants y public.tenant_users (Supabase los concede por
+defecto). TRUNCATE ignora RLS. La orden pedía que authenticated solo tuviera
+SELECT (y UPDATE de dos columnas en tenants).
+- Creá una migración NUEVA con `npx.cmd --yes supabase migration new
+  quitar_privilegios_sobrantes` (no edites la anterior) con:
+  - revoke truncate, references, trigger on public.tenants,
+    public.tenant_users from authenticated;
+  - alter default privileges for role postgres in schema public revoke
+    truncate, references, trigger on tables from anon, authenticated;
+    (para que las tablas futuras no los reciban)
+  - Un comentario arriba explicando por qué.
+- Aplicala con `npx.cmd --yes supabase db push --db-url` (valor de
+  SUPABASE_DB_URL de .env.local, sin mostrarlo). Si la CLI te pide
+  confirmación, usá `--yes`.
+- Regenerá los tipos con `npm.cmd run db:types` (deberían quedar iguales).
+
+### 5. Script db:types portable (no bloqueante, pero hacelo)
+El script inline de package.json usa `npx.cmd`, que no existe en Linux/macOS.
+Movelo a scripts/db-types.mjs (archivo nuevo permitido):
+- Carga .env.local con `loadEnvConfig` de `@next/env` (ya está instalado como
+  dependencia de next).
+- Usa `npx.cmd` en Windows y `npx` en el resto (`process.platform`).
+- No imprime la cadena de conexión.
+- Escribe src/lib/supabase/database.types.ts.
+package.json: "db:types": "node scripts/db-types.mjs". Nada más cambia en
+package.json.
+
+## Archivos que podés tocar en esta corrección
+README.md, tests/integration/*, supabase/migrations/ (solo la migración
+nueva), scripts/db-types.mjs, package.json (solo el script db:types),
+src/lib/supabase/database.types.ts (solo regenerado).
+
+## Criterios de aceptación (corré cada uno y pegá la salida)
+1. `npm.cmd run typecheck` -> sin errores.
+2. `npm.cmd run lint` -> sin errores.
+3. `npm.cmd run test` -> pasan todos y NO corre tests/integration/.
+4. `npm.cmd run test:integration` dos veces seguidas -> pasan las dos; pegá
+   la lista de nombres de las pruebas (deben ser unas 17).
+5. `npm.cmd run build` -> éxito.
+6. Ningún archivo de texto cambiado o nuevo contiene el carácter de reemplazo:
+   `node -e "const fs=require('fs');const {execSync}=require('child_process');const fs2=execSync('git ls-files -m -o --exclude-standard',{encoding:'utf8'}).split(/\r?\n/).filter(f=>f&&!f.endsWith('.png'));const malos=fs2.filter(f=>fs.readFileSync(f,'utf8').includes('\uFFFD'));console.log(malos.length?'MAL: '+malos.join(', '):'OK: '+fs2.length+' archivos en UTF-8')"`
+7. `git diff main -- README.md` -> solo líneas agregadas al final.
+8. `git status --short` -> solo archivos permitidos.
+
+## Git
+No hagas commits si tu sandbox no puede escribir en .git (no reintentes con
+bypass ni cambies configuración). El director técnico commitea.
+
+## Entrega
+- Salida literal de los criterios 1 a 8 (sin claves ni cadena de conexión).
+- SQL completo de la migración nueva.
+- Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
