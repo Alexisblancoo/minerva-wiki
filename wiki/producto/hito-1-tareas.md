@@ -12,6 +12,9 @@ relacionadas:
   - "[[T03-entorno-supabase]]"
   - "[[T04-migracion-base-rls]]"
   - "[[T20-calculo-vigencias]]"
+  - "[[T07-guardas-rol]]"
+  - "[[T10-estructura-ui]]"
+  - "[[T11-verificacion-hito-1]]"
 creado: 2026-11-15
 actualizado: 2026-11-15
 confianza: media
@@ -37,11 +40,11 @@ confianza: media
 | T04 | Migración `tenants` + `tenant_users`, RLS, tipos y pruebas de aislamiento | Codex | sí | T03 + proyecto Supabase | [[T04-migracion-base-rls]] |
 | T05 | Revisión adversaria de RLS: un agente distinto intenta romper el aislamiento y agrega las pruebas que falten | OpenCode | sí | T04 | [[T05-revision-rls]] (aprobada) |
 | T06 | Login con correo y contraseña (Supabase Auth, acciones de servidor, Zod) | Codex | sí | T04 | [[T06-login]] (aprobada) |
-| T07 | Sesión en servidor, guardas por rol y protección de rutas | Codex | sí | T06 | por escribir |
+| T07 | Sesión en servidor, guardas por rol y protección de rutas | Codex | sí | T06 | [[T07-guardas-rol]] |
 | T08 | Script de admin para alta de negocio y usuarios, y datos de demostración | Codex | sí | T04 | [[T08-alta-admin]] (aprobada) |
 | T09 | CI en GitHub Actions: typecheck, lint, test y build en cada rama | OpenCode | no | T03 | por escribir |
-| T10 | Estructura de la app por rol, mobile-first (navegación, pantalla vacía) | Antigravity | no | T07 | por escribir |
-| T11 | Verificación del Hito 1 según [[plan-construccion]] y `npm audit` | OpenCode | no | T05 a T10 | por escribir |
+| T10 | Estructura de la app por rol, mobile-first (navegación, pantalla vacía) | Antigravity | no | T07 | [[T10-estructura-ui]] |
+| T11 | Verificación del Hito 1 según [[plan-construccion]] y `npm audit` | OpenCode | no | T05 a T10 | [[T11-verificacion-hito-1]] |
 
 Adelantada del Hito 2: **T20**, cálculo de vigencias ([[T20-calculo-vigencias]], Codex, zona crítica). Es lógica pura y no depende de la base de datos.
 
@@ -93,3 +96,6 @@ flowchart LR
 ## Pendientes que bloquean
 - ~~**Antes de T04:** proyecto de Supabase de desarrollo y `.env.local`.~~ Hecho el 2026-11-15 (ver [[T04-migracion-base-rls]]).
 - ~~**Antes de T07:** decidir si se mantiene `cacheComponents`.~~ Decidido el 2026-11-16: se mantiene (ver [[T06-login]]).
+
+## Ola 4: en serie, no en paralelo
+T07 → T10 → T11 dependen una de la otra y la máquina tiene 3,4 GB de RAM, así que van de a una. La T07 fija el contrato (`RUTAS`, `getContexto`, `requerirRol`) para que la T10 no tenga que esperar nombres. Los prompts listos para pegar están en `C:\Users\juice\Minerva-tareas\prompts\`.

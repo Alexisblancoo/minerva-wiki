@@ -157,3 +157,10 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T08 aprobada (Codex): ola 3 completa
 - [[T08-alta-admin]] APROBADA: `npm run admin:alta` y `npm run admin:demo`, con rollback todo o nada. La demo "Gimnasio Demo Minerva" queda en `minerva-dev`; sus contraseñas se obtienen con `npm run admin:demo -- --reset`.
 - Ola 3 completa: T05 en `main`; T06 y T08 aprobadas en sus ramas, integración a la espera del fundador. Falso positivo del criterio de acentos con URL anotado en [[agentes]].
+
+## [2026-11-16] producto | Ola 3 integrada y órdenes de la ola 4
+- Con OK del fundador, [[T06-login]] (`897c1aa`) y [[T08-alta-admin]] (`335ba52`) integradas en `main`, sin conflictos, y README puesto al día (`971480d`). En `main`: typecheck, lint, 53 pruebas, 42 de integración y build pasan. Subido a GitHub.
+- Escritas [[T07-guardas-rol]] (Codex, lista, worktree creado), [[T10-estructura-ui]] (Antigravity) y [[T11-verificacion-hito-1]] (OpenCode), las dos últimas en borrador hasta integrar la anterior.
+- Decisiones de la T07: rutas `/panel` y `/ajustes` solo dueño; `/hoy`, `/socios` y `/pagos` ambos; recepción en ruta del dueño va a `/hoy`; con varias membresías se usa la más antigua.
+- Riesgo detectado al escribirlas: con `cacheComponents`, lo que una página dibuja fuera del `<Suspense>` que llama a `requerirRol` se prerenderiza y se envía a cualquiera. Las tres órdenes lo exigen o lo verifican.
+- El criterio de acentos ahora ignora URL (falso positivo de T06 y T08).
