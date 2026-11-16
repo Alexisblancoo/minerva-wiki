@@ -51,8 +51,10 @@ Tablero en vivo: `decisiones.base`.
 - [[ADR-010-demo-desechable-fase-0]] — *(Reemplazado por ADR-011)* Demo desechable de 3 pantallas en Fase 0.
 - [[ADR-011-construccion-mvp-antes-visitas]] — Construcción del MVP en `minerva-app` hasta Hito 3 (límite 3 semanas) antes de visitas.
 - [[ADR-012-regla-de-vigencias-y-renovacion]] — Planes en días o meses calendario, vencimiento inclusivo y desde cuándo corre una renovación.
+- [[ADR-013-precio-del-piloto]] — Piloto a 250 Bs/mes hasta 200 socios (350 hasta 500), seña del primer mes por QR y precio de fundador 12 meses.
 
 ## Negocio (`wiki/negocio/`)
+- [[precios-y-costos]] — Cuenta de costos fijos y de WhatsApp, punto de equilibrio en dos escenarios de tipo de cambio y cifras por confirmar.
 - [[competidor-agencia-sistemas-a-medida]] — Agencia boliviana de sistemas personalizados vista en 4 videos; datos limitados.
 - [[vertical-clinicas]] — Hipótesis de un segundo vertical (agenda y recordatorio de turnos); en espera, sin código, con condición de apertura.
 

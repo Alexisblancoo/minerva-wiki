@@ -31,6 +31,6 @@ confianza: media
 1. **Límite de 3 semanas (Hito 3), vence el 2026-12-04:** Si Hito 3 no está listo ese día, parar y revisar alcance ([[ADR-011-construccion-mvp-antes-visitas]]).
 2. **Hosting comercial (`ADR-009`):** Decidir en un ADR dedicado entre Vercel Pro o alternativa con plan gratuito comercial y sumar costo fijo a `negocio/` ([[ADR-009-hosting-y-regla-comercial]]).
 3. **Plan pago de Supabase:** Activar plan con backups desde el primer cliente que paga (`raw/fundacion/2026-11-13-plan-fundacional.md`).
-4. **Tarifa Meta Bolivia y tope de avisos:** `[PENDIENTE: investigar]` tarifa oficial de plantillas de utilidad para fijar tope por socio y precio del piloto en `negocio/` ([[ADR-001-whatsapp-numero-central-y-tope]]).
+4. **Tarifa Meta Bolivia y tope de avisos:** precio del piloto fijado en 250 Bs/mes ([[ADR-013-precio-del-piloto]]) con una tarifa de 0,0113 USD por aviso tomada de terceros. `[PENDIENTE: investigar]` confirmar la tarifa oficial y el tipo de cambio real en [[precios-y-costos]] ([[ADR-001-whatsapp-numero-central-y-tope]]).
 5. **Revisión de alcance tras Fase 0:** Si >= 3 de 10 negocios piden paquetes por clases, reabrir [[ADR-002-alcance-mvp-planes-roles-y-pagos]] antes de pasar a Fase 1.
 

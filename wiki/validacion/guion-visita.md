@@ -47,8 +47,8 @@ confianza: media
 > "Mire, este es el sistema funcionando en el celular: acá ve quién debe y quién vence esta semana, acá busca al socio en la puerta y le sale al instante si está al día o vencido, y con esto mismo se programa el aviso automático de WhatsApp desde el número de avisos nombrando a su negocio."
 
 1. **Objeción número central (`S-08`):** *"¿Le molestaría que el recordatorio salga de un número de avisos de Minerva nombrando a su gimnasio y derivando consultas a su WhatsApp?"*
-2. **Anclaje de precio (`S-09`):** Decir textualmente: *"El piloto cuesta `[PRECIO]` Bs al mes"* y **anotar la reacción textual** (sin bajar el precio de inmediato ni preguntar cuánto pagaría).
+2. **Anclaje de precio (`S-09`):** Decir textualmente: *"El piloto cuesta 250 bolivianos al mes"* ([[ADR-013-precio-del-piloto]]; 350 si pasa de 200 socios activos) y **anotar la reacción textual** (sin bajar el precio de inmediato ni preguntar cuánto pagaría).
 3. **Cierre con compromiso real (`S-05`, [[tablero-seguir-parar]]):**
-   - Pedir una **seña por QR**, **reembolsable si en 30 días no está funcionando**.
+   - Pedir una **seña por QR de 250 Bs (el primer mes)**, **reembolsable si en 30 días no está funcionando**.
    - Si no acepta pagar la seña en el momento, pedir **confirmación escrita por WhatsApp** con el **monto** y la **fecha de inicio** acordada.
    - *(Recordatorio: un "sí" verbal sin seña ni confirmación escrita por WhatsApp no cuenta como piloto cerrado en [[tablero-seguir-parar]]).*

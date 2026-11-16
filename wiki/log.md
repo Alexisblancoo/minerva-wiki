@@ -79,3 +79,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Órdenes listas para lanzar en paralelo: [[T02-pwa]] (Antigravity), [[T03-entorno-supabase]] (OpenCode) y [[T20-calculo-vigencias]] (Codex, adelantada del Hito 2).
 - [[T04-migracion-base-rls]] queda en borrador: necesita T03 integrada y que el fundador cree el proyecto de Supabase y cargue `.env.local`. Nota agregada en [[multi-tenant-rls]]: la primera migración es más restrictiva que la matriz.
 - Sin verificar: que la CLI de Supabase aplique migraciones y genere tipos sin Docker en esta máquina.
+
+## [2026-11-15] decidir | Precio del piloto: 250 Bs/mes (ADR-013)
+- El fundador delegó la definición del precio. Creados [[ADR-013-precio-del-piloto]] y [[precios-y-costos]]; reemplazado `[PRECIO]` en [[guion-visita]]; actualizados `S-09` en [[supuestos]] y [[roadmap]].
+- Cifras de costo tomadas de búsquedas web, no de facturas: Supabase Pro 25 USD/mes, hosting 20 USD/mes (`[SUPUESTO]`), aviso de WhatsApp 0,0113 USD (terceros, sin confirmar en Meta).
+- Pendiente del fundador: a cuánto le sale hoy el dólar al pagar servicios del exterior. Con 7 Bs el equilibrio es 2 gimnasios; con 15 Bs, 4.
