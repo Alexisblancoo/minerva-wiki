@@ -134,3 +134,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Wiki subida a GitHub. CI de `main` verde (run 43822526480).
 - Decisión: se mantiene `cacheComponents`; la guía de Next 16 incluida en el proyecto explica cómo leer la sesión detrás de `<Suspense>`.
 - Creadas [[T05-revision-rls]] (OpenCode), [[T06-login]] (Codex) y [[T08-alta-admin]] (Codex), con worktrees en `C:\Users\juice\Minerva-tareas\` (node_modules copiado de `main` con robocopy en ~80 s en lugar de `npm ci`). Las órdenes de Codex exigen editar con apply_patch y traen el criterio que detecta acentos rotos.
+
+## [2026-11-16] producto | Ola 3: hallazgo de la T05 y Codex cortado por memoria
+- [[T05-revision-rls]] encontró un agujero: un usuario desactivado seguía leyendo su propia fila de `tenant_users`. El director técnico escribió la migración `exigir_membresia_activa_en_fila_propia` en la rama de la T05; **no está aplicada**, falta el OK explícito del fundador.
+- [[T06-login]] y [[T08-alta-admin]] fueron detenidas por Claude Code porque la máquina se quedó sin memoria (3,4 GB de RAM, 0,2 GB libres). El trabajo a medias quedó sin commitear en sus worktrees. La T08 ya dejó creada la demo en `minerva-dev`, sin residuos de prueba.
+- Regla nueva: un agente pesado (Codex con build) a la vez, con los demás programas cerrados.
