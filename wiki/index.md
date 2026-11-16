@@ -18,8 +18,8 @@ Tablero en vivo: `ordenes.base`.
 - [[T01-scaffold]] — Scaffold de `minerva-app` (OpenCode). Aprobada.
 - [[T02-pwa]] — PWA instalable sin cacheo de datos (Antigravity). Aprobada e integrada en `main`.
 - [[T03-entorno-supabase]] — Entorno validado con Zod y clientes de Supabase (OpenCode). Aprobada e integrada en `main`.
-- [[T04-migracion-base-rls]] — Migración `tenants` + `tenant_users`, RLS y pruebas de aislamiento (Codex). Aprobada tras una corrección; falta integrar a `main`.
-- [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada; CI verde en GitHub, falta integrar a `main`.
+- [[T04-migracion-base-rls]] — Migración `tenants` + `tenant_users`, RLS y pruebas de aislamiento (Codex). Aprobada tras una corrección e integrada en `main`.
+- [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 
 ## Validación (`wiki/validacion/`)

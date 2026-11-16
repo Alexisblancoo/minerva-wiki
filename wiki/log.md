@@ -124,3 +124,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T04 aprobada tras una corrección (Codex)
 - [[T04-migracion-base-rls]] APROBADA: dos migraciones aplicadas en `minerva-dev` (`base_tenants`, `quitar_privilegios_sobrantes`); `authenticated` solo con SELECT y UPDATE de dos columnas, verificado en la base. 17 pruebas de integración dos veces seguidas, sin residuos.
 - Acentos reemplazados por `?` en textos (defecto del sandbox de Codex) corregidos por el director técnico. 5 commits en `tarea/04-migracion-base-rls`. Integración a la espera del fundador, junto con [[T09-ci]].
+
+## [2026-11-16] producto | Ola 2 integrada en main y README reescrito
+- Con OK del fundador: [[T09-ci]] (`1556c21`) y [[T04-migracion-base-rls]] (`5d2e55f`) integradas en `main` y subidas a GitHub. En `main`: typecheck, lint, 47 pruebas, 17 de integración y build pasan.
+- El conflicto del README se resolvió reescribiéndolo completo a pedido del fundador: qué es, estado, stack, diagrama, puesta en marcha, scripts, variables, base de datos y seguridad, zona horaria, PWA, CI, estructura y reglas de trabajo.
+- Instalada la skill de diseño `impeccable` 4.9.2 (github.com/pbakaus/impeccable, Apache 2.0) en `~/.claude/skills/`, copiando solo la carpeta de Claude Code y **sin** el hook automático del instalador. Su motor se descarga de los releases del repo y se verifica por SHA-256. Se usará para pantallas (T10 en adelante), no para documentos.
