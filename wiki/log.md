@@ -144,3 +144,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Con OK del fundador se aplicó en `minerva-dev` la migración `exigir_membresia_activa_en_fila_propia`: un usuario desactivado ya no lee ninguna fila de `tenant_users`. Política verificada en la base.
 - [[T05-revision-rls]] APROBADA: 33 pruebas de integración dos veces seguidas, sin residuos. Rama `tarea/05-revision-rls` con 3 commits, lista para integrar con OK del fundador.
 - T06 y T08 las relanza el fundador a mano, de a una.
+
+## [2026-11-16] producto | T05 integrada en main
+- Con OK del fundador, [[T05-revision-rls]] integrada en `main` (`db50db0`) y subida. En `main`: typecheck, lint, 47 pruebas y 33 de integración pasan.
+- T06 relanzada sola (reanudación sobre el trabajo a medias); la T08 va cuando termine.
