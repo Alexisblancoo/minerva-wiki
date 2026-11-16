@@ -6,7 +6,7 @@ hito: 2
 agente: Codex
 rama: tarea/20-calculo-vigencias
 zona_critica: true
-estado: lista
+estado: aprobada
 depende_de: [T01]
 fuentes: []
 relacionadas:

@@ -103,3 +103,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Con OK del fundador, `tarea/02-pwa` integrada en `main` (`1315fbf`); typecheck, lint y 4 pruebas pasan en `main`. Sin push.
 - [[T03-entorno-supabase]] APROBADA a la primera: 11 pruebas, build sin `.env.local`, dependencias oficiales. Al integrarla choca solo `README.md` (las dos tareas agregaron una sección al final): se dejan ambas.
 - Pendientes de T03 para la orden T07 (proxy y cabeceras de sesión) anotados en [[agentes]]. Al integrar T03, [[T04-migracion-base-rls]] pasa a `lista`.
+
+## [2026-11-16] producto | T20 aprobada (Codex)
+- Intento 1 bloqueado por entorno (carpeta equivocada y "dubious ownership"); intento 2 lanzado por el director técnico con `codex exec -C`.
+- [[T20-calculo-vigencias]] APROBADA: 30 pruebas en 5 zonas horarias y prueba de mutaciones. 2 commits del director técnico en `tarea/20-calculo-vigencias` (pruebas antes que implementación). Entra limpia sobre `main`. Integración a la espera del fundador. Detalle en [[agentes]].
