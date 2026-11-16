@@ -37,9 +37,10 @@ El fundador delegó la definición del precio al mantenedor el 2026-11-15. No ha
 
 ## Consecuencias
 - **Positivas:** Un número redondo, fácil de decir y de pagar por QR. Con 3 pilotos Minerva queda cerca de cubrir sus costos.
-- **Negativas (lo que sacrificamos):** A 15 Bs por dólar, 3 pilotos dan una pérdida chica cada mes. El precio no distingue un gimnasio de 40 socios de uno de 200.
+- **Aprobado por el fundador el 2026-11-15**, con el dólar a 11,71 Bs: 3 pilotos dejan +52 Bs/mes y se cubre el costo fijo desde el tercer gimnasio ([[precios-y-costos]]).
+- **Negativas (lo que sacrificamos):** Margen muy fino con 3 pilotos; si el dólar pasa de ~12,3 Bs, 3 pilotos ya no cubren el costo fijo. El precio no distingue un gimnasio de 40 socios de uno de 200.
 
 ## Supuestos de los que depende
 - **`S-09`:** que 250 Bs sea aceptable para el dueño. Se valida con las reacciones textuales de las 10 visitas. Si 5 o más lo rechazan por caro sin discutir el valor, se revisa.
 - **`S-08`:** tarifa de Meta de 0,0113 USD por aviso y tope de 2 avisos por socio al mes. Si la tarifa oficial es mayor, sube el costo variable.
-- Tipo de cambio real del fundador y plan de hosting, ambos pendientes en [[precios-y-costos]].
+- Tipo de cambio: 11,71 Bs por dólar (dato del fundador, 2026-11-15). Plan de hosting comercial sigue pendiente en [[precios-y-costos]].

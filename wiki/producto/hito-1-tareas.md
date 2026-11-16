@@ -81,7 +81,7 @@ flowchart LR
 ```
 
 - **Ola 1:** las tres órdenes no comparten archivos; se pueden lanzar a la vez.
-- **Ola 2:** T04 necesita además que el fundador cree el proyecto de Supabase y cargue `.env.local`.
+- **Ola 2:** T04 solo espera a T03; el proyecto de Supabase y `.env.local` quedaron listos el 2026-11-15.
 - **Olas 3 y 4:** las órdenes se escriben cuando la ola anterior esté integrada, porque dependen de los nombres de archivos y funciones que queden en `main`.
 
 ## Reglas de revisión del director técnico
@@ -91,5 +91,5 @@ flowchart LR
 4. Integrar a `main` de a una rama y volver a correr las pruebas después de cada una.
 
 ## Pendientes que bloquean
-- **Antes de T04:** proyecto de Supabase de desarrollo y `.env.local` (solo el fundador puede hacerlo).
+- ~~**Antes de T04:** proyecto de Supabase de desarrollo y `.env.local`.~~ Hecho el 2026-11-15 (ver [[T04-migracion-base-rls]]).
 - **Antes de T07:** decidir si se mantiene `cacheComponents` en `next.config.ts` (ver notas de T01 en [[agentes]]).

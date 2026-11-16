@@ -33,17 +33,19 @@ confianza: baja
 `[SUPUESTO]` 2 avisos por socio por mes (uno "por vencer" y uno "venció hoy", los dos tipos de [[modelo-datos]]). Con 200 socios: 400 mensajes = 4,52 USD/mes por gimnasio.
 
 ## Tipo de cambio: el dato que más mueve la cuenta
-Los costos se pagan en dólares con tarjeta y el ingreso entra en bolivianos. `[PENDIENTE: investigar]` a cuánto le sale hoy el dólar al fundador al pagar servicios del exterior. La cuenta va con dos escenarios: 7 Bs (oficial) y 15 Bs (`[SUPUESTO]` de un paralelo alto).
+Los costos se pagan en dólares con tarjeta y el ingreso entra en bolivianos. **Dato del fundador (2026-11-15): el dólar le sale a 11,71 Bs.** La columna principal usa ese valor; las otras dos quedan como referencia si el dólar baja o sube.
 
-| Concepto | A 7 Bs/USD | A 15 Bs/USD |
-| --- | --- | --- |
-| Costo fijo mensual | 322 Bs | 690 Bs |
-| WhatsApp por gimnasio de 200 socios | 32 Bs | 68 Bs |
-| Margen por gimnasio a 250 Bs/mes | 218 Bs | 182 Bs |
-| Gimnasios para cubrir el costo fijo | 2 | 4 |
-| Resultado con 3 pilotos | +332 Bs/mes | −144 Bs/mes |
+| Concepto | A 7 Bs/USD | **A 11,71 Bs/USD (hoy)** | A 15 Bs/USD |
+| --- | --- | --- | --- |
+| Costo fijo mensual | 322 Bs | **539 Bs** | 690 Bs |
+| WhatsApp por gimnasio de 200 socios | 32 Bs | **53 Bs** | 68 Bs |
+| Margen por gimnasio a 250 Bs/mes | 218 Bs | **197 Bs** | 182 Bs |
+| Gimnasios para cubrir el costo fijo | 2 | **3** | 4 |
+| Resultado con 3 pilotos | +332 Bs/mes | **+52 Bs/mes** | −144 Bs/mes |
 
-**Lectura:** con 3 pilotos a 250 Bs, Minerva queda entre empatada y apenas en rojo. Recién con 4 o 5 gimnasios cubre costos en el peor escenario. El trabajo del fundador no está contado.
+**Lectura:** con el dólar de hoy, 3 pilotos a 250 Bs dejan a Minerva apenas por encima de cero (+52 Bs/mes). Cada gimnasio extra suma unos 197 Bs. El trabajo del fundador no está contado. Si el dólar pasa de ~12,3 Bs, 3 pilotos ya no cubren el costo fijo.
+
+**Mientras no haya cliente que pague, el costo es 0:** el proyecto de desarrollo `minerva-dev` está en el plan gratis de Supabase y el hosting de desarrollo en Vercel gratis ([[ADR-009-hosting-y-regla-comercial]]).
 
 ## Referencias de mercado
 - No encontré precios en bolivianos de sistemas para gimnasios en Bolivia. `[PENDIENTE: investigar]` en las visitas (pregunta 3 de [[guion-visita]]: "¿paga hoy por alguno, y cuánto?").

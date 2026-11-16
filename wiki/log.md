@@ -84,3 +84,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - El fundador delegó la definición del precio. Creados [[ADR-013-precio-del-piloto]] y [[precios-y-costos]]; reemplazado `[PRECIO]` en [[guion-visita]]; actualizados `S-09` en [[supuestos]] y [[roadmap]].
 - Cifras de costo tomadas de búsquedas web, no de facturas: Supabase Pro 25 USD/mes, hosting 20 USD/mes (`[SUPUESTO]`), aviso de WhatsApp 0,0113 USD (terceros, sin confirmar en Meta).
 - Pendiente del fundador: a cuánto le sale hoy el dólar al pagar servicios del exterior. Con 7 Bs el equilibrio es 2 gimnasios; con 15 Bs, 4.
+
+## [2026-11-15] producto | Proyecto Supabase de desarrollo creado y precio aprobado
+- A pedido del fundador, el mantenedor creó la organización "Minerva" y el proyecto `minerva-dev` (ref `bovezszyedjaffdahdrx`, `sa-east-1`, plan gratis) con la CLI, y escribió `.env.local` de `minerva-app` sin mostrar claves. La contraseña de la base solo existe dentro de `.env.local`.
+- Verificado sin Docker: listado de migraciones y generación de tipos por `--db-url`. Claves anon y service role responden como se espera. Actualizada [[T04-migracion-base-rls]]: solo falta T03 integrada.
+- Fundador aprueba [[ADR-013-precio-del-piloto]] con el dólar a 11,71 Bs. Rehecha la cuenta en [[precios-y-costos]]: costo fijo 539 Bs/mes, equilibrio con 3 gimnasios, +52 Bs/mes con 3 pilotos.

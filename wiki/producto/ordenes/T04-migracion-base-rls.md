@@ -26,10 +26,12 @@ confianza: media
 **Cómo se usa:** Queda en `borrador` hasta que se cumplan las dos condiciones de abajo; ahí pasa a `lista` y se copia el bloque a Codex. Al cerrar, `/cerrar-tarea T04`.
 
 ## Condiciones para lanzarla
-1. [[T03-entorno-supabase]] integrada en `main`.
-2. El fundador creó el proyecto de Supabase de desarrollo y cargó a mano en `.env.local` del repo: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` y `SUPABASE_DB_URL`.
+1. [[T03-entorno-supabase]] integrada en `main`. **Pendiente.**
+2. ~~Proyecto de Supabase de desarrollo y `.env.local`~~ **Hecho el 2026-11-15:** proyecto `minerva-dev` (ref `bovezszyedjaffdahdrx`, región `sa-east-1`, plan gratis, organización "Minerva"). `.env.local` de `minerva-app` tiene las cuatro variables; `SUPABASE_DB_URL` usa el pooler de sesión (`aws-1-sa-east-1.pooler.supabase.com:5432`).
 
-> **Sin verificar:** la orden asume que `npx supabase db push --db-url` y la generación de tipos funcionan sin Docker en esta máquina. No lo probé. La orden le indica al agente detenerse e informar si no es así.
+> **Verificado el 2026-11-15, sin Docker:** `supabase migration list --db-url`, `supabase gen types typescript --db-url` y `--project-id` funcionan en esta máquina. La clave anon lee `auth/settings` (200) y es rechazada en la API de admin (403); la service role entra (200).
+>
+> **Si esta orden se corre en otra PC:** `.env.local` no viaja por git. Hay que copiarlo a mano, o regenerar la contraseña de la base en el panel de Supabase y volver a armarlo.
 
 ````
 # ORDEN T04 — Migración base (tenants, tenant_users) con RLS
