@@ -107,3 +107,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T20 aprobada (Codex)
 - Intento 1 bloqueado por entorno (carpeta equivocada y "dubious ownership"); intento 2 lanzado por el director técnico con `codex exec -C`.
 - [[T20-calculo-vigencias]] APROBADA: 30 pruebas en 5 zonas horarias y prueba de mutaciones. 2 commits del director técnico en `tarea/20-calculo-vigencias` (pruebas antes que implementación). Entra limpia sobre `main`. Integración a la espera del fundador. Detalle en [[agentes]].
+
+## [2026-11-16] producto | Ola 1 integrada en main y lanzamiento de la ola 2
+- Con OK del fundador: [[T03-entorno-supabase]] (`bf96504`, conflicto de `README.md` resuelto conservando ambas secciones) y [[T20-calculo-vigencias]] (`2b703a7`) integradas en `main`.
+- Creados worktrees `tarea/04-migracion-base-rls` (con `.env.local` copiado, ignorado por git) y `tarea/09-ci` en `C:\Users\juice\Minerva-tareas\`.
+- [[T04-migracion-base-rls]] pasa a `en-curso` y apunta a su worktree. Creada [[T09-ci]] (OpenCode). Las dos las lanza el director técnico.

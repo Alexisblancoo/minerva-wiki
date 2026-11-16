@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/04-migracion-base-rls
 zona_critica: true
-estado: borrador
+estado: en-curso
 depende_de: [T03]
 fuentes: []
 relacionadas:
@@ -26,7 +26,7 @@ confianza: media
 **Cómo se usa:** Queda en `borrador` hasta que se cumplan las dos condiciones de abajo; ahí pasa a `lista` y se copia el bloque a Codex. Al cerrar, `/cerrar-tarea T04`.
 
 ## Condiciones para lanzarla
-1. [[T03-entorno-supabase]] integrada en `main`. **Pendiente.**
+1. ~~[[T03-entorno-supabase]] integrada en `main`.~~ **Hecho el 2026-11-16** (`bf96504`).
 2. ~~Proyecto de Supabase de desarrollo y `.env.local`~~ **Hecho el 2026-11-15:** proyecto `minerva-dev` (ref `bovezszyedjaffdahdrx`, región `sa-east-1`, plan gratis, organización "Minerva"). `.env.local` de `minerva-app` tiene las cuatro variables; `SUPABASE_DB_URL` usa el pooler de sesión (`aws-1-sa-east-1.pooler.supabase.com:5432`).
 
 > **Verificado el 2026-11-15, sin Docker:** `supabase migration list --db-url`, `supabase gen types typescript --db-url` y `--project-id` funcionan en esta máquina. La clave anon lee `auth/settings` (200) y es rechazada en la API de admin (403); la service role entra (200).
@@ -38,10 +38,22 @@ confianza: media
 
 AGENTE: Codex. ZONA CRÍTICA: migraciones SQL y RLS. Pruebas
 obligatorias.
-RAMA: tarea/04-migracion-base-rls (creada desde main actualizado,
-con la T03 ya integrada)
-DIRECTORIO DE TRABAJO: raíz del repo minerva-app. Leé AGENTS.md
+RAMA: tarea/04-migracion-base-rls (YA CREADA por el director técnico
+desde main, con la T03 integrada)
+DIRECTORIO DE TRABAJO: C:\Users\juice\Minerva-tareas\04-migracion-base-rls
+(no toques C:\Users\juice\Minerva ni otras carpetas). Ya tiene
+.env.local con las cuatro variables y `npm ci` hecho. Leé AGENTS.md
 primero.
+
+## Git y permisos en esta tarea
+- No crees ni cambies ramas. Nada de pull, push ni merge.
+- Si tu sandbox no te deja escribir en .git, NO cambies ninguna
+  configuración de git ni pidas permisos elevados: dejá todo sin
+  commitear, anotalo en la entrega y entregá la lista de archivos.
+  El director técnico hace los commits.
+- Esta tarea necesita red (Supabase y npx). Si un comando falla por
+  red o por permisos fuera de la carpeta, anotá el error literal (sin
+  claves ni cadena de conexión) y detenete en ese paso.
 
 ## Objetivo
 Crear la primera migración: tablas `tenants` y `tenant_users`, las
@@ -145,8 +157,8 @@ Políticas y permisos
 - NO imprimir ni commitear claves. NO push, NO merge a main.
 
 ## Pasos
-1. `git switch main && git pull && git switch -c
-   tarea/04-migracion-base-rls`.
+1. Confirmá con `git branch --show-current` que estás en
+   tarea/04-migracion-base-rls.
 2. `npx --yes supabase init` y creá la migración.
 3. Escribí el SQL del esquema, funciones, políticas y permisos.
 4. Aplicala: `npx --yes supabase db push --db-url` con el valor de
@@ -215,8 +227,8 @@ Políticas y permisos
 6. `npm run build` -> éxito.
 7. `git diff main --stat` -> solo archivos de la lista permitida;
    package.json sin dependencias nuevas.
-8. `git status` limpio y `git branch --show-current` ->
-   tarea/04-migracion-base-rls.
+8. `git branch --show-current` -> tarea/04-migracion-base-rls (y
+   `git status --short` si no pudiste commitear).
 
 ## Entrega (pegame esto de vuelta)
 - Rama usada y `git log --oneline main..HEAD`.
