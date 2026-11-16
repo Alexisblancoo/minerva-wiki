@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/06-login
 zona_critica: true
-estado: en-curso
+estado: aprobada
 depende_de: [T04]
 fuentes: []
 relacionadas:
@@ -177,3 +177,6 @@ commitear y anotalo. El director técnico commitea.
   de <Suspense>).
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-16)
+**APROBADA.** La primera corrida se cortó por falta de memoria; la segunda continuó sobre el trabajo a medias. `getUsuarioActual` usa `getUser()`; la sesión se lee en `EstadoSesion` detrás de `<Suspense>`, así `/` queda como prerender parcial y `/login` estático. Mismo error para correo inexistente y contraseña incorrecta. Verificado por el director técnico: typecheck, lint, 53 pruebas, 21 de integración y build. El director técnico revirtió un cambio fuera de alcance (quitó el logo de un badge del README para pasar el criterio de codificación) y corrigió una fila duplicada en la tabla de estado. Commits `a5146ca`, `1a1028e`, `46c9e50`.

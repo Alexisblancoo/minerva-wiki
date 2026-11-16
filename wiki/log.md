@@ -148,3 +148,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-16] producto | T05 integrada en main
 - Con OK del fundador, [[T05-revision-rls]] integrada en `main` (`db50db0`) y subida. En `main`: typecheck, lint, 47 pruebas y 33 de integración pasan.
 - T06 relanzada sola (reanudación sobre el trabajo a medias); la T08 va cuando termine.
+
+## [2026-11-16] producto | T06 aprobada (Codex), T08 relanzada
+- [[T06-login]] APROBADA tras reanudar: login con correo y contraseña, sesión validada con `getUser()` detrás de `<Suspense>`. 3 commits en `tarea/06-login`; integración a la espera del fundador.
+- `codex exec` de esta versión no acepta `--full-auto`: se lanza con `-s workspace-write`. Nota en [[agentes]].
+- [[T08-alta-admin]] relanzada sola.

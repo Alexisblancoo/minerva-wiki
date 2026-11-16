@@ -36,7 +36,7 @@ confianza: media
 | T03 | Entorno validado con Zod y clientes de Supabase | OpenCode | no | T01 | [[T03-entorno-supabase]] |
 | T04 | Migración `tenants` + `tenant_users`, RLS, tipos y pruebas de aislamiento | Codex | sí | T03 + proyecto Supabase | [[T04-migracion-base-rls]] |
 | T05 | Revisión adversaria de RLS: un agente distinto intenta romper el aislamiento y agrega las pruebas que falten | OpenCode | sí | T04 | [[T05-revision-rls]] (aprobada) |
-| T06 | Login con correo y contraseña (Supabase Auth, acciones de servidor, Zod) | Codex | sí | T04 | por escribir |
+| T06 | Login con correo y contraseña (Supabase Auth, acciones de servidor, Zod) | Codex | sí | T04 | [[T06-login]] (aprobada) |
 | T07 | Sesión en servidor, guardas por rol y protección de rutas | Codex | sí | T06 | por escribir |
 | T08 | Script de admin para alta de negocio y usuarios, y datos de demostración | Codex | sí | T04 | por escribir |
 | T09 | CI en GitHub Actions: typecheck, lint, test y build en cada rama | OpenCode | no | T03 | por escribir |
