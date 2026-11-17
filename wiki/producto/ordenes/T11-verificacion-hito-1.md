@@ -6,7 +6,7 @@ hito: 1
 agente: OpenCode
 rama: tarea/11-verificacion-hito-1
 zona_critica: false
-estado: en-curso
+estado: aprobada
 depende_de: [T07, T10]
 fuentes: []
 relacionadas:
@@ -123,3 +123,13 @@ con fetch y `redirect: "manual"`:
 ```powershell
 cd "C:\Users\juice\Minerva-tareas\11-verificacion-hito-1"; opencode run --auto -m "opencode/deepseek-v4.1-flash-free#high" (Get-Content -Raw -Encoding utf8 "C:\Users\juice\Minerva-tareas\prompts\T11.txt")
 ```
+
+## Cierre (2026-11-17)
+**APROBADA a la primera. Con ella el Hito 1 queda terminado.** 13 pruebas nuevas (`e7c77c3`): dos gimnasios creados con `altaGimnasio`, aislamiento de lectura y escritura en los dos sentidos, recepción sin permiso para editar su gimnasio, y 8 pruebas de rutas contra `next start` con cookies reales de `@supabase/ssr`. Recepción no recibe el contenido de `/panel` ni de `/ajustes`. 62 pruebas de integración dos veces con el servidor, 0 residuos.
+
+**Hallazgos:**
+1. **Errores de `Date.now()` en el log del servidor** en cada página protegida: con `cacheComponents` Next también pre-renderiza en el pedido y el cliente de Supabase lee la hora al cargar la sesión. No filtraba datos, pero llenaba el log. El director técnico lo corrigió con `await connection()` dentro de `getContexto` (`b99463d`), no en el cliente de Supabase, para no afectar a las server actions. Verificado: 0 errores en el log.
+2. **`npm audit`:** 0 altas o críticas; 10 moderadas de `minimatch`, transitivas de `shadcn` (CLI; su CSS sí se importa en `globals.css`, pero el código vulnerable es del CLI) y de `typescript-eslint` (desarrollo). No llegan al código de producción. Se acepta y se revisa cuando `shadcn` publique la corrección.
+3. El plan del Hito 1 vive en la wiki, no en el repo; OpenCode reconstruyó la tabla desde la orden y coincide con [[plan-construccion]].
+
+Pendientes menores anotados: `getUsuarioActual` (T06) quedó sin uso después de la T07.

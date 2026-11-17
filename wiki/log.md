@@ -181,3 +181,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Nueva página [[asistente-contable-ia]] y nuevo tipo `idea` (carpeta `wiki/ideas/`, estados en-espera, en-evaluacion, activa, descartada) en `CLAUDE.md` y en el lint.
 - Los cuatro prompts de Gemini se reescribieron para Minerva: gimnasios hoy y clínicas, consultorios y enfermerías después; 250 y 350 Bs/mes; costos reales de Supabase, hosting, WhatsApp e IA. Los originales describían otra empresa y no se guardaron, a pedido del fundador.
 - En espera por foco (Hito 3 vence el 2026-12-04) y porque los estados financieros los firma un contador matriculado; las cifras tributarias quedan marcadas para verificar con un contador.
+
+## [2026-11-17] producto | Hito 1 terminado
+- [[T11-verificacion-hito-1]] APROBADA a la primera (OpenCode) e integrada en `main` (`33950ea`). CI verde (run 44026334202).
+- El escenario de [[plan-construccion]] se cumple de punta a punta: dos gimnasios aislados y recepción sin acceso a las vistas del dueño, probado contra el servidor real.
+- Hallazgo de la T11 corregido por el director técnico: `connection()` en `getContexto` elimina los errores de `Date.now()` del log. `npm audit`: 0 altas o críticas.
+- Las 11 tareas del Hito 1 más la T20 están en `main`. Siguiente: definir identidad visual y escribir las órdenes del Hito 2 (socios, planes y pagos). Faltan 17 días para el límite del Hito 3 (2026-12-04).
