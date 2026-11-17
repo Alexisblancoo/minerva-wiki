@@ -12,17 +12,19 @@ const wikiDir = join(root, "wiki");
 
 const TIPOS = [
   "vision", "supuesto", "validacion", "negocio-visitado", "competidor", "vertical",
-  "producto", "orden", "arquitectura", "decision", "fuente",
+  "producto", "orden", "arquitectura", "decision", "fuente", "idea",
 ];
 const CONFIANZA = ["alta", "media", "baja"];
 const BASE = ["titulo", "tipo", "fuentes", "relacionadas", "creado", "actualizado", "confianza"];
 const POR_TIPO = {
   decision: ["estado"],
+  idea: ["estado"],
   orden: ["tarea", "hito", "agente", "estado"],
   "negocio-visitado": ["negocio", "vertical", "fecha_visita", "estado"],
 };
 const VALORES = {
   decision: { estado: ["propuesta", "aceptada", "reemplazada"] },
+  idea: { estado: ["en-espera", "en-evaluacion", "activa", "descartada"] },
   orden: { estado: ["borrador", "lista", "en-curso", "entregada", "aprobada", "devuelta"] },
   "negocio-visitado": {
     estado: ["visitado", "interesado", "piloto-cerrado", "descartado"],

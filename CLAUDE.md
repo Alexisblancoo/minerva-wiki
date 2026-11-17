@@ -28,6 +28,7 @@ Minerva_wiki/
     decisiones/    un ADR por decisión, decisiones.base
     negocio/       precios, costos, una página por competidor, una por vertical candidato, riesgos
     fuentes/       un resumen por cada archivo de raw/
+    ideas/         productos o negocios en espera, fuera del foco actual
   plantillas/      plantillas del plugin Templates de Obsidian (negocio visitado, entrevista cruda, ADR, orden)
   tools/           lint-wiki.mjs: validador de la wiki
   .claude/commands/  atajos de las operaciones (/ingerir, /entrevista, /decidir, /revisar, /cerrar-tarea)
@@ -36,9 +37,10 @@ Minerva_wiki/
 ## 3. Convenciones de página
 - Frontmatter YAML en todas (menos `index.md` y `log.md`):
   `titulo`, `tipo`, `fuentes` (archivos de `raw/`), `relacionadas`, `creado`, `actualizado`, `confianza` (`alta` | `media` | `baja`).
-- Valores de `tipo`: `vision` | `supuesto` | `validacion` | `negocio-visitado` | `competidor` | `vertical` | `producto` | `orden` | `arquitectura` | `decision` | `fuente`.
+- Valores de `tipo`: `vision` | `supuesto` | `validacion` | `negocio-visitado` | `competidor` | `vertical` | `producto` | `orden` | `arquitectura` | `decision` | `fuente` | `idea`.
 - Propiedades extra obligatorias según `tipo` (las leen los archivos `.base`; un solo tipo de dato por propiedad):
   - `decision`: `estado` (`propuesta` | `aceptada` | `reemplazada`).
+  - `idea`: `estado` (`en-espera` | `en-evaluacion` | `activa` | `descartada`). Productos o líneas de negocio que no son el foco actual; viven en `wiki/ideas/` y no se construyen mientras estén `en-espera`.
   - `orden`: `tarea`, `hito`, `agente`, `rama`, `zona_critica`, `estado` (`borrador` | `lista` | `en-curso` | `entregada` | `aprobada` | `devuelta`), `depende_de`.
   - `negocio-visitado`: las de `plantillas/negocio-visitado.md`. `estado`: `visitado` | `interesado` | `piloto-cerrado` | `descartado`. `vertical`: `gimnasio` | `clinica` | `billar` | `otro`.
 - Al inicio, tres líneas: Por qué existe / Para qué sirve / Cómo se usa.

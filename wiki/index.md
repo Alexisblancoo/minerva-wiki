@@ -65,6 +65,9 @@ Tablero en vivo: `decisiones.base`.
 - [[competidor-agencia-sistemas-a-medida]] — Agencia boliviana de sistemas personalizados vista en 4 videos; datos limitados.
 - [[vertical-clinicas]] — Hipótesis de un segundo vertical (agenda y recordatorio de turnos); en espera, sin código, con condición de apertura.
 
+## Ideas en espera (`wiki/ideas/`)
+- [[asistente-contable-ia]] — IA que asiste en la contabilidad de un SaaS boliviano; en espera hasta tener 3 pilotos. Incluye 4 prompts contables adaptados a Minerva.
+
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).
 - [[2026-11-13-videos-agencia]] — Resumen de 4 guiones de video de una agencia de sistemas a medida (`raw/competencia/`).

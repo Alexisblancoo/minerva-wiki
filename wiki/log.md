@@ -176,3 +176,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-17] producto | T10 aprobada e integrada; T11 lista
 - [[T10-estructura-ui]] APROBADA a la primera (Antigravity) e integrada en `main` (`b8017fc`), subida. Crítica de diseño con impeccable: sin hallazgos del detector; falta identidad visual antes del Hito 2.
 - Worktree de [[T11-verificacion-hito-1]] creado desde ese `main`; la lanza el fundador con OpenCode.
+
+## [2026-11-17] idea | Asistente contable con IA, en espera
+- Nueva página [[asistente-contable-ia]] y nuevo tipo `idea` (carpeta `wiki/ideas/`, estados en-espera, en-evaluacion, activa, descartada) en `CLAUDE.md` y en el lint.
+- Los cuatro prompts de Gemini se reescribieron para Minerva: gimnasios hoy y clínicas, consultorios y enfermerías después; 250 y 350 Bs/mes; costos reales de Supabase, hosting, WhatsApp e IA. Los originales describían otra empresa y no se guardaron, a pedido del fundador.
+- En espera por foco (Hito 3 vence el 2026-12-04) y porque los estados financieros los firma un contador matriculado; las cifras tributarias quedan marcadas para verificar con un contador.
