@@ -172,3 +172,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-17] producto | T07 integrada; T10 lista para Antigravity
 - Con OK del fundador (que autorizó integrar todo lo que se apruebe), [[T07-guardas-rol]] integrada en `main` (`51cc607`) y subida. En `main`: typecheck, lint, 56 pruebas, 49 de integración y build pasan.
 - Worktree de [[T10-estructura-ui]] creado desde ese `main`, con `src/components/app/` ya hecha para el sandbox de Antigravity.
+
+## [2026-11-17] producto | T10 aprobada e integrada; T11 lista
+- [[T10-estructura-ui]] APROBADA a la primera (Antigravity) e integrada en `main` (`b8017fc`), subida. Crítica de diseño con impeccable: sin hallazgos del detector; falta identidad visual antes del Hito 2.
+- Worktree de [[T11-verificacion-hito-1]] creado desde ese `main`; la lanza el fundador con OpenCode.

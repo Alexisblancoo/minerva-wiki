@@ -6,7 +6,7 @@ hito: 1
 agente: OpenCode
 rama: tarea/11-verificacion-hito-1
 zona_critica: false
-estado: borrador
+estado: en-curso
 depende_de: [T07, T10]
 fuentes: []
 relacionadas:

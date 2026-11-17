@@ -43,7 +43,7 @@ confianza: media
 | T07 | Sesión en servidor, guardas por rol y protección de rutas | Codex | sí | T06 | [[T07-guardas-rol]] (aprobada) |
 | T08 | Script de admin para alta de negocio y usuarios, y datos de demostración | Codex | sí | T04 | [[T08-alta-admin]] (aprobada) |
 | T09 | CI en GitHub Actions: typecheck, lint, test y build en cada rama | OpenCode | no | T03 | por escribir |
-| T10 | Estructura de la app por rol, mobile-first (navegación, pantalla vacía) | Antigravity | no | T07 | [[T10-estructura-ui]] |
+| T10 | Estructura de la app por rol, mobile-first (navegación, pantalla vacía) | Antigravity | no | T07 | [[T10-estructura-ui]] (aprobada) |
 | T11 | Verificación del Hito 1 según [[plan-construccion]] y `npm audit` | OpenCode | no | T05 a T10 | [[T11-verificacion-hito-1]] |
 
 Adelantada del Hito 2: **T20**, cálculo de vigencias ([[T20-calculo-vigencias]], Codex, zona crítica). Es lógica pura y no depende de la base de datos.

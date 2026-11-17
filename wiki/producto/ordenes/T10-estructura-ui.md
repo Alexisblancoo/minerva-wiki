@@ -6,7 +6,7 @@ hito: 1
 agente: Antigravity
 rama: tarea/10-estructura-ui
 zona_critica: false
-estado: en-curso
+estado: aprobada
 depende_de: [T07]
 fuentes: []
 relacionadas:
@@ -141,3 +141,8 @@ dejá todo sin commitear y anotalo. El director técnico commitea.
 - Cómo separaste lo que lee la sesión de {children} en el layout.
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-17)
+**APROBADA sin correcciones.** Layout sin `await` en el nivel superior: `MarcoSesion` (encabezado y navegación) detrás de su propio `<Suspense>` y `{children}` afuera. Cada página dibuja su `EstadoVacio` después de `requerirRol`; verificado en el build que las partes estáticas de `/panel`, `/ajustes` y `/hoy` solo contienen esqueletos. Navegación desde `RUTAS` con `puedeVer`, `aria-current`, áreas táctiles de 44 px y `safe-area-inset-bottom`. El sandbox de Antigravity no pudo correr test, build ni git: el director técnico verificó typecheck, lint, 56 pruebas, 49 de integración y build, y commiteó (3 commits). Integrada en `main` (`b8017fc`).
+
+**Crítica de diseño (skill impeccable, solo código):** detector sin hallazgos. Pendiente para antes del Hito 2: no hay identidad visual (el `primary` es el negro por defecto de shadcn, así que el ítem activo se distingue poco); conviene definir PRODUCT.md y DESIGN.md. Menor: el esqueleto de la barra inferior muestra 3 lugares y el dueño ve 5.
