@@ -6,7 +6,7 @@ hito: 1
 agente: Antigravity
 rama: tarea/10-estructura-ui
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T07]
 fuentes: []
 relacionadas:

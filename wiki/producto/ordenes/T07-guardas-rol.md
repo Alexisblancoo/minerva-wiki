@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/07-guardas-rol
 zona_critica: true
-estado: lista
+estado: aprobada
 depende_de: [T06]
 fuentes: []
 relacionadas:
@@ -234,3 +234,11 @@ commitear y anotalo. El director técnico commitea.
 ```powershell
 Get-Content -Raw -Encoding utf8 "C:\Users\juice\Minerva-tareas\prompts\T07.txt" | codex exec -C "C:\Users\juice\Minerva-tareas\07-guardas-rol" -s workspace-write -c sandbox_workspace_write.network_access=true --add-dir "C:\Users\juice\AppData\Local\npm-cache" --add-dir "C:\Users\juice\.supabase" -
 ```
+
+## Cierre (2026-11-17)
+**APROBADA con correcciones del director técnico.** Proxy con `getUser()` que aplica las cookies y los headers anti-caché de `@supabase/ssr`; contexto con `cache()` de React y RLS (sin service role); cada página llama a `requerirRol` dentro de su `<Suspense>`, con el `<h1>` dentro. Correcciones:
+- La redirección del proxy copiaba todos los headers de `NextResponse.next()`, incluido el interno `x-middleware-next`; ahora copia solo los anti-caché de Supabase.
+- La prueba del matcher comparaba contra una copia de la expresión; ahora usa `config.matcher` real y comprueba también que `/panel`, `/hoy`, `/login` y `/` sí pasan por el proxy.
+- `let response` fallaba el lint (Codex reportó lint limpio); cambiado a `const`.
+
+Verificado: typecheck, lint, 56 pruebas, 49 de integración dos veces, build (`ƒ Proxy`), curl (307 a /login en `/panel`, `/hoy`, `/`; 200 en `/login`, manifest y `sw.js`), 0 residuos `t07-%` en la base. Commits `d34a9ea`, `e565d6e`, `c519cbc`, `67ff2f4`.

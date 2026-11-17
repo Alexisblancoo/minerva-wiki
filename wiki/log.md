@@ -164,3 +164,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Decisiones de la T07: rutas `/panel` y `/ajustes` solo dueño; `/hoy`, `/socios` y `/pagos` ambos; recepción en ruta del dueño va a `/hoy`; con varias membresías se usa la más antigua.
 - Riesgo detectado al escribirlas: con `cacheComponents`, lo que una página dibuja fuera del `<Suspense>` que llama a `requerirRol` se prerenderiza y se envía a cualquiera. Las tres órdenes lo exigen o lo verifican.
 - El criterio de acentos ahora ignora URL (falso positivo de T06 y T08).
+
+## [2026-11-17] producto | T07 aprobada con correcciones (Codex)
+- [[T07-guardas-rol]] APROBADA: proxy de sesión, contexto del gimnasio y guardas por rol. El director técnico corrigió la copia de headers internos en la redirección del proxy, una prueba del matcher que no probaba la configuración real y un error de lint que Codex había reportado como limpio. 4 commits en `tarea/07-guardas-rol`; integración a la espera del fundador. [[T10-estructura-ui]] pasa a lista.
+- Modelo de Codex anotado en [[agentes]]: gpt-6-luna con razonamiento medium.
