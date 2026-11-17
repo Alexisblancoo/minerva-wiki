@@ -23,7 +23,7 @@ Tablero en vivo: `ordenes.base`.
 - [[T06-login]] — Login con correo y contraseña, compatible con cacheComponents (Codex). Aprobada.
 - [[T08-alta-admin]] — Script de alta de gimnasios con todo o nada, y gimnasio de demostración (Codex). Aprobada.
 - [[T07-guardas-rol]] — Proxy de sesión, guardas por rol y rutas de la app; fija el contrato `RUTAS`/`requerirRol` (Codex). Aprobada.
-- [[T10-estructura-ui]] — Encabezado, navegación por rol y pantallas vacías, mobile-first (Antigravity). Lista: se lanza tras integrar T07.
+- [[T10-estructura-ui]] — Encabezado, navegación por rol y pantallas vacías, mobile-first (Antigravity). En curso.
 - [[T11-verificacion-hito-1]] — Verificación de punta a punta del Hito 1 y `npm audit` (OpenCode). Borrador: se lanza tras integrar T10.
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
