@@ -38,4 +38,4 @@ Implementado e integrado en `main` (`2058786`): tokens en `globals.css`, `DESIGN
 
 ## Supuestos de los que depende
 - `[SUPUESTO]` Los dueños de gimnasio perciben una interfaz con carácter como más profesional que una genérica. Se valida en las visitas.
-- Logo del fundador en `Desktopdiseñologos` (original) y `logoslimpios` (versiones limpias). Integrado con [[T12-logo-e-iconos]]: el isotipo (la cabeza) es el ícono de la app y acompaña al rótulo en el encabezado y el login; la palabra MINERVA en serif solo en landing y redes.
+- Logo del fundador en `Desktop/diseño/logos` (original) y `logos/limpios` (versiones limpias). Integrado con [[T12-logo-e-iconos]]: el isotipo (la cabeza) es el ícono de la app y acompaña al rótulo en el encabezado y el login; la palabra MINERVA en serif solo en landing y redes.
