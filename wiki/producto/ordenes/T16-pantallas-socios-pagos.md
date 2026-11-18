@@ -6,7 +6,7 @@ hito: 2
 agente: Antigravity
 rama: tarea/16-pantallas-socios-pagos
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T14, T15]
 fuentes: []
 relacionadas:

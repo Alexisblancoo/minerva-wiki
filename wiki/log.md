@@ -219,3 +219,7 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T14-servidor-nucleo]] APROBADA (Codex) e integrada en `main` (`3917605`): Zod, funciones de datos, acciones de servidor y demo con 4 planes, 14 socios y 14 pagos.
 - Pendiente para el Hito 3: búsqueda que ignore los acentos.
 - [[T15-pantalla-planes]] pasa a lista (Antigravity).
+
+## [2026-11-18] producto | T15 integrada: pantalla de planes
+- [[T15-pantalla-planes]] APROBADA (Antigravity) e integrada en `main` (`68fcdf6`), con un ajuste de accesibilidad del director técnico.
+- [[T16-pantallas-socios-pagos]] pasa a lista: carpeta y subcarpetas creadas.

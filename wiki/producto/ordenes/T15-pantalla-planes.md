@@ -6,7 +6,7 @@ hito: 2
 agente: Antigravity
 rama: tarea/15-pantalla-planes
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T14]
 fuentes: []
 relacionadas:
@@ -110,3 +110,6 @@ src/app/(app)/ajustes/planes/ EXCEPTO acciones.ts.
 - Lista de archivos creados o modificados.
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-18)
+**APROBADA con un ajuste menor.** Las 4 páginas llaman a `requerirRol("/ajustes")` dentro del Suspense y `params` se espera adentro; las partes pre-renderizadas de `/ajustes`, `/ajustes/planes` y `/ajustes/planes/nuevo` no contienen nada de las pantallas. Solo tokens del tema, 44 px, `<select>` nativo con las clases de Input. Decisión propia y buena: estado controlado en el formulario para no perder lo escrito si hay error. Ajuste del director técnico: los mensajes de error no estaban vinculados a su campo (`aria-describedby`, la orden lo pedía). El sandbox no pudo correr test, build ni git; los corrí yo: typecheck, lint, 88 pruebas y build. Integrada en `main` (`68fcdf6`).
