@@ -198,3 +198,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - El fundador entregó su logo (`Desktop\diseño\logos`): Minerva de perfil con casco alado, hueso sobre negro, la palabra MINERVA en serif clásica y el lema "Plataforma de gestión multicentro". Es un PNG hecho con IA, con arco, estrellas y líneas en el fondo; hay que limpiarlo.
 - Coincide con la paleta de [[ADR-014-identidad-visual-afiche-de-velada]]. Regla: el isotipo es el ícono de la app; la palabra en serif solo en landing y redes.
 - Prompts en `C:\Users\juice\Minerva-tareas\prompts\`: `gemini-1-logo-limpio.txt` (5 versiones limpias), `gemini-2-redes-y-landing.txt` (4 piezas de redes y la imagen de la landing, con lo que Minerva hace hoy y WhatsApp como "próximamente") y la orden [[T12-logo-e-iconos]] para Codex, que espera las imágenes limpias.
+
+## [2026-11-18] producto | T12 integrada: logo en íconos y app
+- Gemini CLI no genera imágenes; el director técnico limpió el logo con un script (umbral, apertura morfológica, componentes conexos) sin redibujarlo. 5 versiones en  y en  del repo ().
+- [[T12-logo-e-iconos]] APROBADA (Codex) e integrada en  (). Corrección del director técnico en el script: maskable con la cabeza en el 60 % (Codex la dejaba en 36 %), íconos comunes con el isotipo al 78 % e isotipos de la interfaz transparentes para no tapar el grano del login.
+- Typecheck, lint, 56 pruebas y build verdes. Pendiente: piezas de redes y landing con  en la web de Gemini.

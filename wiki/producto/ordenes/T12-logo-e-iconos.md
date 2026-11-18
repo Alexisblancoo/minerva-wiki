@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/12-logo-e-iconos
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T10]
 fuentes: []
 relacionadas:
