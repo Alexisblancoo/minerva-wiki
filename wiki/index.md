@@ -11,6 +11,7 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 ## Producto (`wiki/producto/`)
 - [[plan-construccion]] — Plan de 4 hitos para `minerva-app` con entregables, verificación y dependencias `S-xx`.
 - [[hito-1-tareas]] — Las 11 tareas del Hito 1, qué agente recibe cada una, olas de trabajo en paralelo y bloqueos.
+- [[hito-2-tareas]] — Las 4 tareas del Hito 2 (socios, planes y pagos), en serie: T13 y T14 con Codex, T15 y T16 con Antigravity.
 - [[agentes]] — Registro de agentes ejecutores: tareas asignadas, aprobadas, devueltas y para qué sirve cada uno.
 
 ### Órdenes (`wiki/producto/ordenes/`)
@@ -25,7 +26,11 @@ Tablero en vivo: `ordenes.base`.
 - [[T07-guardas-rol]] — Proxy de sesión, guardas por rol y rutas de la app; fija el contrato `RUTAS`/`requerirRol` (Codex). Aprobada.
 - [[T10-estructura-ui]] — Encabezado, navegación por rol y pantallas vacías, mobile-first (Antigravity). Aprobada.
 - [[T11-verificacion-hito-1]] — Verificación de punta a punta del Hito 1 y `npm audit` (OpenCode). Aprobada: Hito 1 terminado.
-- [[T12-logo-e-iconos]] — Logo de Minerva en íconos de la PWA, pestaña, encabezado y login (Codex). Borrador: espera las versiones limpias de Gemini.
+- [[T12-logo-e-iconos]] — Logo de Minerva en íconos de la PWA, pestaña, encabezado y login (Codex). Aprobada.
+- [[T13-tablas-nucleo]] — Tablas planes, socios y pagos con RLS y función registrar_pago (Codex, zona crítica).
+- [[T14-servidor-nucleo]] — Zod, funciones de datos, acciones de servidor y demo con socios (Codex, zona crítica).
+- [[T15-pantalla-planes]] — Pantalla de planes del dueño (Antigravity).
+- [[T16-pantallas-socios-pagos]] — Socios, registrar pago y lista de pagos (Antigravity).
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 
@@ -61,6 +66,7 @@ Tablero en vivo: `decisiones.base`.
 - [[ADR-012-regla-de-vigencias-y-renovacion]] — Planes en días o meses calendario, vencimiento inclusivo y desde cuándo corre una renovación.
 - [[ADR-013-precio-del-piloto]] — Piloto a 250 Bs/mes hasta 200 socios (350 hasta 500), seña del primer mes por QR y precio de fundador 12 meses.
 - [[ADR-014-identidad-visual-afiche-de-velada]] — Identidad visual «afiche de velada»: hueso, tinta y un bermellón; Archivo variable; marca madre con acento por rubro. `DESIGN.md` manda en toda pantalla nueva.
+- [[ADR-015-pagos-por-funcion-de-base]] — Los pagos se registran solo con la función de base registrar_pago, que calcula las fechas en SQL y actualiza al socio en la misma transacción.
 
 ## Negocio (`wiki/negocio/`)
 - [[precios-y-costos]] — Cuenta de costos fijos y de WhatsApp, punto de equilibrio en dos escenarios de tipo de cambio y cifras por confirmar.

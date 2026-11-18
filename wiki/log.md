@@ -203,3 +203,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Gemini CLI no genera imágenes; el director técnico limpió el logo con un script (umbral, apertura morfológica, componentes conexos) sin redibujarlo. 5 versiones en `Desktop/diseño/logos/limpios` y en `assets/marca/` del repo (`976e9c3`).
 - [[T12-logo-e-iconos]] APROBADA (Codex) e integrada en `main` (`9e9cdab`). Corrección del director técnico en el script: maskable con la cabeza en el 60 % (Codex la dejaba en 36 %), íconos comunes con el isotipo al 78 % e isotipos de la interfaz transparentes para no tapar el grano del login.
 - Typecheck, lint, 56 pruebas y build verdes. Pendiente: piezas de redes y landing con `gemini-2-redes-y-landing.txt` en la web de Gemini.
+
+## [2026-11-18] producto | Órdenes del Hito 2
+- [[hito-2-tareas]]: 4 tareas en serie. [[T13-tablas-nucleo]] (Codex) en lista; [[T14-servidor-nucleo]], [[T15-pantalla-planes]] y [[T16-pantallas-socios-pagos]] en borrador hasta que se integre la anterior.
+- [[ADR-015-pagos-por-funcion-de-base]]: pagos solo por la función registrar_pago (atómica, fechas en SQL con prueba cruzada contra TypeScript). Se reemplaza POST /api/pagos por acciones de servidor.
+- Lanzar la T13 autoriza a Codex a aplicar su migración en minerva-dev (como en la T04).
