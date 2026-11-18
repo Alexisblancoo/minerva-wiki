@@ -12,6 +12,7 @@ Catálogo de todas las páginas en `wiki/`, una línea por página.
 - [[plan-construccion]] — Plan de 4 hitos para `minerva-app` con entregables, verificación y dependencias `S-xx`.
 - [[hito-1-tareas]] — Las 11 tareas del Hito 1, qué agente recibe cada una, olas de trabajo en paralelo y bloqueos.
 - [[hito-2-tareas]] — Las 4 tareas del Hito 2 (socios, planes y pagos), en serie: T13 y T14 con Codex, T15 y T16 con Antigravity.
+- [[hito-3-tareas]] — Las 3 tareas del Hito 3 (puerta y panel del dueño), en serie: T17 con Codex, T18 y T19 con Antigravity.
 - [[agentes]] — Registro de agentes ejecutores: tareas asignadas, aprobadas, devueltas y para qué sirve cada uno.
 
 ### Órdenes (`wiki/producto/ordenes/`)
@@ -31,6 +32,9 @@ Tablero en vivo: `ordenes.base`.
 - [[T14-servidor-nucleo]] — Zod, funciones de datos, acciones de servidor y demo con socios (Codex, zona crítica).
 - [[T15-pantalla-planes]] — Pantalla de planes del dueño (Antigravity).
 - [[T16-pantallas-socios-pagos]] — Socios, registrar pago y lista de pagos (Antigravity).
+- [[T17-datos-puerta-y-panel]] — Búsqueda sin acentos, búsqueda de la puerta y datos del panel (Codex, zona crítica).
+- [[T18-pantalla-puerta]] — Pantalla de la puerta /hoy (Antigravity).
+- [[T19-panel-dueno]] — Panel del dueño /panel (Antigravity).
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 

@@ -228,3 +228,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T16-pantallas-socios-pagos]] APROBADA (Antigravity) e integrada en `main` (`0822066`). Verificada con las pruebas de rutas y una prueba de humo contra el servidor de producción.
 - **Hito 2 terminado** ([[hito-2-tareas]]): socios, planes y pagos con fechas en La Paz. Faltan 16 días para el límite del Hito 3 (2026-12-04).
 - Siguiente: órdenes del Hito 3 (control de la puerta y panel del dueño), con búsqueda sin acentos.
+
+## [2026-11-18] producto | Órdenes del Hito 3
+- [[hito-3-tareas]]: 3 tareas en serie. [[T17-datos-puerta-y-panel]] (Codex) en lista; [[T18-pantalla-puerta]] y [[T19-panel-dueno]] (Antigravity) en borrador.
+- Decisiones: los ingresos del mes salen de `resumen_panel`, que solo responde al dueño (el "403" del plan). La búsqueda de la puerta es `GET /api/socios/buscar`, porque busca mientras se escribe. La búsqueda ignora acentos con `unaccent` y una columna generada.
+- Lanzar la T17 autoriza a Codex a aplicar su migración en minerva-dev.
