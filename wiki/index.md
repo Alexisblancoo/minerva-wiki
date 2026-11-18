@@ -79,6 +79,7 @@ Tablero en vivo: `decisiones.base`.
 
 ## Ideas en espera (`wiki/ideas/`)
 - [[asistente-contable-ia]] — IA que asiste en la contabilidad de un SaaS boliviano; en espera hasta tener 3 pilotos. Incluye 4 prompts contables adaptados a Minerva.
+- [[tienda-del-gimnasio]] — Idea en evaluación: vender suplementos y bebidas desde recepción. Se valida en las visitas antes de construir.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).

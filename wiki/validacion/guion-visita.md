@@ -40,6 +40,7 @@ confianza: media
 6. **Planes por fecha vs. paquetes por clases (`S-07`, [[ADR-002-alcance-mvp-planes-roles-y-pagos]]):** *"¿Qué planes vende? ¿Solo mensual/trimestral por fecha, o también vende paquetes por cantidad de clases (ej. 8 o 12 clases)?"*
 7. **Adelantos y pagos parciales (`S-07`, [[ADR-002-alcance-mvp-planes-roles-y-pagos]]):** *"Cuando un socio no tiene completo, ¿acepta adelantos / pagos parciales o solo mes completo?"*
 8. **Recordatorios por WhatsApp (`S-08`, [[ADR-001-whatsapp-numero-central-y-tope]]):** *"¿Les avisa por WhatsApp antes de que venzan, o recién cuando vienen y ya están vencidos?"*
+9. **Ventas en el gimnasio ([[tienda-del-gimnasio]]):** *"¿Venden productos en el gimnasio (proteína, agua, bebidas)? ¿Cómo llevan esas ventas y el stock hoy? ¿Le serviría verlo en el mismo sistema?"*
 
 ### 3. Sistema real y cierre de piloto (`S-05`, `S-08`, `S-09`, [[ADR-011-construccion-mvp-antes-visitas]])
 *(Recién aquí, **después** de terminar todas las preguntas de diagnóstico y **nunca antes**, mostrar el sistema real del Hito 3 en el celular si el entrevistado expresó dolor con mensualidades/vencimientos)*

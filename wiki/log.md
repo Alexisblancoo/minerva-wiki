@@ -233,3 +233,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[hito-3-tareas]]: 3 tareas en serie. [[T17-datos-puerta-y-panel]] (Codex) en lista; [[T18-pantalla-puerta]] y [[T19-panel-dueno]] (Antigravity) en borrador.
 - Decisiones: los ingresos del mes salen de `resumen_panel`, que solo responde al dueño (el "403" del plan). La búsqueda de la puerta es `GET /api/socios/buscar`, porque busca mientras se escribe. La búsqueda ignora acentos con `unaccent` y una columna generada.
 - Lanzar la T17 autoriza a Codex a aplicar su migración en minerva-dev.
+
+## [2026-11-18] producto | Pedidos del fundador tras probar la app
+- **Lista de socios dinámica:** ordenar por el que vence primero, filtros por estado con su cantidad y el plan de cada socio. Se sumó a [[T17-datos-puerta-y-panel]] (columna `plan_actual_id`, filtros y conteo) y a [[T18-pantalla-puerta]] (filtros y orden en `/socios`), antes de lanzar la T17.
+- **Tienda del gimnasio** (suplementos y bebidas): guardada como idea en evaluación ([[tienda-del-gimnasio]]). Se suma la pregunta 9 a [[guion-visita]]; no se construye antes de las visitas.
+- **Lentitud:** el modo desarrollo compila cada pantalla al abrirla y la PC tiene 3,4 GB de RAM. Se mide en modo producción en la verificación del Hito 3.

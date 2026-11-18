@@ -91,8 +91,26 @@ Cada segundo cuenta: nada de animaciones largas ni pasos extra.
 3. El estado del socio no se calcula en el cliente: viene listo en
    SocioPuerta (etiqueta, detalle, tono).
 
+## Además: lista de socios dinámica (src/app/(app)/socios/page.tsx)
+Pedido del fundador: ver primero a los que vencen antes, filtrar por
+estado y ver el plan de cada uno.
+- Fila de filtros arriba de la lista, como enlaces con la URL (?filtro=),
+  en una sola fila con scroll horizontal en el celular: "Todos", "Deben",
+  "Vencen pronto", "Al día" y "Sin pago", cada uno con su cantidad
+  (contarSocios). El activo en bg-foreground text-background, los demás
+  con borde de 1 px; 44 px de alto; aria-current="page" en el activo.
+- Selector de orden (enlaces o <select> en un <form method="get">):
+  "Vencen primero" (por defecto) y "Por nombre". Conservá q, filtro e
+  incluirInactivos al cambiar cualquier cosa.
+- Llamá a buscarSocios({ q, incluirInactivos, filtro, orden, hoy }).
+- En cada fila, debajo del nombre: "<planActual> · <detalle>" (si no
+  tiene plan, solo el detalle).
+- Lista vacía con filtro: "No hay socios en «<filtro>»."
+
 ## Archivos que podés crear o tocar
-src/app/(app)/hoy/page.tsx y src/app/(app)/hoy/buscador-puerta.tsx.
+src/app/(app)/hoy/page.tsx, src/app/(app)/hoy/buscador-puerta.tsx y
+src/app/(app)/socios/page.tsx (más componentes nuevos dentro de
+src/app/(app)/socios/ si los necesitás).
 
 ## PROHIBIDO
 - Tocar src/lib, src/app/api, src/components/ui, globals.css, proxy.ts,
@@ -104,7 +122,8 @@ src/app/(app)/hoy/page.tsx y src/app/(app)/hoy/buscador-puerta.tsx.
 1. `npx tsc --noEmit --incremental false` -> sin errores.
 2. `npm run lint` -> sin errores.
 3. `npm run build` -> éxito (si el sandbox lo bloquea, anotalo).
-4. hoy/page.tsx llama a requerirRol("/hoy") dentro del Suspense.
+4. hoy/page.tsx llama a requerirRol("/hoy") dentro del Suspense y
+   socios/page.tsx sigue llamando a requerirRol("/socios") dentro del Suspense.
 
 ## Entrega (pegame esto de vuelta)
 - Salida de los criterios que pudiste correr.

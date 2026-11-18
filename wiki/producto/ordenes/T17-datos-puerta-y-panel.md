@@ -78,6 +78,15 @@ En PowerShell usá npm.cmd y npx.cmd. Poca RAM: un comando pesado a la vez.
   - vencidos: activos con fecha_vencimiento_actual < hoy.
   - vencen_semana: activos con fecha_vencimiento_actual entre hoy y hoy + 7.
   - revoke de public y anon; grant execute a authenticated.
+- socios: columna plan_actual_id uuid null, con FK compuesta
+  (plan_actual_id, tenant_id) -> planes(id, tenant_id) SIN ON DELETE.
+  NO va en los grants de insert/update (solo la escribe registrar_pago).
+  Rellenala para los socios existentes con el plan de su último pago
+  (paid_at más nuevo).
+- create or replace public.registrar_pago (mismo cuerpo de la migración
+  20261118153000_validar_null_nucleo.sql, sin cambiar nada más) para que
+  el update del socio también ponga plan_actual_id = el plan del pago.
+  Verificá que los grants de la función sigan iguales.
 - Aplicala con `npx.cmd --yes supabase db push --db-url` y el valor de
   SUPABASE_DB_URL de .env.local (NO lo imprimas). No edites migraciones
   aplicadas: si hay que corregir, creá otra. Después `npm.cmd run db:types`.
@@ -89,7 +98,24 @@ En PowerShell usá npm.cmd y npx.cmd. Poca RAM: un comando pesado a la vez.
   OJO: la ñ en Postgres unaccent pasa a "n"; hacé lo mismo.
 - datos.ts: buscarSocios mantiene su firma, pero filtra con
   nombre_busqueda.ilike.%<sinAcentos(q) limpio>% o documento.ilike.<q>%.
-- NO cambies las firmas existentes de src/lib/socios ni de las acciones.
+- NO cambies las firmas existentes de src/lib/socios ni de las acciones
+  (solo se AGREGAN campos y opciones).
+
+## 2b. Lista de socios dinámica (pedido del fundador)
+- SocioResumen suma planActual: string | null (nombre del plan, por la
+  relación plan_actual_id). Lo devuelven buscarSocios y obtenerSocio.
+- buscarSocios suma dos opciones:
+  filtro?: "todos" | "deben" | "vencen_pronto" | "al_dia" | "sin_pago"
+  (por defecto "todos") y hoy?: FechaISO (obligatorio si el filtro no es
+  "todos"). Reglas, iguales a describirEstado: deben = vencimiento < hoy;
+  vencen_pronto = entre hoy y hoy + 7; al_dia = > hoy + 7; sin_pago = null.
+  orden?: "vencimiento" | "nombre" (por defecto "vencimiento": el que
+  vence primero arriba, los sin pago al final, y a igual fecha por nombre).
+- contarSocios(supabase, { hoy, incluirInactivos? }):
+  Promise<Resultado<Record<"todos" | "deben" | "vencen_pronto" | "al_dia" | "sin_pago", number>>>
+  para mostrar la cantidad en cada filtro. Con una sola consulta que
+  traiga solo fecha_vencimiento_actual de los socios y cuente en el
+  servidor (un gimnasio tiene cientos, no miles).
 
 ## 3. Búsqueda de la puerta: GET /api/socios/buscar?q=texto
 Archivo src/app/api/socios/buscar/route.ts:
@@ -141,6 +167,10 @@ Archivo src/app/api/socios/buscar/route.ts:
      armados para cada caso (incluí un inactivo vencido que NO cuenta).
   5. listarVencidos y listarPorVencer devuelven los socios correctos y en
      el orden pedido.
+  6. registrar_pago deja plan_actual_id en el socio; buscarSocios devuelve
+     planActual; un socio no puede escribir plan_actual_id directo.
+  7. buscarSocios con cada filtro y los dos órdenes, y contarSocios, con
+     socios armados para cada estado (incluido el borde de 7 días).
 
 ## Archivos que podés crear o tocar
 supabase/migrations/<nueva>.sql, src/lib/supabase/database.types.ts
