@@ -59,6 +59,7 @@ Tablero en vivo: `decisiones.base`.
 - [[ADR-011-construccion-mvp-antes-visitas]] — Construcción del MVP en `minerva-app` hasta Hito 3 (límite 3 semanas) antes de visitas.
 - [[ADR-012-regla-de-vigencias-y-renovacion]] — Planes en días o meses calendario, vencimiento inclusivo y desde cuándo corre una renovación.
 - [[ADR-013-precio-del-piloto]] — Piloto a 250 Bs/mes hasta 200 socios (350 hasta 500), seña del primer mes por QR y precio de fundador 12 meses.
+- [[ADR-014-identidad-visual-afiche-de-velada]] — Identidad visual «afiche de velada»: hueso, tinta y un bermellón; Archivo variable; marca madre con acento por rubro. `DESIGN.md` manda en toda pantalla nueva.
 
 ## Negocio (`wiki/negocio/`)
 - [[precios-y-costos]] — Cuenta de costos fijos y de WhatsApp, punto de equilibrio en dos escenarios de tipo de cambio y cifras por confirmar.

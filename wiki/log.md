@@ -187,3 +187,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - El escenario de [[plan-construccion]] se cumple de punta a punta: dos gimnasios aislados y recepción sin acceso a las vistas del dueño, probado contra el servidor real.
 - Hallazgo de la T11 corregido por el director técnico: `connection()` en `getContexto` elimina los errores de `Date.now()` del log. `npm audit`: 0 altas o críticas.
 - Las 11 tareas del Hito 1 más la T20 están en `main`. Siguiente: definir identidad visual y escribir las órdenes del Hito 2 (socios, planes y pagos). Faltan 17 días para el límite del Hito 3 (2026-12-04).
+
+## [2026-11-18] decision | Identidad visual «afiche de velada»
+- Proceso creativo con la skill `impeccable`: lectura de las 31 referencias únicas de `Desktop\diseño` (afiches de MMA; atmósfera, no material), `PRODUCT.md` con 4 preguntas al fundador (recepción en la puerta como usuaria principal, marca madre con acento por rubro, canales: landing, visitas y redes, hay un logo pendiente de recibir), sorteo de dirección (degradado) y página de decisión.
+- El fundador eligió «afiche de velada» sobre «cartel chicha» (el asignado) y el estándar del rubro. [[ADR-014-identidad-visual-afiche-de-velada]].
+- Implementado por el director técnico e integrado en `main` (`2058786`): tokens, Archivo variable, `DESIGN.md`, `PRODUCT.md`, regla en `AGENTS.md`, login, encabezado, navegación y estados vacíos (sin tarjetas). Verificado en el navegador a 390 y 1280 px con un gimnasio temporal que se borró al terminar.
+- Pendiente: integrar el logo del fundador; definir el acento de clínicas cuando se abra ese rubro.
