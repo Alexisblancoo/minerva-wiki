@@ -6,7 +6,7 @@ hito: 2
 agente: Antigravity
 rama: tarea/16-pantallas-socios-pagos
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T14, T15]
 fuentes: []
 relacionadas:
@@ -132,3 +132,15 @@ dos acciones.ts.
 - Lista de archivos creados o modificados.
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-18)
+**APROBADA con un ajuste menor.** Las 6 páginas llaman a `requerirRol` dentro del Suspense y las partes pre-renderizadas de `/socios`, `/pagos` y `/socios/nuevo` no contienen datos. El estado va escrito con `describirEstado`, los errores están vinculados a sus campos y el formulario de pago completa el monto con el precio del plan. Ajuste del director técnico: foco visible con teclado en las opciones de plan y método, que son radios ocultos. El sandbox no pudo correr test, build ni git. Lo corrí yo: typecheck, lint, 88 pruebas, build y las 13 pruebas de rutas de la T11 contra el servidor de producción. Además, una prueba de humo temporal contra el servidor:
+- recepción busca por nombre y por CI y ve la ficha con el pago, el formulario y la lista de pagos;
+- recepción no recibe `/ajustes/planes` y el dueño sí;
+- el dueño de otro gimnasio no ve la ficha.
+
+Sin residuos en auth. Integrada en `main` (`0822066`).
+
+Menores sin bloquear:
+- Si todos los socios están dados de baja, la lista muestra "Todavía no hay socios".
+- El mensaje de búsqueda sin resultados no lleva las comillas «».

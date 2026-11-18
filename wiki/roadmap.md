@@ -23,7 +23,7 @@ confianza: media
 
 | Fase | Objetivo | Criterio de salida | Estado actual |
 | --- | --- | --- | --- |
-| **Fase 0: Validación + Hitos 1–3** | Construir Hitos 1–3 del MVP en `minerva-app` (máx. 3 semanas) y visitar 10 negocios mostrando el sistema real ([[ADR-011-construccion-mvp-antes-visitas]]). | Al menos **3 de 10** negocios cierran piloto (seña QR o confirmación escrita por WhatsApp). Si no se cumple, se replantea el nicho. | EN CURSO: **Hito 1 terminado el 2026-11-17**; Hitos 2 y 3 pendientes; 0/10 visitas, 0/3 pilotos |
+| **Fase 0: Validación + Hitos 1–3** | Construir Hitos 1–3 del MVP en `minerva-app` (máx. 3 semanas) y visitar 10 negocios mostrando el sistema real ([[ADR-011-construccion-mvp-antes-visitas]]). | Al menos **3 de 10** negocios cierran piloto (seña QR o confirmación escrita por WhatsApp). Si no se cumple, se replantea el nicho. | EN CURSO: **Hito 1 terminado el 2026-11-17, Hito 2 el 2026-11-18**; Hito 3 pendiente; 0/10 visitas, 0/3 pilotos |
 | **Fase 1: Piloto (Hito 4 + uso real)** | Completar Hito 4 (WhatsApp + cron diario) y operar con 1 a 3 negocios pagando por QR (conciliación manual, [[ADR-008-cobro-qr-conciliacion-manual]]). | Los negocios usan el sistema **4 semanas seguidas** sin intervención constante del fundador (`raw/fundacion/2026-11-13-plan-fundacional.md`). | PENDIENTE |
 | **Fase 2: Producto** | Escalar a múltiples clientes, cobro mensual automatizado, número propio de WhatsApp por gimnasio y alta autónoma. | Alta y cobro recurrente sin intervención manual del fundador. | PENDIENTE |
 

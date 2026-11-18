@@ -41,3 +41,11 @@ flowchart LR
 - Pago registrado a las 22:00 de Bolivia: las fechas caen en el día de La Paz (prueba `hoy_la_paz` de la T13 más una prueba real en la app).
 - Recepción crea socios y registra pagos; no puede crear planes (la pantalla la redirige y la base rechaza la escritura).
 - Demo cargada para las visitas con `npm run admin:demo -- --reset`.
+
+## Cierre del Hito 2 (2026-11-18)
+**Terminado el 2026-11-18**, cinco días antes de la meta. Las 4 tareas están en `main`: T13 (`43bc227`), T14 (`3917605`), T15 (`68fcdf6`) y T16 (`0822066`).
+- **Pago a las 22:00 de Bolivia:** `hoy_la_paz('2026-11-19T02:00:00Z') = '2026-11-18'`, probado en la T13. El cálculo de fechas en SQL coincide con TypeScript en 12 casos.
+- **Recepción no puede crear planes:** la base rechaza la escritura (T13, T14) y la pantalla no le llega (prueba de humo de la T16).
+- **Demo:** `npm run admin:demo -- --reset` deja 4 planes, 14 socios y 14 pagos.
+
+Pendientes para el Hito 3: búsqueda que ignore los acentos y anular un pago mal cargado (si las visitas lo piden).

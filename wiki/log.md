@@ -223,3 +223,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 ## [2026-11-18] producto | T15 integrada: pantalla de planes
 - [[T15-pantalla-planes]] APROBADA (Antigravity) e integrada en `main` (`68fcdf6`), con un ajuste de accesibilidad del director técnico.
 - [[T16-pantallas-socios-pagos]] pasa a lista: carpeta y subcarpetas creadas.
+
+## [2026-11-18] producto | Hito 2 terminado
+- [[T16-pantallas-socios-pagos]] APROBADA (Antigravity) e integrada en `main` (`0822066`). Verificada con las pruebas de rutas y una prueba de humo contra el servidor de producción.
+- **Hito 2 terminado** ([[hito-2-tareas]]): socios, planes y pagos con fechas en La Paz. Faltan 16 días para el límite del Hito 3 (2026-12-04).
+- Siguiente: órdenes del Hito 3 (control de la puerta y panel del dueño), con búsqueda sin acentos.
