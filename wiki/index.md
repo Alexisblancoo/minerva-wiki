@@ -25,6 +25,7 @@ Tablero en vivo: `ordenes.base`.
 - [[T07-guardas-rol]] — Proxy de sesión, guardas por rol y rutas de la app; fija el contrato `RUTAS`/`requerirRol` (Codex). Aprobada.
 - [[T10-estructura-ui]] — Encabezado, navegación por rol y pantallas vacías, mobile-first (Antigravity). Aprobada.
 - [[T11-verificacion-hito-1]] — Verificación de punta a punta del Hito 1 y `npm audit` (OpenCode). Aprobada: Hito 1 terminado.
+- [[T12-logo-e-iconos]] — Logo de Minerva en íconos de la PWA, pestaña, encabezado y login (Codex). Borrador: espera las versiones limpias de Gemini.
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 

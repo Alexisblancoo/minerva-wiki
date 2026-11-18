@@ -193,3 +193,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - El fundador eligió «afiche de velada» sobre «cartel chicha» (el asignado) y el estándar del rubro. [[ADR-014-identidad-visual-afiche-de-velada]].
 - Implementado por el director técnico e integrado en `main` (`2058786`): tokens, Archivo variable, `DESIGN.md`, `PRODUCT.md`, regla en `AGENTS.md`, login, encabezado, navegación y estados vacíos (sin tarjetas). Verificado en el navegador a 390 y 1280 px con un gimnasio temporal que se borró al terminar.
 - Pendiente: integrar el logo del fundador; definir el acento de clínicas cuando se abra ese rubro.
+
+## [2026-11-18] producto | Logo recibido: prompts para Gemini y orden T12
+- El fundador entregó su logo (`Desktop\diseño\logos`): Minerva de perfil con casco alado, hueso sobre negro, la palabra MINERVA en serif clásica y el lema "Plataforma de gestión multicentro". Es un PNG hecho con IA, con arco, estrellas y líneas en el fondo; hay que limpiarlo.
+- Coincide con la paleta de [[ADR-014-identidad-visual-afiche-de-velada]]. Regla: el isotipo es el ícono de la app; la palabra en serif solo en landing y redes.
+- Prompts en `C:\Users\juice\Minerva-tareas\prompts\`: `gemini-1-logo-limpio.txt` (5 versiones limpias), `gemini-2-redes-y-landing.txt` (4 piezas de redes y la imagen de la landing, con lo que Minerva hace hoy y WhatsApp como "próximamente") y la orden [[T12-logo-e-iconos]] para Codex, que espera las imágenes limpias.
