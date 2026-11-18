@@ -213,3 +213,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T13-tablas-nucleo]] APROBADA (Codex) e integrada en `main` (`43bc227`): planes, socios y pagos con RLS, y `registrar_pago` según [[ADR-015-pagos-por-funcion-de-base]]. Migraciones aplicadas en minerva-dev.
 - Corrección del director técnico en la limpieza de las pruebas. Quedan 8 cuentas de prueba `t04-` sueltas, sin gimnasio: el borrado lo frenó el control de permisos y queda para el fundador.
 - [[T14-servidor-nucleo]] pasa a lista.
+
+## [2026-11-18] producto | T14 integrada: capa de servidor del núcleo
+- Borradas las 8 cuentas `t04-` sueltas de la T13, con OK del fundador. En auth quedan solo las 2 de la demo.
+- [[T14-servidor-nucleo]] APROBADA (Codex) e integrada en `main` (`3917605`): Zod, funciones de datos, acciones de servidor y demo con 4 planes, 14 socios y 14 pagos.
+- Pendiente para el Hito 3: búsqueda que ignore los acentos.
+- [[T15-pantalla-planes]] pasa a lista (Antigravity).

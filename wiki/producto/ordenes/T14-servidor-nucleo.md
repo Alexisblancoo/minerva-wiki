@@ -6,7 +6,7 @@ hito: 2
 agente: Codex
 rama: tarea/14-servidor-nucleo
 zona_critica: true
-estado: lista
+estado: aprobada
 depende_de: [T13]
 fuentes: []
 relacionadas:
@@ -244,3 +244,11 @@ anotalo. El director técnico commitea.
 ```powershell
 Get-Content -Raw -Encoding utf8 "C:\Users\juice\Minerva-tareas\prompts\T14.txt" | codex exec -C "C:\Users\juice\Minerva-tareas\14-servidor-nucleo" -s workspace-write -c sandbox_workspace_write.network_access=true --add-dir "C:\Users\juice\AppData\Local\npm-cache" -
 ```
+
+## Cierre (2026-11-18)
+**APROBADA sin correcciones.** Revisé todo el código: las acciones empiezan con `requerirRol`, el `tenantId` sale del contexto y nunca del formulario, la búsqueda limpia comas y paréntesis antes del filtro `.or()`, los errores de `registrar_pago` llegan a cada campo y la base no filtra sus mensajes. Además, Codex corrigió por su cuenta el orden de borrado de la demo (gimnasio primero, después las cuentas). 88 pruebas, 68 de integración (dos veces), build y demo dos veces: 4 planes, 14 socios y 14 pagos. Integrada en `main` (`3917605`).
+
+**Pendientes que deja:**
+- **Búsqueda sin acentos:** "maria" no encuentra a "María". Se resuelve en la orden de la puerta del Hito 3, con `unaccent` y una columna de búsqueda.
+- **Código muy apretado** (varias instrucciones por línea): en las próximas órdenes a Codex pedir una instrucción por línea.
+- **Contraseñas de la demo:** el `--reset` regenera las contraseñas temporales; el fundador las ve corriendo `npm run admin:demo -- --reset`.

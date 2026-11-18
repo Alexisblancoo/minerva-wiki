@@ -6,7 +6,7 @@ hito: 2
 agente: Antigravity
 rama: tarea/15-pantalla-planes
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T14]
 fuentes: []
 relacionadas:
