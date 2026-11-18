@@ -6,7 +6,7 @@ hito: 2
 agente: Codex
 rama: tarea/14-servidor-nucleo
 zona_critica: true
-estado: borrador
+estado: lista
 depende_de: [T13]
 fuentes: []
 relacionadas:

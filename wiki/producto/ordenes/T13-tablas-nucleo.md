@@ -6,7 +6,7 @@ hito: 2
 agente: Codex
 rama: tarea/13-tablas-nucleo
 zona_critica: true
-estado: lista
+estado: aprobada
 depende_de: [T04, T05, T20]
 fuentes: []
 relacionadas:
@@ -230,3 +230,6 @@ anotalo. El director técnico commitea.
 ```powershell
 Get-Content -Raw -Encoding utf8 "C:\Users\juice\Minerva-tareas\prompts\T13.txt" | codex exec -C "C:\Users\juice\Minerva-tareas\13-tablas-nucleo" -s workspace-write -c sandbox_workspace_write.network_access=true --add-dir "C:\Users\juice\AppData\Local\npm-cache" --add-dir "C:\Users\juice\.supabase" -
 ```
+
+## Cierre (2026-11-18)
+**APROBADA con un ajuste del director técnico.** Codex aplicó la migración y una correctiva propia (rechazo de NULL en la unidad, la cantidad y el método). Revisé el SQL: RLS por gimnasio y rol, permisos por columna,  no se puede escribir directo, pagos solo por  (bloquea la fila del socio, mismo error para un socio ajeno o inexistente) y funciones sin permiso para . Ajuste: la limpieza del fixture borraba usuarios antes que gimnasios y no revisaba errores. Los usuarios que habían registrado pagos no se podían borrar, y quedaron 8 cuentas  sueltas. Ahora borra primero los gimnasios y falla si algo queda. Menor: el caso sin vencimiento de la prueba cruzada pasa  en vez de null (el camino null lo cubre el primer pago). Typecheck, lint, 56 pruebas y 65 de integración. Integrada en  ().

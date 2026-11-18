@@ -208,3 +208,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[hito-2-tareas]]: 4 tareas en serie. [[T13-tablas-nucleo]] (Codex) en lista; [[T14-servidor-nucleo]], [[T15-pantalla-planes]] y [[T16-pantallas-socios-pagos]] en borrador hasta que se integre la anterior.
 - [[ADR-015-pagos-por-funcion-de-base]]: pagos solo por la función registrar_pago (atómica, fechas en SQL con prueba cruzada contra TypeScript). Se reemplaza POST /api/pagos por acciones de servidor.
 - Lanzar la T13 autoriza a Codex a aplicar su migración en minerva-dev (como en la T04).
+
+## [2026-11-18] producto | T13 integrada: tablas del núcleo
+- [[T13-tablas-nucleo]] APROBADA (Codex) e integrada en `main` (`43bc227`): planes, socios y pagos con RLS, y `registrar_pago` según [[ADR-015-pagos-por-funcion-de-base]]. Migraciones aplicadas en minerva-dev.
+- Corrección del director técnico en la limpieza de las pruebas. Quedan 8 cuentas de prueba `t04-` sueltas, sin gimnasio: el borrado lo frenó el control de permisos y queda para el fundador.
+- [[T14-servidor-nucleo]] pasa a lista.
