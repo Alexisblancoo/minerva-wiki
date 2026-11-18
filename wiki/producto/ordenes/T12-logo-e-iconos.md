@@ -6,7 +6,7 @@ hito: 1
 agente: Codex
 rama: tarea/12-logo-e-iconos
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T10]
 fuentes: []
 relacionadas:
@@ -21,7 +21,7 @@ confianza: media
 
 **Por qué existe:** El fundador tiene un logo (Minerva de perfil con casco alado, hecho con IA, en PNG con fondo decorado). Hay que limpiarlo y llevarlo a los íconos de la PWA, la pestaña del navegador, el encabezado y el login.
 **Para qué sirve:** Que la app instalada en el celular y el login muestren la marca real en lugar de los íconos genéricos de la T02.
-**Cómo se usa:** Paso 1, el fundador genera las 5 versiones limpias con Gemini (`C:\Users\juice\Minerva-tareas\prompts\gemini-1-logo-limpio.txt`) y las guarda en `C:\Users\juice\OneDrive\Desktop\diseño\logos\limpios\`. Paso 2, el director técnico las revisa, crea el worktree, copia las imágenes a `assets/marca/` y pasa esta orden a `lista`. Paso 3, el fundador la lanza con Codex.
+**Cómo se usa:** Las 5 imágenes fuente las sacó el director técnico del PNG original con un script (no con IA, para no alterar el dibujo) y ya están commiteadas en la rama (`976e9c3`). El fundador lanza la orden con Codex.
 
 > **Decisión al escribirla:** el isotipo (la cabeza) es el ícono de la app y acompaña a la marca en el encabezado y el login. El logotipo con la palabra MINERVA en serif se reserva para la landing y las redes; dentro de la app, "Minerva" sigue en el rótulo de Archivo ([[ADR-014-identidad-visual-afiche-de-velada]]).
 
