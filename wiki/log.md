@@ -249,3 +249,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T18-pantalla-puerta]] APROBADA (Antigravity) e integrada en `main` (`0b9e764`), con ajustes menores del director técnico.
 - Velocidad medida: unos 0,6 s por pedido con sesión desde la PC, porque cada consulta a Supabase tarda unos 0,4 s. Recomendación: publicar en la región de São Paulo antes de las visitas ([[hito-3-tareas]]).
 - [[T19-panel-dueno]] pasa a lista (Antigravity).
+
+## [2026-11-19] producto | Hito 3 terminado: el MVP está listo para mostrar
+- [[T19-panel-dueno]] APROBADA (Antigravity) e integrada en `main` (`ba34585`).
+- **Hito 3 terminado** ([[hito-3-tareas]]), 15 días antes del límite del 2026-12-04. Los Hitos 1 a 3 del [[plan-construccion]] están completos.
+- Siguiente: decidir el hosting y publicar la app ([[ADR-009-hosting-y-regla-comercial]]), ensayar la demo y salir a las 10 visitas.

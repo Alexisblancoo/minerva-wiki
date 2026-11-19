@@ -6,7 +6,7 @@ hito: 3
 agente: Antigravity
 rama: tarea/19-panel-dueno
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T17, T18]
 fuentes: []
 relacionadas:
@@ -96,3 +96,13 @@ dentro de src/app/(app)/panel/.
 - Lista de archivos creados o modificados.
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-19)
+**APROBADA con ajustes menores.** El panel llama a `requerirRol("/panel")` dentro del Suspense, pide las dos listas en paralelo, el botón "Llamar" va separado del enlace a la ficha y, si falla, muestra el error sin romper la página. Ajustes del director técnico: "1 pago" en singular, y las pruebas de rutas de la T11 buscan ahora "Ingresos del mes" (el título pasó a ser el mes). El formato `es-BO` escribe "1250 Bs" sin punto en los miles de 4 cifras, que es la norma de la RAE; se dejó así.
+
+Verificado contra el servidor de producción:
+- las 13 pruebas de rutas;
+- una prueba de humo temporal: el dueño ve "1250,50 Bs", "1 pago", quién debe, quién vence, el enlace `tel:` y "Activos: 2 socios";
+- recepción no recibe ni el título ni los montos.
+
+Typecheck, lint, 91 pruebas, build y 0 residuos. Integrada en `main` (`ba34585`).

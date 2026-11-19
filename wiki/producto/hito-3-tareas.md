@@ -47,3 +47,11 @@ Con el servidor en la PC del fundador, cada pedido con sesión tarda unos 0,6 s,
 2. **Validar la sesión localmente con `getClaims()`** en vez de `getUser()`, si el proyecto usa claves de firma asimétricas. Ahorra una o dos idas y vueltas por pedido. Es zona crítica (login) y lleva pruebas.
 
 Recomendación: el camino 1 antes de la primera visita. El 2 es una mejora posterior.
+
+## Cierre del Hito 3 (2026-11-19)
+**Terminado el 2026-11-19**, 15 días antes del límite. T17 (`865c846`), T18 (`0b9e764`) y T19 (`ba34585`) están en `main`.
+- **Búsqueda en la puerta:** escribiendo 2 letras aparece el estado. Responde en unos 0,6 s con el servidor en la PC; con hosting en São Paulo se espera bastante menos.
+- **Dueño:** ve los ingresos del mes en La Paz, quién debe y quién vence esta semana.
+- **Recepción** no recibe el panel y `resumen_panel` le responde `permiso`.
+
+Antes de la primera visita falta: publicar la app ([[ADR-009-hosting-y-regla-comercial]]), ensayar la demo en el celular con `npm run admin:demo -- --reset` y repasar [[guion-visita]].
