@@ -238,3 +238,9 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - **Lista de socios dinámica:** ordenar por el que vence primero, filtros por estado con su cantidad y el plan de cada socio. Se sumó a [[T17-datos-puerta-y-panel]] (columna `plan_actual_id`, filtros y conteo) y a [[T18-pantalla-puerta]] (filtros y orden en `/socios`), antes de lanzar la T17.
 - **Tienda del gimnasio** (suplementos y bebidas): guardada como idea en evaluación ([[tienda-del-gimnasio]]). Se suma la pregunta 9 a [[guion-visita]]; no se construye antes de las visitas.
 - **Lentitud:** el modo desarrollo compila cada pantalla al abrirla y la PC tiene 3,4 GB de RAM. Se mide en modo producción en la verificación del Hito 3.
+
+## [2026-11-18] producto | T17 integrada: datos de la puerta y el panel
+- [[T17-datos-puerta-y-panel]] APROBADA (Codex) e integrada en `main` (`865c846`). La búsqueda ignora acentos, la lista de socios trae filtros, orden y plan actual, y el panel tiene `resumen_panel`.
+- Corrección del director técnico: el proxy ya no redirige las rutas `/api/` al login.
+- **Lentitud medida:** en modo producción, el login y la API responden en 0,01 a 0,03 s en la PC del fundador. Lo lento era el modo desarrollo.
+- [[T18-pantalla-puerta]] pasa a lista (Antigravity).

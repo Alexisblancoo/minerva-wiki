@@ -6,7 +6,7 @@ hito: 3
 agente: Codex
 rama: tarea/17-datos-puerta-y-panel
 zona_critica: true
-estado: lista
+estado: aprobada
 depende_de: [T16]
 fuentes: []
 relacionadas:
@@ -212,3 +212,15 @@ anotalo. El director técnico commitea.
 ```powershell
 Get-Content -Raw -Encoding utf8 "C:\Users\juice\Minerva-tareas\prompts\T17.txt" | codex exec -C "C:\Users\juice\Minerva-tareas\17-datos-puerta-y-panel" -s workspace-write -c sandbox_workspace_write.network_access=true --add-dir "C:\Users\juice\AppData\Local\npm-cache" --add-dir "C:\Users\juice\.supabase" -
 ```
+
+## Cierre (2026-11-18)
+**APROBADA con un ajuste del director técnico.** Revisé el SQL (`unaccent` con un envoltorio inmutable, `nombre_busqueda` generada, `plan_actual_id` relleno desde el último pago, `registrar_pago` sin otros cambios, y `resumen_panel` con RLS que solo responde al dueño) y el código. Esta vez respetó una instrucción por línea. 91 pruebas, 71 de integración, build y 0 residuos en auth.
+
+Ajuste: el proxy de la T07 mandaba al login cualquier ruta sin sesión, `/api/` incluida. La búsqueda de la puerta habría recibido el HTML del login en vez del 401. Ahora las rutas `/api/` renuevan la sesión sin redirigir, con una prueba nueva.
+
+Verificado contra el servidor de producción:
+- sin sesión responde 401;
+- con sesión, "maria pena" encuentra a "María Peña";
+- el dueño de otro gimnasio no la ve.
+
+En esta PC, el login y la API responden en 0,01 a 0,03 s en modo producción. Integrada en `main` (`865c846`).

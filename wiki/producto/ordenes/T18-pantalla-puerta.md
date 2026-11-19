@@ -6,7 +6,7 @@ hito: 3
 agente: Antigravity
 rama: tarea/18-pantalla-puerta
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T17]
 fuentes: []
 relacionadas:
