@@ -6,7 +6,7 @@ hito: 3
 agente: Antigravity
 rama: tarea/19-panel-dueno
 zona_critica: false
-estado: borrador
+estado: lista
 depende_de: [T17, T18]
 fuentes: []
 relacionadas:

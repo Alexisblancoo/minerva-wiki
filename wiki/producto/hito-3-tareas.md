@@ -40,3 +40,10 @@ flowchart LR
 - El dueño ve los totales del mes, los vencidos y los próximos a vencer.
 - Recepción no ve el panel: la pantalla la redirige y `resumen_panel` le responde `permiso`.
 - Ensayo completo de la demo con `npm run admin:demo -- --reset`.
+
+## Velocidad y hosting antes de las visitas (2026-11-19)
+Con el servidor en la PC del fundador, cada pedido con sesión tarda unos 0,6 s, porque cada consulta a Supabase (São Paulo) tarda unos 0,4 s desde Santa Cruz. Para las visitas hay dos caminos:
+1. **Publicar la app** en un hosting de la región de São Paulo, cerca de la base. Las consultas bajan a milisegundos y la demo se abre desde cualquier celular sin la PC. Exige cerrar [[ADR-009-hosting-y-regla-comercial]].
+2. **Validar la sesión localmente con `getClaims()`** en vez de `getUser()`, si el proyecto usa claves de firma asimétricas. Ahorra una o dos idas y vueltas por pedido. Es zona crítica (login) y lleva pruebas.
+
+Recomendación: el camino 1 antes de la primera visita. El 2 es una mejora posterior.

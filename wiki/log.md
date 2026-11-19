@@ -244,3 +244,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - Corrección del director técnico: el proxy ya no redirige las rutas `/api/` al login.
 - **Lentitud medida:** en modo producción, el login y la API responden en 0,01 a 0,03 s en la PC del fundador. Lo lento era el modo desarrollo.
 - [[T18-pantalla-puerta]] pasa a lista (Antigravity).
+
+## [2026-11-19] producto | T18 integrada: puerta y lista de socios con filtros
+- [[T18-pantalla-puerta]] APROBADA (Antigravity) e integrada en `main` (`0b9e764`), con ajustes menores del director técnico.
+- Velocidad medida: unos 0,6 s por pedido con sesión desde la PC, porque cada consulta a Supabase tarda unos 0,4 s. Recomendación: publicar en la región de São Paulo antes de las visitas ([[hito-3-tareas]]).
+- [[T19-panel-dueno]] pasa a lista (Antigravity).

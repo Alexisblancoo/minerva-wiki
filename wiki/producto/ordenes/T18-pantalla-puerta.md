@@ -6,7 +6,7 @@ hito: 3
 agente: Antigravity
 rama: tarea/18-pantalla-puerta
 zona_critica: false
-estado: lista
+estado: aprobada
 depende_de: [T17]
 fuentes: []
 relacionadas:
@@ -131,3 +131,22 @@ src/app/(app)/socios/ si los necesitás).
 - Cómo evitaste que una respuesta vieja pise a una nueva.
 - Qué NO pudiste hacer o qué decidiste distinto y por qué.
 ````
+
+## Cierre (2026-11-19)
+**APROBADA con ajustes menores.** La búsqueda mientras se escribe cancela el pedido anterior con `AbortController`, vuelve a revisar después de cada espera y no borra los resultados mientras busca. La lista de socios tiene filtros con su cantidad, orden por enlaces que conservan la búsqueda, y el plan en cada fila. Las partes pre-renderizadas de `/hoy` y `/socios` no tienen contenido. Ajustes del director técnico: `router.replace("/login")` en vez de `window.location.assign` (aviso del lint), "Buscando…" y las comillas «» en el mensaje sin resultados.
+
+Verificado contra el servidor de producción con una prueba de humo temporal:
+- `/hoy` responde;
+- la lista sale en el orden correcto: debe, vence pronto, al día, sin pago;
+- los filtros "Deben" y "Sin pago" funcionan;
+- se ve el plan en cada fila;
+- la API devuelve "Vence pronto".
+
+Typecheck, lint sin avisos, 91 pruebas y build. Integrada en `main` (`0b9e764`).
+
+**Medición de velocidad** (servidor en la PC del fundador):
+- búsqueda con sesión: unos 0,6 s (la primera, 1 s);
+- `/socios`: unos 0,6 s;
+- una consulta a Supabase: unos 0,4 s.
+
+La demora es la ida y vuelta de internet entre Santa Cruz y São Paulo, multiplicada por las consultas de cada pedido (el proxy valida la sesión, después el contexto y después los datos). Con el servidor en la misma región que la base baja a milisegundos: ver hosting en [[hito-3-tareas]].
