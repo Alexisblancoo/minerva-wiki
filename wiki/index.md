@@ -35,6 +35,7 @@ Tablero en vivo: `ordenes.base`.
 - [[T17-datos-puerta-y-panel]] — Búsqueda sin acentos, búsqueda de la puerta y datos del panel (Codex, zona crítica).
 - [[T18-pantalla-puerta]] — Pantalla de la puerta /hoy (Antigravity).
 - [[T19-panel-dueno]] — Panel del dueño /panel (Antigravity).
+- [[T21-exportar-pagos]] — Exportar los pagos del mes a Excel desde el panel (Codex). Semilla del asistente contable.
 - [[T09-ci]] — Integración continua en GitHub Actions: typecheck, lint, test y build sin secretos (OpenCode). Aprobada e integrada en `main`.
 - [[T20-calculo-vigencias]] — Lógica pura de vigencias y estado del socio, adelantada del Hito 2 (Codex). Aprobada e integrada en `main`.
 
@@ -80,6 +81,7 @@ Tablero en vivo: `decisiones.base`.
 ## Ideas en espera (`wiki/ideas/`)
 - [[asistente-contable-ia]] — IA que asiste en la contabilidad de un SaaS boliviano; en espera hasta tener 3 pilotos. Incluye 4 prompts contables adaptados a Minerva.
 - [[tienda-del-gimnasio]] — Idea en evaluación: vender suplementos y bebidas desde recepción. Se valida en las visitas antes de construir.
+- [[catalogo-para-tiendas]] — Idea en evaluación: catálogo online con carrito, cupones, pedidos por WhatsApp y panel para tiendas de ropa. Primero una demo.
 
 ## Fuentes (`wiki/fuentes/`)
 - [[2026-11-13-plan-fundacional]] — Resumen del plan fundacional original (`raw/fundacion/2026-11-13-plan-fundacional.md`).

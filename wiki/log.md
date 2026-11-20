@@ -254,3 +254,8 @@ Registro cronológico de operaciones sobre la wiki (solo se agrega al final).
 - [[T19-panel-dueno]] APROBADA (Antigravity) e integrada en `main` (`ba34585`).
 - **Hito 3 terminado** ([[hito-3-tareas]]), 15 días antes del límite del 2026-12-04. Los Hitos 1 a 3 del [[plan-construccion]] están completos.
 - Siguiente: decidir el hosting y publicar la app ([[ADR-009-hosting-y-regla-comercial]]), ensayar la demo y salir a las 10 visitas.
+
+## [2026-11-20] producto | Hosting, Excel y tiendas
+- Hosting: el fundador averigua Vercel Hobby antes de decidir. Recomendación del director técnico: Vercel Pro en prueba gratis con región São Paulo, porque Hobby prohíbe el uso comercial.
+- [[T21-exportar-pagos]] (Codex) en lista: CSV del mes desde el panel, solo para el dueño, con protección contra fórmulas inyectadas en las celdas.
+- Idea nueva del fundador: [[catalogo-para-tiendas]] (catálogo, carrito, cupones, pedido por WhatsApp y panel con métricas). Propuesta: producto aparte, primero una demo, sin atrasar las visitas a gimnasios. Falta el enlace de Vorta Studio.
